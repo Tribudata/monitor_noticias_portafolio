@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-11-28T05:47:26-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-11-28T13:41:21-05:00",
+  "nuevos_en_esta_corrida": 13,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Alerta por pólvora en Colombia: más de 1.700 menores lesionados en cuatro temporadas navideñas",
+        "url": "https://www.portafolio.co/economia/regiones/alerta-por-polvora-en-colombia-mas-de-1-700-menores-han-resultado-lesionados-en-cuatro-temporadas-navidenas-507316",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Alerta por pólvora en Colombia: más de 1.700 menores han resultado lesionados en cuatro temporadas navideñas",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "Concejo de Bogotá comienza discusión del presupuesto 2027 por 42,65 billones de pesos",
+        "url": "https://www.portafolio.co/economia/regiones/concejo-de-bogota-inicia-debate-del-presupuesto-2027-de-42-65-billones-507315",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Concejo de Bogotá inicia debate del presupuesto 2027 de $42,65 billones",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "Juan Daniel Oviedo, exdirector del Dane, rechaza que se redujeran a la mitad los que ganan un mínimo",
+        "url": "https://www.portafolio.co/economia/finanzas/exdirector-del-dane-niega-que-haya-caido-a-la-mitad-el-numero-de-personas-que-ganan-un-salario-minimo-507307",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Exdirector del Dane Juan Daniel Oviedo niega que hayan bajado a la mitad las personas que ganan un salario mínimo",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "Deel presenta en Colombia una tarjeta para pagos con criptomonedas estables y hasta 1,5% de devolución",
+        "url": "https://www.portafolio.co/economia/deel-lanza-en-colombia-una-tarjeta-para-gastar-stablecoins-con-cashback-de-hasta-1-507305",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Deel lanza en Colombia una tarjeta para gastar stablecoins con cashback de hasta 1,5%",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "Dólar en Colombia: la semana de mayor volatilidad del año ubica la TRM en 3.498,46 pesos",
+        "url": "https://www.portafolio.co/economia/dolar-en-colombia-la-semana-mas-volatil-del-ano-deja-la-trm-en-3-630-507302",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Dólar en Colombia: la semana más volátil del año deja la TRM en $3.498,46",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "Fallecimientos en carreteras de Colombia subieron 20% en 2026: estas son las fallas más graves",
+        "url": "https://www.portafolio.co/economia/muertes-en-las-vias-de-colombia-aumentaron-20-en-2026-estos-son-los-errores-que-mas-pesan-507297",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Muertes en las vías de Colombia aumentaron 20% en 2026: estos son los errores que más pesan",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "Un ganador de Barranquilla se llevó 120 millones de pesos al acertar el MiLoto",
+        "url": "https://www.portafolio.co/economia/miloto-cayo-en-barranquilla-un-afortunado-gano-120-millones-507295",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "MiLoto cayó en Barranquilla: un afortunado ganó $120 millones",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
       {
         "titulo": "Gobierno busca finiquitar pacto sobre el salario mínimo de 2027 a mediados de diciembre",
         "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-el-gobierno-apunta-a-cerrar-acuerdo-a-mitad-de-diciembre-507288",
@@ -533,79 +603,69 @@
         "publicacion": "2026-11-26",
         "titulo_fuente": "Una nueva agenda de infraestructura: los nuevos sectores de la CCI",
         "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Diálogo con la ministra de Transporte Elsa Noguera en el Congreso Nacional de la Infraestructura",
-        "url": "https://www.portafolio.co/economia/infraestructura/entrevista-con-elsa-noguera-ministra-de-transporte-desde-el-congreso-nacional-de-la-infraestructura-507148",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Entrevista con Elsa Noguera Ministra de Transporte desde el Congreso Nacional de la Infraestructura",
-        "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Asofondos sugiere que el salario mínimo no pase del 7 por ciento con base en inflación y productividad",
-        "url": "https://www.portafolio.co/economia/gobierno/con-nuevos-datos-de-inflacion-y-productividad-asofondos-plantea-que-el-salario-minimo-no-supere-el-507146",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Con nuevos datos de inflación y productividad, Asofondos plantea que el salario mínimo no supere el 7%",
-        "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Gobierno De La Espriella destraba en tiempo récord la cárcel de Riohacha tras cuatro años demorada",
-        "url": "https://www.portafolio.co/economia/infraestructura/en-tiempo-record-gobierno-de-la-espriella-destraba-construccion-de-carcel-de-riohacha-tras-cuatro-anos-de-retrasos-507144",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "En tiempo récord, Gobierno De La Espriella destraba construcción de cárcel de Riohacha tras cuatro años de retrasos",
-        "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Colombia presenta retrasos en usos digitales con potencial económico más allá de la conectividad a internet",
-        "url": "https://www.portafolio.co/economia/gobierno/conectarse-a-internet-no-basta-colombia-tiene-rezagos-en-usos-digitales-con-potencial-economico-507138",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Conectarse a internet no basta: Colombia tiene rezagos en usos digitales con potencial económico",
-        "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Aumento del salario mínimo en 2027: menor aporte de la productividad modificaría los cálculos",
-        "url": "https://www.portafolio.co/economia/finanzas/salario-minimo-del-2027-cifra-de-productividad-modera-su-aporte-al-crecimiento-y-cambiaria-los-calculos-de-aumento-507134",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Salario mínimo del 2027: cifra de productividad modera su aporte al crecimiento y cambiaría los cálculos de aumento",
-        "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "ANI necesitará 31 billones de pesos en 2027 para iniciativas, pero su presupuesto es de 10,8 billones",
-        "url": "https://www.portafolio.co/economia/infraestructura/la-ani-requerira-31-billones-en-2027-para-sus-proyectos-pero-su-presupuesto-asignado-ronda-los-10-8-billones-507135",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "La ANI requerirá $31 billones en 2027 para sus proyectos, pero su presupuesto asignado ronda los $10,8 billones",
-        "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Norma de salvamento: Rumbo acertado mas con trayecto dudoso",
-        "url": "https://www.portafolio.co/economia/crecimiento/ley-de-rescate-en-la-direccion-correcta-pero-con-camino-incierto-507132",
-        "resumen": "",
-        "autor": "Omar g. ahumada rojas",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Ley de rescate: 'En la dirección correcta, pero con camino incierto'",
-        "capturado": "2026-11-26T13:20:54-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "BYD intensifica su crecimiento en Brasil, convertido en centro de prueba de firmas chinas para la región",
+        "url": "https://www.portafolio.co/negocios/vehiculo/byd-acelera-su-expansion-en-brasil-que-se-ha-vuelto-laboratorio-de-las-marcas-chinas-para-conquistar-latinoamerica-507310",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "BYD acelera su expansión en Brasil, que se ha vuelto laboratorio de las marcas chinas para conquistar Latinoamérica",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "Acolfutpro pide la creación de la Tercera División Profesional en Colombia",
+        "url": "https://www.portafolio.co/negocios/acolfutpro-exige-crear-la-tercera-division-profesional-en-colombia-507312",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Acolfutpro exige crear la Tercera División Profesional en Colombia",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "Madera de cuero: ITM y Vélez logran patente para un material que pretende reemplazar la madera",
+        "url": "https://www.portafolio.co/negocios/empresas/madera-de-cuero-itm-y-velez-obtienen-patente-por-un-compuesto-que-busca-sustituir-la-madera-507309",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Madera de cuero: ITM y Vélez obtienen patente por un compuesto que busca sustituir la madera",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "Los $7.196 millones en anticipos y fallas en plan de Petro que apartaron al director de Gecelca",
+        "url": "https://www.portafolio.co/negocios/empresas/los-7-196-millones-en-anticipos-y-las-irregularidades-en-programa-de-petro-que-sacaron-al-presidente-de-gecelca-507301",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Los $7.196 millones en anticipos y las irregularidades en programa de Petro que sacaron al presidente de Gecelca",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "La salsamentaria más vieja de Bogotá, creada en 1939, prevé comercializar seis toneladas decembrinas",
+        "url": "https://www.portafolio.co/negocios/empresas/la-salsamentaria-mas-antigua-de-bogota-fundada-en-1939-espera-vender-seis-toneladas-de-productos-navidenos-507299",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "La salsamentaria más antigua de Bogotá, fundada en 1939, espera vender seis toneladas de productos navideños",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
+      {
+        "titulo": "Kia, la marca líder del año, colocó 1.783 vehículos en el Salón del Automóvil y revela sus éxitos",
+        "url": "https://www.portafolio.co/negocios/vehiculo/kia-la-marca-mas-comprada-del-ano-vendio-1-783-carros-en-el-salon-del-automovil-los-modelos-mas-populares-507293",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Kia, la marca más comprada del año, vendió 1.783 carros en el Salón del Automóvil: los modelos más populares",
+        "capturado": "2026-11-28T13:41:21-05:00"
+      },
       {
         "titulo": "En diciembre Colombia sellaría pacto comercial con EE. UU. para aumentar ventas externas sin arancel",
         "url": "https://www.portafolio.co/negocios/comercio/colombia-firmaria-en-diciembre-un-acuerdo-comercial-con-ee-uu-para-ampliar-las-exportaciones-con-arancel-cero-507278",
@@ -1144,66 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-11-24",
         "titulo_fuente": "Colombia, protagonista en la operación internacional de Oxxo que proyecta crecer 20% este año en el país",
-        "capturado": "2026-11-24T17:40:19-05:00"
-      },
-      {
-        "titulo": "Crecimiento de buses eléctricos en Colombia: más de 1900 automotores circulando y su impacto acústico",
-        "url": "https://www.portafolio.co/negocios/vehiculo/la-expansion-de-los-buses-electricos-en-colombia-mas-de-1-900-vehiculos-rodando-y-su-influencia-en-el-ruido-507020",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-11-24",
-        "titulo_fuente": "La expansión de los buses eléctricos en Colombia: más de 1.900 vehículos rodando y su influencia en el ruido",
-        "capturado": "2026-11-24T17:40:19-05:00"
-      },
-      {
-        "titulo": "GeoPark coloca bonos High Yield por 550 millones de dólares con plazo al año 2033",
-        "url": "https://www.portafolio.co/negocios/empresas/geopark-emite-bonos-high-yield-por-usd-550-millones-con-vencimiento-en-507015",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-24",
-        "titulo_fuente": "GeoPark emite bonos High Yield por USD 550 millones con vencimiento en 2033",
-        "capturado": "2026-11-24T17:40:19-05:00"
-      },
-      {
-        "titulo": "Luz Stella Murgas se presenta al Portafolio Business Forum para debatir sobre inversión y empresas",
-        "url": "https://www.portafolio.co/negocios/empresas/luz-stella-murgas-llega-al-portafolio-business-forum-para-analizar-los-retos-de-inversion-y-crecimiento-empresarial-506994",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-24",
-        "titulo_fuente": "Luz Stella Murgas llega al Portafolio Business Forum para analizar los retos de inversión y crecimiento empresarial",
-        "capturado": "2026-11-24T17:40:19-05:00"
-      },
-      {
-        "titulo": "Cámaras de Comercio caribeñas promueven plan unificado para posicionar la zona como polo energético",
-        "url": "https://www.portafolio.co/negocios/comercio/camaras-de-comercio-del-caribe-impulsan-agenda-conjunta-para-consolidar-a-la-region-como-hub-energetico-507002",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-24",
-        "titulo_fuente": "Cámaras de Comercio del Caribe impulsan agenda conjunta para consolidar a la región como hub energético",
-        "capturado": "2026-11-24T17:40:19-05:00"
-      },
-      {
-        "titulo": "Firma nacional pacta alianza con la administración de Nayib Bukele para integrar IA al Estado salvadoreño",
-        "url": "https://www.portafolio.co/negocios/empresas/empresa-colombiana-firma-alianza-con-gobierno-de-el-salvador-para-llevar-ia-a-la-gestion-publica-durante-dos-anos-507003",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-24",
-        "titulo_fuente": "Empresa colombiana firma alianza con Gobierno de Nayib Bukele en El Salvador para llevar IA a la gestión pública",
-        "capturado": "2026-11-24T17:40:19-05:00"
-      },
-      {
-        "titulo": "Tributo del 19 % al cine amenazaría 5.800 puestos de trabajo en el país",
-        "url": "https://www.portafolio.co/negocios/empresas/iva-del-19-a-las-boletas-de-cine-pondria-en-riesgo-5-800-empleos-en-colombia-506999",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-24",
-        "titulo_fuente": "IVA del 19 % a las boletas de cine pondría en riesgo 5.800 empleos en Colombia",
         "capturado": "2026-11-24T17:40:19-05:00"
       }
     ]
