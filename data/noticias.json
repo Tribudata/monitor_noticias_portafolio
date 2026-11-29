@@ -1,9 +1,49 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-11-29T02:49:51-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-11-29T11:44:09-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Tras US$60 millones dejados por la Sudamericana en Barranquilla, Alejandro Char busca la final de la Libertadores",
+        "url": "https://www.portafolio.co/economia/regiones/tras-us-60-millones-que-dejo-la-sudamericana-en-barranquilla-alejandro-char-gestiona-la-final-de-la-libertadores-507334",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Regiones",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Tras US$60 millones que dejó la Sudamericana en Barranquilla, Alejandro Char gestiona la final de la Libertadores",
+        "capturado": "2026-11-29T11:44:09-05:00"
+      },
+      {
+        "titulo": "Ecopetrol lanza bonos por US$2.000 millones y obtiene una demanda histórica de casi US$7.000 millones",
+        "url": "https://www.portafolio.co/economia/gobierno/ecopetrol-emite-bonos-por-us-2-000-millones-y-recibe-demanda-record-de-casi-us-7-000-millones-507333",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Ecopetrol emite bonos por US$2.000 millones y recibe demanda récord de casi US$7.000 millones",
+        "capturado": "2026-11-29T11:44:09-05:00"
+      },
+      {
+        "titulo": "IVA a vehículos eléctricos: Aconauto alerta una disminución en el recaudo",
+        "url": "https://www.portafolio.co/economia/iva-a-vehiculos-electricos-aconauto-advierte-caida-del-recaudo-507331",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "IVA a vehículos eléctricos: Aconauto advierte caída del recaudo",
+        "capturado": "2026-11-29T11:44:09-05:00"
+      },
+      {
+        "titulo": "Salario solidario: la iniciativa de De La Espriella para los trabajadores informales",
+        "url": "https://www.portafolio.co/economia/gobierno/salario-solidario-la-propuesta-de-de-la-espriella-para-los-informales-507328",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Salario solidario: la propuesta de De La Espriella para los informales",
+        "capturado": "2026-11-29T11:44:09-05:00"
+      },
       {
         "titulo": "Embalses colombianos caen al 75,98 % y Minminas comunica normas de ahorro eléctrico",
         "url": "https://www.portafolio.co/economia/gobierno/embalses-en-colombia-bajan-al-75-98-minminas-anuncia-nuevas-medidas-de-ahorro-de-energia-507325",
@@ -563,49 +603,29 @@
         "publicacion": "2026-11-26",
         "titulo_fuente": "Invima pide no consumir cócteles servidos con jeringas: incumplen la norma",
         "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Gobierno empieza debate sobre salario mínimo de 2027 evaluando productividad y sectores",
-        "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-gobierno-inicia-discusion-con-cifras-de-productividad-y-analisis-de-los-sectores-507175",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Salario mínimo de 2027: Gobierno inicia discusión con cifras de productividad y análisis de los sectores",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Emisor asegura que la existencia de billetes de diez mil pesos no bajó y por el contrario aumentó 0,4 por ciento",
-        "url": "https://www.portafolio.co/economia/finanzas/banco-de-la-republica-dice-que-no-ha-caido-la-disponibilidad-de-billetes-de-10-000-y-en-cambio-ha-subido-el-0-507170",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Banco de la República dice que no ha caído la disponibilidad de billetes de $10.000 y en cambio ha subido el 0,4%",
-        "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Mercado bursátil local mostraría un retorno potencial de 17,8 por ciento en 2027, prevé Grupo Cibest",
-        "url": "https://www.portafolio.co/economia/finanzas/bolsa-colombiana-tendria-potencial-de-retorno-de-17-8-en-2027-segun-proyeccion-de-grupo-cibest-507164",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Bolsa colombiana tendría potencial de retorno de 17,8% en 2027, según proyección de Grupo Cibest",
-        "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Analac busca que la ciudadanía identifique la leche local mediante un sello para productos nacionales",
-        "url": "https://www.portafolio.co/economia/agro/analac-quiere-que-los-colombianos-sepan-que-leche-consumen-propone-sello-para-lacteos-de-origen-nacional-507165",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Analac quiere que los colombianos sepan qué leche consumen: propone sello para lácteos de origen nacional",
-        "capturado": "2026-11-26T13:20:54-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Semana crucial para Nvidia con evento tecnológico y citaciones en el Congreso de Estados Unidos",
+        "url": "https://www.portafolio.co/negocios/empresas/la-semana-clave-de-nvidia-conferencia-tecnologica-y-audiencias-en-el-congreso-de-ee-uu-507336",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "La semana clave de Nvidia: conferencia tecnológica y audiencias en el Congreso de EE. UU.",
+        "capturado": "2026-11-29T11:44:09-05:00"
+      },
+      {
+        "titulo": "Compañías de tecnología y finanzas manifiestan deseo de crecer en Venezuela",
+        "url": "https://www.portafolio.co/negocios/empresas/empresas-tecnologicas-y-financieras-muestran-interes-en-expandirse-en-venezuela-507332",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Empresas tecnológicas y financieras muestran interés en expandirse en Venezuela",
+        "capturado": "2026-11-29T11:44:09-05:00"
+      },
       {
         "titulo": "Salitre Mágico arranca su Festival de Navidad con nieve, un millón de luces y tarifas desde $23.000 en Bogotá",
         "url": "https://www.portafolio.co/negocios/empresas/salitre-magico-inicia-su-festival-de-navidad-con-nieve-mas-de-un-millon-de-luces-y-planes-desde-23-000-en-bogota-507323",
@@ -1185,26 +1205,6 @@
         "publicacion": "2026-11-25",
         "titulo_fuente": "Grupo Éxito se alía con Baobab para llevar el diseño colombiano a sus marcas de moda y hogar",
         "capturado": "2026-11-25T10:54:27-05:00"
-      },
-      {
-        "titulo": "Ventas por $3 billones dejarían Black Friday y Cyber Monday en el país, mas fallas traerían gran pérdida",
-        "url": "https://www.portafolio.co/negocios/comercio/black-friday-y-cyber-monday-moverian-3-billones-en-colombia-pero-estos-errores-podrian-generar-perdidas-enormes-507051",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Black Friday y Cyber Monday moverían $3 billones en Colombia, pero estos errores podrían generar pérdidas enormes",
-        "capturado": "2026-11-25T10:54:27-05:00"
-      },
-      {
-        "titulo": "Por qué las compañías desaprovechan a los mayores de 55 años y el talento no expira",
-        "url": "https://www.portafolio.co/negocios/empresas/el-talento-no-tiene-fecha-de-vencimiento-por-que-las-empresas-estan-desaprovechando-a-los-mayores-de-55-anos-507035",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-24",
-        "titulo_fuente": "El talento no tiene fecha de vencimiento: por qué las empresas están desaprovechando a los mayores de 55 años",
-        "capturado": "2026-11-25T00:13:56-05:00"
       }
     ]
   }
