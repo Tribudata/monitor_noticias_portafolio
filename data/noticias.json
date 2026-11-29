@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-11-28T13:41:21-05:00",
-  "nuevos_en_esta_corrida": 13,
+  "actualizado": "2026-11-28T19:14:26-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Embalses colombianos caen al 75,98 % y Minminas comunica normas de ahorro eléctrico",
+        "url": "https://www.portafolio.co/economia/gobierno/embalses-en-colombia-bajan-al-75-98-minminas-anuncia-nuevas-medidas-de-ahorro-de-energia-507325",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Embalses en Colombia bajan al 75,98 %: Minminas anuncia nuevas medidas de ahorro de energía",
+        "capturado": "2026-11-28T19:14:26-05:00"
+      },
+      {
+        "titulo": "Alzas en peajes de Chusacá y Chinauta desde diciembre: entérese de los precios",
+        "url": "https://www.portafolio.co/economia/regiones/peajes-de-chusaca-y-chinauta-subiran-desde-diciembre-conozca-las-nuevas-tarifas-507321",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Peajes de Chusacá y Chinauta subirán desde diciembre: conozca las nuevas tarifas",
+        "capturado": "2026-11-28T19:14:26-05:00"
+      },
+      {
+        "titulo": "Medellín prende su alumbrado navideño: 11,5 millones de bombillos y 36.000 figuras brillan",
+        "url": "https://www.portafolio.co/economia/regiones/medellin-encendio-sus-alumbrados-de-navidad-11-5-millones-de-luces-y-36-000-figuras-iluminan-la-ciudad-507319",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Regiones",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Medellín encendió sus alumbrados de Navidad: 11,5 millones de luces y 36.000 figuras iluminan la ciudad",
+        "capturado": "2026-11-28T19:14:26-05:00"
+      },
       {
         "titulo": "Alerta por pólvora en Colombia: más de 1.700 menores lesionados en cuatro temporadas navideñas",
         "url": "https://www.portafolio.co/economia/regiones/alerta-por-polvora-en-colombia-mas-de-1-700-menores-han-resultado-lesionados-en-cuatro-temporadas-navidenas-507316",
@@ -573,39 +603,29 @@
         "publicacion": "2026-11-26",
         "titulo_fuente": "Analac quiere que los colombianos sepan qué leche consumen: propone sello para lácteos de origen nacional",
         "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Firma Emergent Cold LatAm destina trece millones de dólares en Yumbo, Valle del Cauca, para nueva obra",
-        "url": "https://www.portafolio.co/economia/regiones/multinacional-emergent-cold-latam-invierte-us-13-millones-en-yumbo-en-el-valle-del-cauca-asi-es-su-nueva-megaobra-507150",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Regiones",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Multinacional Emergent Cold LatAm invierte US$13 millones en Yumbo, en el Valle del Cauca: así es su nueva megaobra",
-        "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Desde 2015, cerca del setenta por ciento de naciones redujo el interés en educación dentro de su presupuesto, dice Unesco",
-        "url": "https://www.portafolio.co/economia/desde-el-2015-cerca-del-70-de-los-paises-bajo-la-prioridad-de-la-educacion-en-su-gasto-publico-segun-la-unesco-507141",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Desde el 2015, cerca del 70% de los países bajó la prioridad de la educación en su gasto público, según la Unesco",
-        "capturado": "2026-11-26T13:20:54-05:00"
-      },
-      {
-        "titulo": "Una nueva agenda de infraestructura: los nuevos sectores de la CCI",
-        "url": "https://www.portafolio.co/economia/infraestructura/una-nueva-agenda-de-infraestructura-los-nuevos-sectores-de-la-cci-507157",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Una nueva agenda de infraestructura: los nuevos sectores de la CCI",
-        "capturado": "2026-11-26T13:20:54-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Salitre Mágico arranca su Festival de Navidad con nieve, un millón de luces y tarifas desde $23.000 en Bogotá",
+        "url": "https://www.portafolio.co/negocios/empresas/salitre-magico-inicia-su-festival-de-navidad-con-nieve-mas-de-un-millon-de-luces-y-planes-desde-23-000-en-bogota-507323",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Salitre Mágico inicia su Festival de Navidad con nieve, más de un millón de luces y planes desde $23.000 en Bogotá",
+        "capturado": "2026-11-28T19:14:26-05:00"
+      },
+      {
+        "titulo": "CasaLuker exhibe sus 120 años en Chocoshow y el plan que elevó un 16 % las ganancias de 1.599 familias cacaoteras",
+        "url": "https://www.portafolio.co/negocios/empresas/casaluker-lleva-sus-120-anos-a-chocoshow-el-programa-que-aumento-16-los-ingresos-de-1-599-familias-cacaocultoras-507320",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "CasaLuker lleva sus 120 años a Chocoshow: el programa que aumentó 16 % los ingresos de 1.599 familias cacaocultoras",
+        "capturado": "2026-11-28T19:14:26-05:00"
+      },
       {
         "titulo": "BYD intensifica su crecimiento en Brasil, convertido en centro de prueba de firmas chinas para la región",
         "url": "https://www.portafolio.co/negocios/vehiculo/byd-acelera-su-expansion-en-brasil-que-se-ha-vuelto-laboratorio-de-las-marcas-chinas-para-conquistar-latinoamerica-507310",
@@ -1185,26 +1205,6 @@
         "publicacion": "2026-11-24",
         "titulo_fuente": "El talento no tiene fecha de vencimiento: por qué las empresas están desaprovechando a los mayores de 55 años",
         "capturado": "2026-11-25T00:13:56-05:00"
-      },
-      {
-        "titulo": "Acciones de Nvidia bajan un 7% tras la vuelta de Jensen Huang y crecen las dudas sobre su porvenir",
-        "url": "https://www.portafolio.co/negocios/empresas/accion-de-nvidia-cae-un-7-pese-al-regreso-de-jensen-huang-y-aumentan-las-dudas-sobre-su-futuro-507022",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-24",
-        "titulo_fuente": "Acción de Nvidia cae un 7% pese al regreso de Jensen Huang y aumentan las dudas sobre su futuro",
-        "capturado": "2026-11-24T17:40:19-05:00"
-      },
-      {
-        "titulo": "Oxxo destaca en Colombia con su movida global y prevé elevar sus ventas locales un 20% en el año",
-        "url": "https://www.portafolio.co/negocios/comercio/colombia-protagonista-en-la-operacion-internacional-de-oxxo-que-proyecta-crecer-20-este-ano-en-el-pais-507009",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-24",
-        "titulo_fuente": "Colombia, protagonista en la operación internacional de Oxxo que proyecta crecer 20% este año en el país",
-        "capturado": "2026-11-24T17:40:19-05:00"
       }
     ]
   }
