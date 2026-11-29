@@ -1,9 +1,89 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-11-29T11:44:09-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-11-29T17:59:17-05:00",
+  "nuevos_en_esta_corrida": 17,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Transferport sugiere ampliar el corredor La Dorada-Chiriguaná y pagarlo con transporte de carga",
+        "url": "https://www.portafolio.co/economia/infraestructura/el-tren-se-convierte-en-ferroducto-transferport-propone-expandir-la-dorada-chiriguana-y-financiarla-con-la-carga-507216",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "'El tren se convierte en ferroducto': Transferport propone expandir La Dorada–Chiriguaná y financiarla con la carga",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Aumento del 23% en el salario mínimo genera tensión entre gremios y sindicatos para el 2027",
+        "url": "https://www.portafolio.co/economia/subida-de-23-en-salario-minimo-tensa-posiciones-entre-empresarios-y-trabajadores-de-cara-a-la-negociacion-de-507294",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Subida de 23% en salario mínimo tensa posiciones entre empresarios y trabajadores de cara a la negociación de 2027",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Ministro de Comercio viaja a Panamá para gestionar el regreso del ensamblaje de Isuzu",
+        "url": "https://www.portafolio.co/economia/infraestructura/nada-es-imposible-ministro-de-comercio-busca-en-panama-que-isuzu-vuelva-a-ensamblar-carros-en-colombia-507335",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "'Nada es imposible': ministro de Comercio busca en Panamá que Isuzu vuelva a ensamblar carros en Colombia",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Makro inicia la temporada navideña con rebajas en tecnología, juguetes y mercado",
+        "url": "https://www.portafolio.co/economia/black-days-2026-makro-adelanta-las-compras-de-navidad-con-descuentos-en-despensa-tecnologia-y-juguetes-507349",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Black Days 2026: Makro adelanta las compras de Navidad con descuentos en despensa, tecnología y juguetes",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "ANT plantea subir el patrimonio requerido para tierras gratis de $71,6 a $437,7 millones",
+        "url": "https://www.portafolio.co/economia/agro/ant-propone-elevar-de-71-6-millones-a-437-7-millones-el-patrimonio-para-acceder-a-tierras-gratuitas-en-colombia-507345",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Agro",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "ANT propone elevar de $71,6 millones a $437,7 millones el patrimonio para acceder a tierras gratuitas en Colombia",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Afectados por el sismo en Cali recibirán el tercer desembolso desde el día indicado",
+        "url": "https://www.portafolio.co/economia/regiones/damnificados-del-terremoto-en-cali-recibiran-el-tercer-pago-a-partir-de-esta-fecha-507344",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Damnificados del terremoto en Cali recibirán el tercer pago a partir de esta fecha",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Tributos saludables en Colombia suman $8,17 billones en tres años y dudan sobre el cambio en consumo",
+        "url": "https://www.portafolio.co/economia/impuestos/impuestos-saludables-en-colombia-han-recaudado-8-17-billones-en-tres-anos-pero-que-tanto-cambio-el-consumo-507342",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Impuestos saludables en Colombia han recaudado $8,17 billones en tres años, pero ¿qué tanto cambió el consumo?",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Demolición de la torre Invico en Pereira: adiós a un símbolo con más de medio siglo de historia",
+        "url": "https://www.portafolio.co/economia/regiones/implosion-del-edificio-invico-en-pereira-asi-fue-el-adios-a-un-icono-de-mas-de-50-anos-507343",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Implosión del edificio Invico en Pereira: así fue el adiós a un ícono de más de 50 años",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
       {
         "titulo": "Tras US$60 millones dejados por la Sudamericana en Barranquilla, Alejandro Char busca la final de la Libertadores",
         "url": "https://www.portafolio.co/economia/regiones/tras-us-60-millones-que-dejo-la-sudamericana-en-barranquilla-alejandro-char-gestiona-la-final-de-la-libertadores-507334",
@@ -523,89 +603,99 @@
         "publicacion": "2026-11-26",
         "titulo_fuente": "Black Friday 2026: órdenes en Rappi se dispararon 46% y estas son las cinco claves para comprar sin pagar de más",
         "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Proindesa sugiere cambios en las normas para fomentar la infraestructura del sector privado",
-        "url": "https://www.portafolio.co/economia/infraestructura/proindesa-plantea-ajustes-normativos-para-impulsar-la-infraestructura-privada-507198",
-        "resumen": "",
-        "autor": "Omar g. ahumada rojas",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Proindesa plantea ajustes normativos para impulsar la infraestructura privada",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Fedegán contesta al Minagricultura y afirma que sí suministró datos del Fondo Nacional del Ganado",
-        "url": "https://www.portafolio.co/economia/gobierno/fedegan-responde-al-ministerio-de-agricultura-y-asegura-que-si-entrego-informacion-del-fondo-nacional-del-ganado-507187",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Fedegán responde al Ministerio de Agricultura y asegura que sí entregó información del Fondo Nacional del Ganado",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Colombianos laboran menos tiempo pero rinden más por hora ante la discusión del salario mínimo",
-        "url": "https://www.portafolio.co/economia/los-colombianos-trabajan-menos-horas-pero-son-mas-productivos-por-hora-asi-llega-el-debate-del-salario-minimo-507186",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Los colombianos trabajan menos horas, pero son más productivos por hora: así llega el debate del salario mínimo",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Abren en Barranquilla la mayor granja solar de una universidad en territorio colombiano",
-        "url": "https://www.portafolio.co/economia/regiones/inauguran-en-barranquilla-la-granja-solar-universitaria-mas-grande-de-colombia-507185",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Inauguran en Barranquilla la granja solar universitaria más grande de Colombia",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "KfW de Alemania dará $3.200 millones para la Línea 4 del Metro de Bogotá y así progresa el proyecto",
-        "url": "https://www.portafolio.co/economia/infraestructura/banco-aleman-kfw-aportara-3-200-millones-para-la-linea-4-del-metro-de-bogota-asi-avanzara-la-iniciativa-507183",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Banco alemán KfW aportará $3.200 millones para la Línea 4 del Metro de Bogotá: así avanzará la iniciativa",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Bogotá y Cundinamarca invertirán 45,7 billones de pesos en metro, TransMilenio y nuevas vías",
-        "url": "https://www.portafolio.co/economia/metro-transmilenio-y-nuevas-vias-la-apuesta-de-45-7-billones-que-busca-transformar-bogota-y-cundinamarca-507181",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Metro, TransMilenio y nuevas vías: la apuesta de $45,7 billones que busca transformar Bogotá y Cundinamarca",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Valle del Cauca asigna 7.140 millones de pesos para restaurar caficultura golpeada por sismo",
-        "url": "https://www.portafolio.co/economia/agro/valle-del-cauca-destina-7-140-millones-para-recuperar-la-caficultura-afectada-por-el-terremoto-507179",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Valle del Cauca destina $7.140 millones para recuperar la caficultura afectada por el terremoto",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Invima solicita evitar cócteles ofrecidos con jeringas por violar la reglamentación",
-        "url": "https://www.portafolio.co/economia/gobierno/invima-pide-no-consumir-cocteles-servidos-con-jeringas-incumplen-la-norma-507177",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Invima pide no consumir cócteles servidos con jeringas: incumplen la norma",
-        "capturado": "2026-11-26T20:51:52-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Comfama alcanza dos millones de préstamos y entrega 2,2 billones de pesos en diez años",
+        "url": "https://www.portafolio.co/negocios/empresas/comfama-supera-los-2-millones-de-creditos-y-desembolsa-2-2-billones-en-una-decada-507361",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Comfama supera los 2 millones de créditos y desembolsa $2,2 billones en una década",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Aparece un nuevo puesto de trabajo en las oficinas llamado Community Host",
+        "url": "https://www.portafolio.co/negocios/empresas/community-host-el-nuevo-cargo-que-surge-en-los-espacios-laborales-507360",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Community Host, el nuevo cargo que surge en los espacios laborales",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Innovación: Crean reactor nacional con luz solar para sacar contaminantes del agua",
+        "url": "https://www.portafolio.co/negocios/comercio/innovacion-patentan-reactor-colombiano-que-usa-luz-solar-para-eliminar-contaminantes-persistentes-del-agua-507359",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Innovación: Patentan reactor colombiano que usa luz solar para eliminar contaminantes persistentes del agua",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Esto proyecta comercializar la salsamentaria más longeva de Bogotá en Navidad",
+        "url": "https://www.portafolio.co/negocios/empresas/para-la-navidad-esto-es-lo-que-espera-vender-la-salsamentaria-mas-antigua-de-bogota-507358",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Para la Navidad: esto es lo que espera vender la salsamentaria más antigua de Bogotá",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "El 84 % de las compañías evalúa a sus compradores, aunque hay desafíos en la experiencia",
+        "url": "https://www.portafolio.co/negocios/empresas/el-84-de-las-empresas-mide-la-satisfaccion-de-sus-clientes-pero-persisten-retos-para-que-mejore-la-experiencia-507351",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "El 84 % de las empresas mide la satisfacción de sus clientes, pero persisten retos para que mejore la experiencia",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Hallan muerto a minero tras 43 horas atrapado en yacimiento aurífero antioqueño",
+        "url": "https://www.portafolio.co/negocios/industrias/luego-de-43-horas-encuentran-sin-vida-a-minero-atrapado-en-una-mina-de-oro-en-antioquia-507348",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Industrias",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Luego de 43 horas, encuentran sin vida a minero atrapado en una mina de oro en Antioquia",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Smart Fit invirtió $6.000 millones en obra de saneamiento en Urabá por medio de Obras por Impuestos",
+        "url": "https://www.portafolio.co/negocios/empresas/smart-fit-destino-6-000-millones-a-proyecto-de-saneamiento-en-uraba-mediante-obras-por-impuestos-507346",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Smart Fit destinó $6.000 millones a proyecto de saneamiento en Urabá mediante Obras por Impuestos",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Premiarán el pago puntual: presentan escalafón para exaltar a compañías cumplidas",
+        "url": "https://www.portafolio.co/negocios/empresas/pagar-a-tiempo-tendra-reconocimiento-lanzan-ranking-para-destacar-a-empresas-cumplidas-507341",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Pagar a tiempo tendrá reconocimiento: lanzan ranking para destacar a empresas cumplidas",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
+      {
+        "titulo": "Nuestro Bogotá integra a Decathlon como tienda ancla y prevé subir en 110.000 los visitantes en Navidad",
+        "url": "https://www.portafolio.co/negocios/empresas/nuestro-bogota-suma-a-decathlon-como-tienda-ancla-y-proyecta-un-aumento-de-110-000-visitantes-en-navidad-507340",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "Nuestro Bogotá suma a Decathlon como 'tienda ancla' y proyecta un aumento de 110.000 visitantes en Navidad",
+        "capturado": "2026-11-29T17:59:17-05:00"
+      },
       {
         "titulo": "Semana crucial para Nvidia con evento tecnológico y citaciones en el Congreso de Estados Unidos",
         "url": "https://www.portafolio.co/negocios/empresas/la-semana-clave-de-nvidia-conferencia-tecnologica-y-audiencias-en-el-congreso-de-ee-uu-507336",
@@ -1115,96 +1205,6 @@
         "publicacion": "2026-11-25",
         "titulo_fuente": "Latam lanza ofertas de Black Friday con vuelos nacionales desde $71.810 y descuentos de hasta 63 %",
         "capturado": "2026-11-25T18:59:26-05:00"
-      },
-      {
-        "titulo": "Expoartesanías 2026 prevé más de 65.000 asistentes y congregará a 800 artesanos en Bogotá",
-        "url": "https://www.portafolio.co/negocios/comercio/expoartesanias-2026-espera-mas-de-65-000-visitantes-y-reunira-a-800-expositores-en-bogota-507096",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Expoartesanías 2026 espera más de 65.000 visitantes y reunirá a 800 expositores en Bogotá",
-        "capturado": "2026-11-25T18:59:26-05:00"
-      },
-      {
-        "titulo": "Por el costo de una función de cine, los nacionales lograrán desplazarse por la nación en Black Friday",
-        "url": "https://www.portafolio.co/negocios/comercio/por-el-precio-de-una-ida-al-cine-los-colombianos-podran-viajar-por-el-pais-durante-el-black-friday-507084",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Por el precio de una ida al cine, los colombianos podrán viajar por el país durante el Black Friday",
-        "capturado": "2026-11-25T18:59:26-05:00"
-      },
-      {
-        "titulo": "JetSMART ofrece rebajas por Black Friday: revise rutas, días y trayectos desde $45.942",
-        "url": "https://www.portafolio.co/negocios/comercio/jetsmart-lanza-descuentos-de-black-friday-consulte-destinos-fechas-y-vuelos-desde-45-942-507082",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "JetSMART lanza descuentos de Black Friday: consulte destinos, fechas y vuelos desde $45.942",
-        "capturado": "2026-11-25T18:59:26-05:00"
-      },
-      {
-        "titulo": "Gerardo Hernández reemplaza a María Lorena Gutiérrez en la dirección del Grupo Aval",
-        "url": "https://www.portafolio.co/negocios/empresas/maria-lorena-gutierrez-deja-la-presidencia-del-grupo-aval-y-gerardo-hernandez-asume-las-riendas-507081",
-        "resumen": "",
-        "autor": "Redaccion portafolio",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "María Lorena Gutiérrez deja la presidencia del Grupo Aval y Gerardo Hernández asume las riendas",
-        "capturado": "2026-11-25T10:54:27-05:00"
-      },
-      {
-        "titulo": "En qué va el centro de datos hiperescala propuesto por Grupo Zona Franca Bogotá",
-        "url": "https://www.portafolio.co/negocios/comercio/en-que-esta-el-hub-hiperescala-presentado-por-grupo-zona-franca-bogota-507080",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "¿En qué está el hub hiperescala presentado por Grupo Zona Franca Bogotá?",
-        "capturado": "2026-11-25T10:54:27-05:00"
-      },
-      {
-        "titulo": "Éxito de Cartagena reanuda actividades tras 18 horas retenido y la compañía emite comunicado",
-        "url": "https://www.portafolio.co/negocios/empresas/luego-de-las-18-horas-de-secuestro-exito-de-cartagena-vuelve-a-operar-asi-se-pronuncio-la-empresa-507074",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Luego de las 18 horas de secuestro, Éxito de Cartagena vuelve a operar: así se pronunció la empresa",
-        "capturado": "2026-11-25T10:54:27-05:00"
-      },
-      {
-        "titulo": "Fintech nacional extiende giros a 46 naciones para aceptar fondos de EE. UU., Europa y Latam",
-        "url": "https://www.portafolio.co/negocios/empresas/fintech-colombiana-amplia-pagos-a-46-paises-asi-podran-recibir-dinero-desde-ee-uu-europa-y-america-latina-507072",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Fintech colombiana amplía pagos a 46 países: así podrán recibir dinero desde EE. UU., Europa y América Latina",
-        "capturado": "2026-11-25T10:54:27-05:00"
-      },
-      {
-        "titulo": "Balance de la Milagro Week: 29 iniciativas adicionales por US$18.000 millones persiguen capital",
-        "url": "https://www.portafolio.co/negocios/inversion/siguen-resultados-de-la-milagro-week-otros-29-proyectos-por-us-18-000-millones-buscan-inversionistas-507065",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Inversion",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Siguen resultados de la Milagro Week: otros 29 proyectos por US$18.000 millones buscan inversionistas",
-        "capturado": "2026-11-25T10:54:27-05:00"
-      },
-      {
-        "titulo": "Grupo Éxito y Baobab se unen para integrar diseño colombiano en sus colecciones de moda y hogar",
-        "url": "https://www.portafolio.co/negocios/empresas/grupo-exito-se-alia-con-baobab-para-llevar-el-diseno-colombiano-a-sus-marcas-de-moda-y-hogar-507056",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Grupo Éxito se alía con Baobab para llevar el diseño colombiano a sus marcas de moda y hogar",
-        "capturado": "2026-11-25T10:54:27-05:00"
       }
     ]
   }
