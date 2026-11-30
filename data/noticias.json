@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-11-29T17:59:17-05:00",
-  "nuevos_en_esta_corrida": 17,
+  "actualizado": "2026-11-29T23:05:43-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Economía": [
       {
@@ -607,6 +607,16 @@
     ],
     "Negocios": [
       {
+        "titulo": "D1 destina 1.187 millones de pesos para apoyar a los afectados por el temblor en Buenaventura",
+        "url": "https://www.portafolio.co/negocios/empresas/d1-avanza-en-su-ayuda-a-damnificados-por-el-sismo-anuncia-1-187-millones-en-buenaventura-507362",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-29",
+        "titulo_fuente": "D1 avanza en su ayuda a damnificados por el sismo: anuncia $1.187 millones en Buenaventura",
+        "capturado": "2026-11-29T23:05:43-05:00"
+      },
+      {
         "titulo": "Comfama alcanza dos millones de préstamos y entrega 2,2 billones de pesos en diez años",
         "url": "https://www.portafolio.co/negocios/empresas/comfama-supera-los-2-millones-de-creditos-y-desembolsa-2-2-billones-en-una-decada-507361",
         "resumen": "",
@@ -1194,16 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-11-25",
         "titulo_fuente": "Acero asiático gana terreno en Colombia: importaciones llegaron a 310.000 toneladas en 2025 y genera alarmas",
-        "capturado": "2026-11-25T18:59:26-05:00"
-      },
-      {
-        "titulo": "Latam inicia rebajas de Black Friday con trayectos locales desde $71.810 y rebajas hasta del 63 %",
-        "url": "https://www.portafolio.co/negocios/comercio/latam-lanza-ofertas-de-black-friday-con-vuelos-nacionales-desde-71-810-y-descuentos-de-hasta-507091",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Latam lanza ofertas de Black Friday con vuelos nacionales desde $71.810 y descuentos de hasta 63 %",
         "capturado": "2026-11-25T18:59:26-05:00"
       }
     ]
