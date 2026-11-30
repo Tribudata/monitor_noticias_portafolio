@@ -1,9 +1,119 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-11-29T23:05:43-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-11-30T10:58:06-05:00",
+  "nuevos_en_esta_corrida": 15,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Listado de universidades 2026: siete de las diez mejores en investigación en Colombia son públicas",
+        "url": "https://www.portafolio.co/economia/ranking-de-universidades-2026-publicas-ocupan-siete-de-los-diez-primeros-puestos-en-investigacion-en-colombia-507379",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Ranking de universidades 2026: públicas ocupan siete de los diez primeros puestos en investigación en Colombia",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Tasa de desempleo en Colombia subió en octubre de 2026 y llegó a 8,4% de acuerdo con el Dane",
+        "url": "https://www.portafolio.co/economia/desempleo-en-colombia-en-octubre-del-2026-volvio-a-subir-y-se-ubico-en-8-4-segun-el-dane-507382",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Desempleo en Colombia: en octubre del 2026 volvió a subir y se ubicó en 8,4% según el Dane",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Cerveza en Colombia alcanzaría un alza de hasta 53% por ley de rescate fiscal debido a este motivo",
+        "url": "https://www.portafolio.co/economia/cerveza-en-colombia-podria-subir-hasta-53-por-ley-de-rescate-fiscal-esta-es-la-razon-507380",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Cerveza en Colombia podría subir hasta 53% por ley de rescate fiscal: esta es la razón",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Qué le espera al sector cafetero en Colombia",
+        "url": "https://www.portafolio.co/economia/agro/que-viene-para-la-caficultura-colombiana-507378",
+        "resumen": "",
+        "autor": "Omar g. ahumada rojas",
+        "subseccion": "Agro",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "¿Qué viene para la caficultura colombiana?",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "La realidad sobre la presunta desaparición de la mitad de empleados con salario mínimo, de acuerdo con Oviedo",
+        "url": "https://www.portafolio.co/economia/juan-daniel-oviedo-desmiente-que-haya-desaparecido-la-mitad-de-quienes-ganan-el-salario-minimo-507376",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "La verdad detrás de la supuesta desaparición de la mitad de trabajadores que ganan el salario mínimo, según Oviedo",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Jaime Vives deja la presidencia de Coljuegos: Ejecutivo acepta su salida y designa a José Andrés Caballero",
+        "url": "https://www.portafolio.co/economia/gobierno/jaime-vives-sale-de-la-presidencia-de-coljuegos-gobierno-acepta-renuncia-y-deja-encargado-a-jose-andres-caballero-507375",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Jaime Vives sale de la presidencia de Coljuegos: Gobierno acepta renuncia y deja encargado a José Andrés Caballero",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Directivos de la Andi dialogan con el vicepresidente sobre la iniciativa gremial de 48,8 billones",
+        "url": "https://www.portafolio.co/economia/finanzas/ley-de-rescate-economico-andi-propone-un-esfuerzo-empresarial-de-48-8-billones-entre-los-anos-2027-y-507374",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Andi se reúne con el vicepresidente para aterrizar propuesta de $48,8 billones de empresarios en la Ley de Rescate",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Declaran Bien de Interés Cultural la máquina de escribir usada por Gabriel García Márquez",
+        "url": "https://www.portafolio.co/economia/gobierno/maquina-de-escribir-de-garcia-marquez-fue-declarada-bien-de-interes-cultural-507373",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Máquina de escribir de García Márquez fue declarada Bien de Interés Cultural",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "José Antonio Ocampo sugiere mayores recortes e ingresos en los comentarios a la Ley de Rescate",
+        "url": "https://www.portafolio.co/economia/finanzas/luces-y-sombras-de-la-ley-de-rescate-economico-segun-exministro-de-petro-pide-mas-recortes-y-mayor-recaudo-507369",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Luces y sombras de la Ley de Rescate: José Antonio Ocampo, exministro de Petro, pide más recortes y mayor recaudo",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Descubren millones de libras de uranio en Caldas y detallan alcance del plan de Jaguar Uranium",
+        "url": "https://www.portafolio.co/economia/hallan-millones-de-libras-de-uranio-en-caldas-este-es-el-potencial-del-proyecto-507368",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Hallan millones de libras de uranio en Caldas: este es el potencial del proyecto de Jaguar Uranium",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Abelardo De La Espriella saluda a Alberto Núñez Feijóo y Santiago Abascal por victoria en España",
+        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-felicita-a-alberto-nunez-feijoo-y-a-santiago-abascal-por-triunfo-electoral-de-la-derecha-en-espana-507364",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "De La Espriella felicita a Alberto Núñez Feijóo y a Santiago Abascal por triunfo electoral de la derecha en España",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
       {
         "titulo": "Transferport sugiere ampliar el corredor La Dorada-Chiriguaná y pagarlo con transporte de carga",
         "url": "https://www.portafolio.co/economia/infraestructura/el-tren-se-convierte-en-ferroducto-transferport-propone-expandir-la-dorada-chiriguana-y-financiarla-con-la-carga-507216",
@@ -493,119 +603,49 @@
         "publicacion": "2026-11-27",
         "titulo_fuente": "El milagro de la misión crecer | Congreso Nacional de la Infraestructura en Cartagena",
         "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "Instituciones de salud critican devolución de 10 billones anuales a EPS por giro directo",
-        "url": "https://www.portafolio.co/economia/gobierno/hospitales-rechazan-que-minsalud-devuelva-10-billones-al-ano-a-las-eps-con-cambio-en-el-giro-directo-507218",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Hospitales rechazan que Minsalud devuelva $10 billones al año a las EPS con cambio en el giro directo",
-        "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "Abogado De La Espriella corta lazos con Fedegán tras controversia por foto en Valledupar",
-        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-rompe-relaciones-con-fedegan-tras-polemica-por-foto-de-lafaurie-con-ivan-cepeda-en-valledupar-507219",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "De La Espriella rompe relaciones con Fedegán tras polémica por foto de Lafaurie con Iván Cepeda en Valledupar",
-        "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "Hay 24,2 millones de ocupados en Colombia y más de la mitad en la informalidad",
-        "url": "https://www.portafolio.co/economia/gobierno/colombia-registra-24-2-millones-de-ocupados-pero-mas-de-la-mitad-trabaja-en-la-informalidad-hoy-507217",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Colombia registra 24,2 millones de ocupados, pero más de la mitad trabaja en la informalidad hoy",
-        "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "Desde diciembre subirán los cobros de peajes en la ruta entre Bogotá y Girardot",
-        "url": "https://www.portafolio.co/economia/regiones/viajar-de-bogota-a-girardot-sera-mas-caro-desde-diciembre-asi-quedan-las-tarifas-de-los-peajes-507208",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Viajar de Bogotá a Girardot será más caro desde diciembre: así quedan las tarifas de los peajes",
-        "capturado": "2026-11-27T05:33:13-05:00"
-      },
-      {
-        "titulo": "Temporal severo altera vuelos en El Dorado: Aerocivil reporta limitaciones y retrasos",
-        "url": "https://www.portafolio.co/economia/regiones/fuerte-tormenta-afecta-la-operacion-del-aeropuerto-el-dorado-aerocivil-anuncia-restricciones-y-demoras-507202",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Fuerte tormenta afecta la operación del aeropuerto El Dorado: Aerocivil anuncia restricciones y demoras",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "De la Espriella busca sacar a 3,6 millones de colombianos de la pobreza monetaria antes de acabar 2030",
-        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-fija-la-meta-de-sacar-a-3-6-millones-de-colombianos-de-la-pobreza-monetaria-antes-de-finalizar-507201",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "De la Espriella fija la meta de sacar a 3,6 millones de colombianos de la pobreza monetaria antes de finalizar 2030",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Primicia: Proindesa radicó dos IP por $4 billones en la ANI y prepara otras dos viales",
-        "url": "https://www.portafolio.co/economia/infraestructura/primicia-proindesa-presento-dos-ip-por-4-billones-ante-la-ani-y-alista-otras-dos-para-infraestructura-vial-507191",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez, omar g. ahumada rojas",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Primicia: Proindesa presentó dos IP por $4 billones ante la ANI y alista otras dos para infraestructura vial",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Haga cuentas: calcule aquí cuánto recibirá de prima navideña, según su sueldo",
-        "url": "https://www.portafolio.co/economia/empleo/se-acerca-la-prima-navidena-consulte-aqui-cuanto-le-corresponde-recibir-segun-sus-ingresos-laborales-507180",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Haga cuentas: calcule aquí cuánto recibirá de prima navideña, según sus ingresos laborales",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate: la Andi sugiere modificaciones al Ruge para optimizar los impuestos a inversionistas",
-        "url": "https://www.portafolio.co/economia/ley-de-rescate-la-andi-plantea-cambios-al-ruge-para-mejorar-las-condiciones-tributarias-de-los-inversionistas-507194",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Ley de Rescate: la Andi plantea cambios al Ruge para mejorar las condiciones tributarias de los inversionistas",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Prosperidad Social advierte estafas en el Quindío: sepa los métodos de fraude y su prevención",
-        "url": "https://www.portafolio.co/economia/gobierno/prosperidad-social-alerta-por-estafas-en-el-quindio-conozca-las-modalidades-de-fraude-y-como-evitarlas-507188",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Prosperidad Social alerta por estafas en el Quindío: conozca las modalidades de fraude y cómo evitarlas",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Ventas en Rappi subieron 46% en Black Friday 2026 y dan cinco claves para ahorrar al comprar",
-        "url": "https://www.portafolio.co/economia/black-friday-2026-ordenes-en-rappi-se-dispararon-46-y-estas-son-las-cinco-claves-para-comprar-sin-pagar-de-mas-507189",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Black Friday 2026: órdenes en Rappi se dispararon 46% y estas son las cinco claves para comprar sin pagar de más",
-        "capturado": "2026-11-26T20:51:52-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Ciberataques a celulares suman 166.000 casos en Colombia y son el nuevo objetivo de los delincuentes",
+        "url": "https://www.portafolio.co/negocios/empresas/los-celulares-se-convierten-en-el-nuevo-blanco-de-los-ciberdelincuentes-166-000-ataques-en-colombia-507384",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Los celulares se convierten en el nuevo blanco de los ciberdelincuentes: 166.000 ataques en Colombia",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Bancolombia habilita sucursal modular en Roldanillo para retomar atención física tras sismo de agosto",
+        "url": "https://www.portafolio.co/negocios/empresas/bancolombia-recupera-la-atencion-presencial-en-roldanillo-con-una-oficina-modular-tras-el-terremoto-de-agosto-507381",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Bancolombia recupera la atención presencial en Roldanillo con una oficina modular tras el terremoto de agosto",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Ranking de ventas y pedidos del Salón del Automóvil 2026: las marcas con mayor comercialización",
+        "url": "https://www.portafolio.co/negocios/vehiculo/quien-vendio-mas-en-el-salon-del-automovil-2026-asi-va-el-ranking-de-las-marcas-con-mas-pedidos-reportados-507372",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "¿Quién vendió más en el Salón del Automóvil 2026? Así va el ránking de las marcas con más pedidos reportados",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
+      {
+        "titulo": "Descuentos en tecnología de Lenovo para el Cyberlunes 2026 en Colombia",
+        "url": "https://www.portafolio.co/negocios/empresas/cyberlunes-2026-en-colombia-asi-seran-las-promociones-de-lenovo-en-tecnologia-507366",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Cyberlunes 2026 en Colombia: así serán las promociones de Lenovo en tecnología",
+        "capturado": "2026-11-30T10:58:06-05:00"
+      },
       {
         "titulo": "D1 destina 1.187 millones de pesos para apoyar a los afectados por el temblor en Buenaventura",
         "url": "https://www.portafolio.co/negocios/empresas/d1-avanza-en-su-ayuda-a-damnificados-por-el-sismo-anuncia-1-187-millones-en-buenaventura-507362",
@@ -1164,46 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-11-25",
         "titulo_fuente": "Wingo lanza BlackFly con vuelos nacionales desde $86.000 e internacionales desde USD 117",
-        "capturado": "2026-11-25T18:59:26-05:00"
-      },
-      {
-        "titulo": "Farmacenter dinamiza su crecimiento en Colombia para alcanzar 2.000 farmacias en el año 2027",
-        "url": "https://www.portafolio.co/negocios/empresas/farmacenter-acelera-su-expansion-en-colombia-y-busca-llegar-a-2-000-droguerias-en-507104",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Farmacenter acelera su expansión en Colombia y busca llegar a 2.000 droguerías en 2027",
-        "capturado": "2026-11-25T18:59:26-05:00"
-      },
-      {
-        "titulo": "Directivos de Alpina, Andi, Koa y Latam, entre otros, dialogarán acerca del porvenir corporativo del país",
-        "url": "https://www.portafolio.co/negocios/empresas/lideres-de-la-andi-alpina-latam-y-koa-entre-otras-se-reuniran-para-debatir-el-futuro-empresarial-de-colombia-507103",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Líderes de la Andi, Alpina, Latam y Koa, entre otros, se reunirán para debatir el futuro empresarial de Colombia",
-        "capturado": "2026-11-25T18:59:26-05:00"
-      },
-      {
-        "titulo": "El Grupo Zona Franca de Bogotá inicia una fase de crecimiento con capital en Colombia y Panamá",
-        "url": "https://www.portafolio.co/negocios/empresas/el-grupo-zona-franca-de-bogota-pone-en-marcha-una-nueva-etapa-de-expansion-con-inversiones-en-colombia-y-panama-507098",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "El Grupo Zona Franca de Bogotá pone en marcha una nueva etapa de expansión con inversiones en Colombia y Panamá",
-        "capturado": "2026-11-25T18:59:26-05:00"
-      },
-      {
-        "titulo": "Importaciones de acero asiático en Colombia alcanzaron 310.000 toneladas en 2025 y causan preocupación",
-        "url": "https://www.portafolio.co/negocios/empresas/acero-asiatico-gana-terreno-en-colombia-importaciones-llegaron-a-310-000-toneladas-en-2025-y-genera-alarmas-507097",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-25",
-        "titulo_fuente": "Acero asiático gana terreno en Colombia: importaciones llegaron a 310.000 toneladas en 2025 y genera alarmas",
         "capturado": "2026-11-25T18:59:26-05:00"
       }
     ]
