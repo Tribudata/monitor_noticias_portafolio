@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-01T01:37:27-05:00",
-  "nuevos_en_esta_corrida": 30,
+  "actualizado": "2026-12-01T22:58:26-05:00",
+  "nuevos_en_esta_corrida": 28,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Independientes tendrán que expedir factura electrónica por disposición de la Dian y estas son las normas",
+        "url": "https://www.portafolio.co/economia/impuestos/trabajadores-independientes-deberan-presentar-factura-electronica-segun-la-dian-estos-son-los-nuevos-requisitos-507533",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Trabajadores independientes deberán presentar factura electrónica según la Dian: estos son los nuevos requisitos",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Ley de rescate fiscal contra el tiempo y aplazan su discusión a menos de 16 días de acabar el periodo",
+        "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-contra-el-reloj-se-aplaza-su-debate-a-menos-de-16-dias-de-cerrar-el-periodo-legislativo-507535",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Ley de rescate fiscal, contra el reloj: se aplaza su debate a menos de 16 días de cerrar el periodo legislativo",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Presupuesto de Bogotá de 2027 por 42,6 billones supera primer debate en el Concejo y así se distribuirá",
+        "url": "https://www.portafolio.co/economia/gobierno/presupuesto-de-bogota-para-2027-por-42-6-billones-pasa-el-primer-debate-en-concejo-de-esta-manera-se-repartiria-507531",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Presupuesto de Bogotá para 2027 por $42,6 billones pasa el primer debate en Concejo: de esta manera se repartiría",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Anif calcula que 6,1 millones de colombianos ganarían el salario mínimo ante el debate por dato del Dane",
+        "url": "https://www.portafolio.co/economia/empleo/6-1-millones-de-colombianos-ganarian-el-salario-minimo-la-cifra-de-anif-frente-a-debate-por-dato-del-dane-507529",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "¿6,1 millones de colombianos ganarían el salario mínimo?: la cifra de Anif frente a debate por dato del Dane",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Siete recomendaciones para prevenir sobrecostos financieros en diciembre y cuidar el presupuesto",
+        "url": "https://www.portafolio.co/economia/finanzas/como-evitar-gastos-de-mas-en-diciembre-estos-son-los-7-consejos-que-debe-seguir-507526",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "¿Cómo evitar gastos de más en diciembre? Estos son los 7 consejos que debe seguir",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "SIC investiga ocho contratos de Indumil para verificar si hubo favorecimiento a Enaex en minería",
+        "url": "https://www.portafolio.co/economia/gobierno/sic-pone-la-lupa-sobre-ocho-contratos-de-indumil-para-establecer-si-favorecio-a-enaex-en-el-sector-de-la-mineria-507524",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "SIC pone la lupa sobre ocho contratos de Indumil para establecer si favoreció a Enaex en el sector de la minería",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Fecha límite de pago de la prima navideña para vigilantes en 2026",
+        "url": "https://www.portafolio.co/economia/prima-de-navidad-para-vigilantes-en-2026-esta-es-la-fecha-limite-para-recibir-el-pago-507522",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Prima de Navidad para vigilantes en 2026: esta es la fecha límite para recibir el pago",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Colombia compite con Argentina y Venezuela por capitales petroleros mediante inversiones millonarias",
+        "url": "https://www.portafolio.co/economia/gobierno/colombia-pierde-terreno-en-el-tablero-petrolero-millonarias-inversiones-en-argentina-y-venezuela-compiten-al-pais-507521",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Inversiones millonarias en petróleo ponen a competir a Colombia con Argentina y Venezuela por nuevos capitales",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Gremios advierten que cerveza y licores subirían hasta 60% por la Ley de Rescate Económico",
+        "url": "https://www.portafolio.co/economia/cerveza-podria-subir-hasta-60-por-la-ley-de-rescate-economico-gremios-alertan-507520",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Cerveza y licores podrían subir hasta 60% por la Ley de Rescate Económico: esta es la alerta de los gremios",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Licitaciones del Invías en la administración de De La Espriella alcanzan 3,2 billones de pesos",
+        "url": "https://www.portafolio.co/economia/infraestructura/el-paquete-de-licitaciones-que-ha-publicado-el-invias-durante-el-gobierno-de-de-la-espriella-suman-3-2-billones-507517",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "El paquete de licitaciones que ha publicado el Invías durante el Gobierno de De La Espriella suma $3,2 billones",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Diciembre registra 26 quemados por pólvora en el país, 18 de ellos en Norte de Santander",
+        "url": "https://www.portafolio.co/economia/regiones/quemados-por-polvora-en-colombia-norte-de-santander-concentra-18-de-los-26-lesionados-reportados-en-diciembre-507497",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Quemados por pólvora en Colombia: Norte de Santander concentra 18 de los 26 lesionados reportados en diciembre",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Presupuesto 2027 de Bogotá genera debate sobre inversión social, seguridad y endeudamiento",
+        "url": "https://www.portafolio.co/economia/gobierno/bogota-define-su-futuro-presupuesto-2027-abre-debate-entre-seguridad-inversion-social-y-endeudamiento-507507",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Bogotá define su futuro: presupuesto 2027 abre debate entre seguridad, inversión social y endeudamiento",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Si el rescate oficial fracasa en el Congreso, no habrá gran inversión",
+        "url": "https://www.portafolio.co/economia/finanzas/si-el-plan-de-rescate-del-gobierno-sale-mal-en-el-congreso-no-se-atraera-la-gran-inversion-507511",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "‘Si el plan de rescate del Gobierno sale mal en el Congreso, no se atraerá la gran inversión’",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Noviembre dejó más de 110.000 motos vendidas en Colombia y estas lideraron",
+        "url": "https://www.portafolio.co/economia/colombia-vendio-mas-de-110-000-motos-en-noviembre-estas-fueron-las-marcas-lideres-507505",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Colombia vendió más de 110.000 motos en noviembre: estas fueron las marcas líderes",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Fecha límite empresarial para el pago de la prima de diciembre de 2026",
+        "url": "https://www.portafolio.co/economia/cuando-pagan-la-prima-de-diciembre-de-2026-esta-es-la-fecha-limite-que-deben-cumplir-las-empresas-507500",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "¿Cuándo pagan la prima de diciembre de 2026? Esta es la fecha límite que deben cumplir las empresas",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "PIB de Colombia subiría 1,7% en 2027 por mayor inversión y menor gasto público",
+        "url": "https://www.portafolio.co/economia/colombia-creceria-1-7-en-2027-la-inversion-repuntaria-pero-no-compensaria-la-menor-fuerza-del-gasto-publico-507498",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Colombia crecería 1,7% en 2027: la inversión repuntaría, pero no compensaría la menor fuerza del gasto público",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
       {
         "titulo": "Gobierno conserva sin cambios las tarifas del ACPM y la gasolina corriente y estas son las de cada ciudad",
         "url": "https://www.portafolio.co/economia/gobierno/gobierno-mantiene-congelados-los-precios-de-la-gasolina-corriente-y-el-acpm-estos-son-los-precios-por-ciudad-507455",
@@ -443,169 +603,129 @@
         "publicacion": "2026-11-28",
         "titulo_fuente": "Concejo de Bogotá inicia debate del presupuesto 2027 de $42,65 billones",
         "capturado": "2026-11-28T13:41:21-05:00"
-      },
-      {
-        "titulo": "Juan Daniel Oviedo, exdirector del Dane, rechaza que se redujeran a la mitad los que ganan un mínimo",
-        "url": "https://www.portafolio.co/economia/finanzas/exdirector-del-dane-niega-que-haya-caido-a-la-mitad-el-numero-de-personas-que-ganan-un-salario-minimo-507307",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-11-28",
-        "titulo_fuente": "Exdirector del Dane Juan Daniel Oviedo niega que hayan bajado a la mitad las personas que ganan un salario mínimo",
-        "capturado": "2026-11-28T13:41:21-05:00"
-      },
-      {
-        "titulo": "Deel presenta en Colombia una tarjeta para pagos con criptomonedas estables y hasta 1,5% de devolución",
-        "url": "https://www.portafolio.co/economia/deel-lanza-en-colombia-una-tarjeta-para-gastar-stablecoins-con-cashback-de-hasta-1-507305",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-28",
-        "titulo_fuente": "Deel lanza en Colombia una tarjeta para gastar stablecoins con cashback de hasta 1,5%",
-        "capturado": "2026-11-28T13:41:21-05:00"
-      },
-      {
-        "titulo": "Dólar en Colombia: la semana de mayor volatilidad del año ubica la TRM en 3.498,46 pesos",
-        "url": "https://www.portafolio.co/economia/dolar-en-colombia-la-semana-mas-volatil-del-ano-deja-la-trm-en-3-630-507302",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-28",
-        "titulo_fuente": "Dólar en Colombia: la semana más volátil del año deja la TRM en $3.498,46",
-        "capturado": "2026-11-28T13:41:21-05:00"
-      },
-      {
-        "titulo": "Fallecimientos en carreteras de Colombia subieron 20% en 2026: estas son las fallas más graves",
-        "url": "https://www.portafolio.co/economia/muertes-en-las-vias-de-colombia-aumentaron-20-en-2026-estos-son-los-errores-que-mas-pesan-507297",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-28",
-        "titulo_fuente": "Muertes en las vías de Colombia aumentaron 20% en 2026: estos son los errores que más pesan",
-        "capturado": "2026-11-28T13:41:21-05:00"
-      },
-      {
-        "titulo": "Un ganador de Barranquilla se llevó 120 millones de pesos al acertar el MiLoto",
-        "url": "https://www.portafolio.co/economia/miloto-cayo-en-barranquilla-un-afortunado-gano-120-millones-507295",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-28",
-        "titulo_fuente": "MiLoto cayó en Barranquilla: un afortunado ganó $120 millones",
-        "capturado": "2026-11-28T13:41:21-05:00"
-      },
-      {
-        "titulo": "Gobierno busca finiquitar pacto sobre el salario mínimo de 2027 a mediados de diciembre",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-el-gobierno-apunta-a-cerrar-acuerdo-a-mitad-de-diciembre-507288",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Salario mínimo 2027: el Gobierno apunta a cerrar acuerdo a mitad de diciembre",
-        "capturado": "2026-11-27T21:29:10-05:00"
-      },
-      {
-        "titulo": "Factibilidad del Tren del Caribe debe estar lista en un año, ordena el Gobierno a Mintransporte y FDN",
-        "url": "https://www.portafolio.co/economia/infraestructura/tren-del-caribe-gobierno-le-da-un-ano-a-mintransporte-y-a-la-fdn-para-tener-lista-la-factibilidad-del-proyecto-507287",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Tren del Caribe: Gobierno le da un año a Mintransporte y a la FDN para tener lista la factibilidad del proyecto",
-        "capturado": "2026-11-27T21:29:10-05:00"
-      },
-      {
-        "titulo": "Charla con el ministro de Comercio, Mauricio Gómez Amín",
-        "url": "https://www.portafolio.co/economia/gobierno/entrevista-con-el-ministro-de-comercio-mauricio-gomez-amin-507285",
-        "resumen": "",
-        "autor": "Redaccion portafolio",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Entrevista con el ministro de Comercio, Mauricio Gómez Amín",
-        "capturado": "2026-11-27T21:29:10-05:00"
-      },
-      {
-        "titulo": "Resultados del Congreso Nacional de la Infraestructura en Cartagena 2026",
-        "url": "https://www.portafolio.co/economia/gobierno/balance-del-congreso-nacional-de-la-infraestructura-desde-cartagena-507284",
-        "resumen": "",
-        "autor": "Redaccion portafolio",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Balance del Congreso Nacional de la Infraestructura desde Cartagena 2026",
-        "capturado": "2026-11-27T21:29:10-05:00"
-      },
-      {
-        "titulo": "Dane reporta caída a menos de la mitad en colombianos que devengan un salario mínimo exacto",
-        "url": "https://www.portafolio.co/economia/se-reduce-a-menos-de-la-mitad-el-numero-de-colombianos-que-reciben-exactamente-un-salario-minimo-segun-el-dane-507283",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Se reduce a menos de la mitad el número de colombianos que reciben exactamente un salario mínimo, según el Dane",
-        "capturado": "2026-11-27T21:29:10-05:00"
-      },
-      {
-        "titulo": "Minvivienda y Fondo Milagro destinan 1,8 billones de pesos para levantar casas luego del sismo",
-        "url": "https://www.portafolio.co/economia/gobierno/minvivienda-y-fondo-milagro-invertiran-1-8-billones-para-reconstruir-viviendas-tras-el-terremoto-507280",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Minvivienda y Fondo Milagro invertirán $1,8 billones para reconstruir viviendas tras el terremoto",
-        "capturado": "2026-11-27T21:29:10-05:00"
-      },
-      {
-        "titulo": "Fedegán pide diálogo y alerta sobre costos del sectarismo político tras controversia por Iván Cepeda",
-        "url": "https://www.portafolio.co/economia/fedegan-defiende-su-independencia-tras-la-polemica-por-la-visita-de-ivan-cepeda-507276",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Fedegán advierte sobre los costos del sectarismo político y defiende el diálogo tras polémica por Iván Cepeda",
-        "capturado": "2026-11-27T21:29:10-05:00"
-      },
-      {
-        "titulo": "Culmina fase inicial del Bronx Distrito Creativo que pasa de ser símbolo de violencia a eje cultural",
-        "url": "https://www.portafolio.co/economia/infraestructura/de-simbolo-de-violencia-a-epicentro-cultural-culmina-la-primera-etapa-del-bronx-distrito-creativo-507273",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "De símbolo de violencia a epicentro cultural: culmina la primera etapa del Bronx Distrito Creativo",
-        "capturado": "2026-11-27T21:29:10-05:00"
-      },
-      {
-        "titulo": "Empresas colombianas enfrentan el reto financiero de pagar la prima de diciembre 2026 para terminar el año",
-        "url": "https://www.portafolio.co/economia/prima-de-diciembre-2026-el-reto-financiero-que-enfrentan-las-empresas-colombianas-para-cerrar-el-ano-507271",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Prima de diciembre 2026: el reto financiero que enfrentan las empresas colombianas para cerrar el año",
-        "capturado": "2026-11-27T21:29:10-05:00"
-      },
-      {
-        "titulo": "¿Cómo usar la prima de diciembre para pagar deudas, ahorrar y cubrir gastos?",
-        "url": "https://www.portafolio.co/economia/finanzas/prima-de-diciembre-como-deberia-utilizar-la-prima-para-saldar-deudas-ahorros-y-gastos-507270",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Prima de diciembre: ¿cómo debería utilizar la prima para saldar deudas, ahorros y gastos?",
-        "capturado": "2026-11-27T21:29:10-05:00"
-      },
-      {
-        "titulo": "DNP prevé invertir 288 billones de pesos en 64 obras viales para unir al país por treinta años",
-        "url": "https://www.portafolio.co/economia/infraestructura/dnp-proyecta-invertir-288-billones-en-64-proyectos-de-transporte-para-conectar-a-colombia-durante-tres-decadas-507269",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "DNP proyecta invertir $288 billones en 64 proyectos de transporte para conectar a Colombia durante tres décadas",
-        "capturado": "2026-11-27T21:29:10-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "IceStar supera los US$20 millones invertidos en Colombia al expandir su red logística de refrigeración",
+        "url": "https://www.portafolio.co/negocios/empresas/icestar-supera-los-us-20-millones-de-inversion-en-colombia-tras-ampliar-su-operacion-logistica-de-frio-507523",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "IceStar supera los US$20 millones de inversión en Colombia tras ampliar su operación logística de frío",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "El sector industrial nacional acelera su expansión en noviembre con nuevos pedidos en máximos históricos",
+        "url": "https://www.portafolio.co/negocios/industrias/industria-colombiana-acelera-su-crecimiento-en-noviembre-los-nuevos-pedidos-alcanzaron-niveles-historicos-507525",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Industria colombiana acelera su crecimiento en noviembre: los nuevos pedidos alcanzaron niveles históricos",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Grupo Energía Bogotá prevé listar sus acciones en la Bolsa de Nueva York entre marzo y abril de 2027",
+        "url": "https://www.portafolio.co/negocios/empresas/grupo-energia-bogota-espera-que-su-accion-comience-a-cotizar-en-la-bolsa-de-nueva-york-entre-marzo-y-abril-de-507516",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Grupo Energía Bogotá espera que su acción comience a cotizar en la Bolsa de Nueva York entre marzo y abril de 2027",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Banco Caja Social integra pagos mediante Google Wallet para sus tarjetas Visa",
+        "url": "https://www.portafolio.co/negocios/empresas/banco-caja-social-habilita-pagos-con-google-wallet-asi-podra-usar-sus-tarjetas-visa-507515",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Banco Caja Social habilita pagos con Google Wallet: así podrá usar sus tarjetas Visa",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Problemas para gestionar los egresos y subir las ventas afectan el desempeño de las pymes",
+        "url": "https://www.portafolio.co/negocios/empresas/dificultades-para-controlar-los-gastos-e-impulsar-ventas-piedras-en-el-zapato-de-las-pymes-507506",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Dificultades para controlar los gastos e impulsar ventas, piedras en el zapato de las pymes",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Geopark, de Gilinski, progresa en Argentina: Javier Milei ratifica inversión de US$1.068 millones en Vaca Muerta",
+        "url": "https://www.portafolio.co/negocios/comercio/geopark-de-gilinski-avanza-en-argentina-javier-mile-confirmo-inversion-de-us-1-068-millones-en-vaca-muerta-507499",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Geopark, de Gilinski, avanza en Argentina: Javier Milei confirmó inversión de US$1.068 millones en Vaca Muerta",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Campaña del Banco Popular busca evitar el estrés por obsequios navideños y priorizar lo esencial",
+        "url": "https://www.portafolio.co/negocios/empresas/navidad-sin-presion-por-regalar-banco-popular-lanza-una-campana-que-pone-el-foco-en-lo-que-importa-507491",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Navidad sin presión por regalar: Banco Popular lanza una campaña que pone el foco en lo que importa",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Noviembre deja a Kia al frente del mercado automotor nacional y muestra las marcas con mayor alza",
+        "url": "https://www.portafolio.co/negocios/vehiculo/kia-lidera-la-venta-de-carros-nuevos-en-colombia-estas-son-las-marcas-que-mas-crecieron-en-noviembre-507488",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Kia lidera la venta de carros nuevos en Colombia: estas son las marcas que más crecieron en noviembre",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Venta de vehículos en el país sube 40,6% en noviembre y pasa de 312.000 matrículas en el año 2026",
+        "url": "https://www.portafolio.co/negocios/vehiculo/mercado-automotor-colombiano-crece-40-6-en-noviembre-y-supera-las-312-000-matriculas-en-lo-corrido-de-507474",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Mercado automotor colombiano crece 40,6% en noviembre y supera las 312.000 matrículas en lo corrido de 2026",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Habitantes del país entregan cinco presentes en promedio durante la temporada navideña de compras",
+        "url": "https://www.portafolio.co/negocios/comercio/listo-para-comprar-los-regalos-de-navidad-los-colombianos-dan-cinco-obsequios-en-promedio-en-esta-temporada-507471",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "¿Listo para comprar los regalos de Navidad? Los colombianos dan cinco obsequios en promedio en esta temporada",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Grupo Éxito proyecta la comercialización de cuatro millones de buñuelos durante las fiestas navideñas",
+        "url": "https://www.portafolio.co/negocios/comercio/cuatro-millones-de-bunuelos-es-las-expectativas-de-ventas-del-grupo-exito-para-esta-navidad-507465",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-01",
+        "titulo_fuente": "Cuatro millones de buñuelos, en las expectativas de ventas del Grupo Éxito para esta Navidad",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
+      {
+        "titulo": "Juan Valdez avanza en la búsqueda de aliado para su retorno a México y analiza su personaje insignia",
+        "url": "https://www.portafolio.co/negocios/empresas/juan-valdez-cerca-de-concretar-socio-para-volver-a-mexico-estudian-si-se-mantiene-la-personificacion-de-la-marca-507445",
+        "resumen": "",
+        "autor": "Omar g. ahumada rojas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-11-30",
+        "titulo_fuente": "Juan Valdez, cerca de concretar socio para volver a México; estudian si se mantiene la personificación de la marca",
+        "capturado": "2026-12-01T22:58:26-05:00"
+      },
       {
         "titulo": "Pronto revelaremos el aliado para el regreso de Juan Valdez a México",
         "url": "https://www.portafolio.co/negocios/empresas/pronto-anunciaremos-el-socio-para-que-juan-valdez-vuelva-a-mexico-507445",
@@ -1085,126 +1205,6 @@
         "publicacion": "2026-11-27",
         "titulo_fuente": "Hospitales alertan que reducir el giro directo del 90% al 80% pondría en riesgo el flujo de $10 billones al año",
         "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "La startup colombiana MozartAI prevé duplicar sus ventas en 2027 tras contratos por US$ 1,2 millones",
-        "url": "https://www.portafolio.co/negocios/empresas/startup-colombiana-mozartai-espera-mas-que-duplicar-sus-ventas-en-2027-tras-cerrar-contratos-por-us-1-2-millones-507232",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Startup colombiana MozartAI espera más que duplicar sus ventas en 2027 tras cerrar contratos por US$ 1,2 millones",
-        "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "El vicepresidente Restrepo visitó Google y dio un mensaje a inversionistas sobre el talento local",
-        "url": "https://www.portafolio.co/negocios/empresas/vicepresidente-restrepo-visito-google-y-lanzo-un-mensaje-a-los-inversionistas-sobre-el-talento-colombiano-507228",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Vicepresidente Restrepo visitó Google y lanzó un mensaje a los inversionistas sobre el talento colombiano",
-        "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "Carne de res, plátano y aguacate tienen potencial para incrementar las ventas externas a China",
-        "url": "https://www.portafolio.co/negocios/comercio/carne-bovina-platano-y-aguacate-productos-con-potencial-para-ampliar-las-exportaciones-colombianas-a-china-507229",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Carne bovina, plátano y aguacate: productos con potencial para ampliar las exportaciones colombianas a China",
-        "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "Lili Pink inaugurará 20 nuevos establecimientos en el país en el primer semestre de 2027",
-        "url": "https://www.portafolio.co/negocios/empresas/lili-pink-abrira-20-nuevas-tiendas-en-colombia-durante-el-primer-semestre-de-507226",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Lili Pink abrirá 20 nuevas tiendas en Colombia durante el primer semestre de 2027",
-        "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "Alertas por pérdida de comida en el país: app Cheaf salvó más de 400.000 kilos en un año",
-        "url": "https://www.portafolio.co/negocios/comercio/senales-de-preocupacion-por-desperdicio-de-alimentos-en-colombia-app-cheaf-rescato-mas-de-400-000-kilos-en-un-ano-507220",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Señales de preocupación por desperdicio de alimentos en Colombia: App Cheaf rescató más de 400.000 kilos en un año",
-        "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "Arrancó el Black Friday: cerca del 50% de colombianos gastaría más de $500.000, así avanza",
-        "url": "https://www.portafolio.co/negocios/comercio/llego-el-black-friday-casi-la-mitad-de-los-colombianos-gastaria-mas-de-500-000-en-compras-asi-va-la-jornada-507221",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "Llegó el Black Friday: casi la mitad de los colombianos gastaría más de $500.000 en compras, así va la jornada",
-        "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "Busca empleo para 2027: diciembre puede ser el mes perfecto para conseguirlo",
-        "url": "https://www.portafolio.co/negocios/empresas/busca-trabajo-para-2027-diciembre-puede-ser-el-momento-ideal-para-encontrarlo-507212",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-27",
-        "titulo_fuente": "¿Busca trabajo para 2027? Diciembre puede ser el momento ideal para encontrarlo",
-        "capturado": "2026-11-27T14:48:13-05:00"
-      },
-      {
-        "titulo": "Acciones de Parex Resources cotizarán en la Bolsa de Colombia tras aval de la Superfinanciera",
-        "url": "https://www.portafolio.co/negocios/empresas/petrolera-canadiense-parex-llegara-a-la-bolsa-de-colombia-superfinanciera-autorizo-inscripcion-de-sus-acciones-507196",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Petrolera Canadiense Parex llegará a la Bolsa de Colombia: Superfinanciera autorizó inscripción de sus acciones",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Gobierno proyecta inversión del 25 por ciento del PIB para 2030 con estas estrategias",
-        "url": "https://www.portafolio.co/negocios/inversion/colombia-apunta-a-una-inversion-equivalente-al-25-del-pib-en-2030-estas-son-las-apuestas-del-gobierno-507192",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Inversion",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Colombia apunta a una inversión equivalente al 25% del PIB en 2030: estas son las apuestas del gobierno",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Ticketmaster supera dos millones de tiquetes vendidos en Colombia y proyecta alza de doble dígito en 2026",
-        "url": "https://www.portafolio.co/negocios/empresas/ticketmaster-supera-los-2-millones-de-entradas-procesadas-en-colombia-y-preve-crecimiento-de-doble-digito-en-507193",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Ticketmaster supera los 2 millones de entradas procesadas en Colombia y prevé crecimiento de doble dígito en 2026",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Entrega de galardones ALAS en el Huila destaca la sostenibilidad en su tercera entrega",
-        "url": "https://www.portafolio.co/negocios/empresas/sostenibilidad-que-se-premia-asi-fue-la-tercera-edicion-de-los-premios-alas-en-el-huila-507184",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Sostenibilidad que se premia: así fue la tercera edición de los Premios ALAS en el Huila",
-        "capturado": "2026-11-26T20:51:52-05:00"
-      },
-      {
-        "titulo": "Cobro al Toque de BBVA y Mastercard convierte teléfonos en datáfonos para comercios",
-        "url": "https://www.portafolio.co/negocios/empresas/nueva-funcion-de-bbva-con-mastercard-permite-convertir-el-celular-en-datafono-esto-es-cobro-al-toque-para-negocios-507172",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-26",
-        "titulo_fuente": "Nueva función de BBVA con Mastercard permite convertir el celular en datáfono: esto es Cobro al Toque para negocios",
-        "capturado": "2026-11-26T20:51:52-05:00"
       }
     ]
   }
