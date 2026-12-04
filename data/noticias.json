@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-02T22:38:42-05:00",
-  "nuevos_en_esta_corrida": 32,
+  "actualizado": "2026-12-03T23:58:40-05:00",
+  "nuevos_en_esta_corrida": 28,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Brecha de $40.000 entre dos escenarios de alza del salario mínimo para 2027, de acuerdo con BDO",
+        "url": "https://www.portafolio.co/economia/empleo/la-diferencia-de-40-000-que-habria-entre-dos-escenarios-de-aumento-del-salario-minimo-de-2027-segun-bdo-507703",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "La diferencia de $40.000 que habría entre dos escenarios de aumento del salario mínimo de 2027, según BDO",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Más de la mitad de la iniciativa de salvamento fiscal recibe luz verde de comisiones económicas",
+        "url": "https://www.portafolio.co/economia/comisiones-economicas-conjuntas-aprueban-el-primer-bloque-de-41-articulos-de-la-ley-de-rescate-fiscal-507701",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Comisiones económicas conjuntas aprueban más de la mitad del proyecto de ley de rescate fiscal",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "De La Espriella informa ajuste de $24 billones al presupuesto estatal y otras modificaciones",
+        "url": "https://www.portafolio.co/economia/gobierno/que-no-cunda-el-panico-de-la-espriella-anuncia-recorte-de-24-billones-al-estado-y-otros-cambios-economicos-507695",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "'Que no cunda el pánico': De La Espriella anuncia recorte de $24 billones al Estado y otros cambios económicos",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Las firmas con mejor clima laboral en Colombia para el año 2026",
+        "url": "https://www.portafolio.co/economia/empleo/los-mejores-lugares-para-trabajar-en-colombia-507600",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Los Mejores Lugares para Trabajar en Colombia, 2026",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Reforma de rescate: IVA desaparecerá para la canasta básica pero pasará al 19% en otros bienes",
+        "url": "https://www.portafolio.co/economia/finanzas/ley-de-rescate-se-le-quitara-el-iva-a-la-canasta-familiar-pero-otros-productos-subiran-al-507677",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Ley de Rescate: se le quitará el IVA a la canasta familiar pero otros productos subirán al 19%",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Empleados que carecerán del pago de la prima navideña en 2026 y sus situaciones particulares",
+        "url": "https://www.portafolio.co/economia/empleo/que-trabajadores-no-recibiran-la-prima-de-navidad-en-2026-estos-son-los-casos-507687",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "¿Qué trabajadores no recibirán la prima de Navidad en 2026? Estos son los casos",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Impuestos a licores subirían hasta 60 % por Ley de Rescate Económico y estos serían los nuevos precios",
+        "url": "https://www.portafolio.co/economia/impuestos/ley-de-rescate-economico-impuestos-a-los-licores-subirian-hasta-60-y-estos-podrian-ser-los-nuevos-precios-507684",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Ley de Rescate Económico: impuestos a los licores subirían hasta 60 % y estos podrían ser los nuevos precios",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "De La Espriella unifica su marca digital y adopta @tigredelaespriella como su usuario oficial en redes",
+        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-consolida-su-marca-digital-y-adopta-tigredelaespriella-como-usuario-oficial-en-redes-sociales-507673",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "De La Espriella consolida su marca digital y adopta @tigredelaespriella como usuario oficial en redes sociales",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "El 57% de jefes financieros indica que el core bancario es la tendencia inaplazable para el año 2027",
+        "url": "https://www.portafolio.co/economia/finanzas/el-57-de-los-lideres-financieros-senala-al-core-bancario-como-la-tendencia-que-no-puede-esperar-en-507683",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "El 57% de los líderes financieros señala al core bancario como la tendencia que no puede esperar en 2027",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Calificadora Value and Risk reafirma la calificación máxima de AAA para la entidad Acción Fiduciaria",
+        "url": "https://www.portafolio.co/economia/finanzas/firma-calificadora-value-and-risk-ratifico-la-maxima-nota-de-aaa-de-la-firma-accion-fiduciaria-507680",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Firma calificadora Value and Risk ratificó la máxima nota de ‘AAA’ de la firma Acción Fiduciaria",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Canal del Dique obtiene otros $120.850 millones y se aproxima al cierre financiero de obra de $3 billones",
+        "url": "https://www.portafolio.co/economia/canal-del-dique-recibe-otros-120-850-millones-y-se-acerca-al-cierre-financiero-de-una-obra-de-3-billones-507678",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Canal del Dique recibe otros $120.850 millones y se acerca al cierre financiero de una obra de $3 billones",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Apuestas deportivas virtuales tendrían IVA del 19% para operadores y tributo del 30% sobre premios",
+        "url": "https://www.portafolio.co/economia/impuestos/apuestas-deportivas-en-linea-tendrian-iva-del-19-para-los-operadores-y-un-impuesto-del-30-sobre-los-premios-507676",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Apuestas deportivas en línea tendrían IVA del 19% para los operadores y un impuesto del 30% sobre los premios",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Ley de Rescate del Gobierno De La Espriella quitaría exenciones tecnológicas: celulares económicos tendrían IVA",
+        "url": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-del-gobierno-de-la-espriella-eliminaria-beneficios-tecnologicos-celulares-gama-baja-pagarian-iva-507667",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Ley de Rescate del Gobierno De La Espriella eliminaría beneficios tecnológicos: celulares gama baja pagarían IVA",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Enajenación de activos, nuevos tributos y reducción del gasto: tres caminos para cubrir el déficit fiscal colombiano",
+        "url": "https://www.portafolio.co/economia/venta-de-activos-mas-impuestos-y-recorte-del-gasto-las-tres-vias-para-cerrar-el-hueco-fiscal-de-colombia-507674",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Venta de activos, más impuestos y recorte del gasto: las tres vías para cerrar el hueco fiscal de Colombia",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Salario solidario 2027: Ejecutivo pretende sumar a la economía informal al debate sobre el incremento de pagos",
+        "url": "https://www.portafolio.co/economia/gobierno/salario-solidario-2027-gobierno-busca-incluir-a-trabajadores-informales-en-la-discusion-de-ingresos-507669",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Salario solidario 2027: Gobierno busca incluir a trabajadores informales en la discusión del aumento de ingresos",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "El PIB educativo sube 4,8%, más del doble que el PIB total, aunque su población joven se reducirá hacia 2070",
+        "url": "https://www.portafolio.co/economia/el-pib-de-la-educacion-crece-4-8-mas-del-doble-que-la-economia-pero-su-base-de-jovenes-se-encogera-hacia-507659",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "El PIB de la educación crece 4,8%, más del doble que la economía, pero su base de jóvenes se encogerá hacia 2070",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
       {
         "titulo": "Reacciones de los gremios y acuerdos ante la ponencia de la Ley de Rescate Económico",
         "url": "https://www.portafolio.co/economia/gobierno/entre-consensos-y-alertas-de-los-gremios-como-reacciono-el-pais-a-la-ponencia-de-la-ley-de-rescate-economico-507616",
@@ -443,169 +603,129 @@
         "publicacion": "2026-11-30",
         "titulo_fuente": "Impuesto predial en Bogotá: este viernes vence el plazo para pagar la última cuota de 2026 sin intereses",
         "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Colombia e Israel retoman conversaciones de defensa tras tres años sin reuniones de este rango",
-        "url": "https://www.portafolio.co/economia/gobierno/colombia-e-israel-reactivan-el-dialogo-en-defensa-con-el-primer-encuentro-de-alto-nivel-de-este-tipo-en-tres-anos-507413",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Colombia e Israel reactivan el diálogo en defensa con el primer encuentro de alto nivel de este tipo en tres años",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "El Awoo de Ryan Castro llega a Nequi y modifica la experiencia al transferir dinero",
-        "url": "https://www.portafolio.co/economia/finanzas/ryan-castro-llega-a-nequi-con-su-famoso-awoo-el-cambio-que-notaran-los-usuarios-al-enviar-plata-507411",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Ryan Castro llega a Nequi con su famoso 'Awoo': el cambio que notarán los usuarios al enviar plata",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Contraloría alerta peligros en proyectos viales por más de $77,8 billones de 2022 a 2026",
-        "url": "https://www.portafolio.co/economia/infraestructura/contraloria-advierte-riesgos-en-obras-de-infraestructura-por-mas-de-77-8-billones-entre-los-anos-2022-y-507410",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Contraloría advierte riesgos en obras de infraestructura por más de $77,8 billones entre los años 2022 y 2026",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Transmilenio busca financiar la Estación Central con constructoras mediante viviendas sobre ella",
-        "url": "https://www.portafolio.co/economia/infraestructura/vivienda-sobre-una-estacion-el-modelo-con-el-que-transmilenio-busca-financiar-la-estacion-central-junto-a-privados-507385",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Vivienda sobre una estación: el modelo con el que Transmilenio busca financiar la Estación Central junto a privados",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Listado de universidades 2026: siete de las diez mejores en investigación en Colombia son públicas",
-        "url": "https://www.portafolio.co/economia/ranking-de-universidades-2026-publicas-ocupan-siete-de-los-diez-primeros-puestos-en-investigacion-en-colombia-507379",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Ranking de universidades 2026: públicas ocupan siete de los diez primeros puestos en investigación en Colombia",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "Tasa de desempleo en Colombia subió en octubre de 2026 y llegó a 8,4% de acuerdo con el Dane",
-        "url": "https://www.portafolio.co/economia/desempleo-en-colombia-en-octubre-del-2026-volvio-a-subir-y-se-ubico-en-8-4-segun-el-dane-507382",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Desempleo en Colombia: en octubre del 2026 volvió a subir y se ubicó en 8,4% según el Dane",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "Cerveza en Colombia alcanzaría un alza de hasta 53% por ley de rescate fiscal debido a este motivo",
-        "url": "https://www.portafolio.co/economia/cerveza-en-colombia-podria-subir-hasta-53-por-ley-de-rescate-fiscal-esta-es-la-razon-507380",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Cerveza en Colombia podría subir hasta 53% por ley de rescate fiscal: esta es la razón",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "Qué le espera al sector cafetero en Colombia",
-        "url": "https://www.portafolio.co/economia/agro/que-viene-para-la-caficultura-colombiana-507378",
-        "resumen": "",
-        "autor": "Omar g. ahumada rojas",
-        "subseccion": "Agro",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "¿Qué viene para la caficultura colombiana?",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "La realidad sobre la presunta desaparición de la mitad de empleados con salario mínimo, de acuerdo con Oviedo",
-        "url": "https://www.portafolio.co/economia/juan-daniel-oviedo-desmiente-que-haya-desaparecido-la-mitad-de-quienes-ganan-el-salario-minimo-507376",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "La verdad detrás de la supuesta desaparición de la mitad de trabajadores que ganan el salario mínimo, según Oviedo",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "Jaime Vives deja la presidencia de Coljuegos: Ejecutivo acepta su salida y designa a José Andrés Caballero",
-        "url": "https://www.portafolio.co/economia/gobierno/jaime-vives-sale-de-la-presidencia-de-coljuegos-gobierno-acepta-renuncia-y-deja-encargado-a-jose-andres-caballero-507375",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Jaime Vives sale de la presidencia de Coljuegos: Gobierno acepta renuncia y deja encargado a José Andrés Caballero",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "Directivos de la Andi dialogan con el vicepresidente sobre la iniciativa gremial de 48,8 billones",
-        "url": "https://www.portafolio.co/economia/finanzas/ley-de-rescate-economico-andi-propone-un-esfuerzo-empresarial-de-48-8-billones-entre-los-anos-2027-y-507374",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Andi se reúne con el vicepresidente para aterrizar propuesta de $48,8 billones de empresarios en la Ley de Rescate",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "Declaran Bien de Interés Cultural la máquina de escribir usada por Gabriel García Márquez",
-        "url": "https://www.portafolio.co/economia/gobierno/maquina-de-escribir-de-garcia-marquez-fue-declarada-bien-de-interes-cultural-507373",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Máquina de escribir de García Márquez fue declarada Bien de Interés Cultural",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "José Antonio Ocampo sugiere mayores recortes e ingresos en los comentarios a la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/finanzas/luces-y-sombras-de-la-ley-de-rescate-economico-segun-exministro-de-petro-pide-mas-recortes-y-mayor-recaudo-507369",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Luces y sombras de la Ley de Rescate: José Antonio Ocampo, exministro de Petro, pide más recortes y mayor recaudo",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "Descubren millones de libras de uranio en Caldas y detallan alcance del plan de Jaguar Uranium",
-        "url": "https://www.portafolio.co/economia/hallan-millones-de-libras-de-uranio-en-caldas-este-es-el-potencial-del-proyecto-507368",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Hallan millones de libras de uranio en Caldas: este es el potencial del proyecto de Jaguar Uranium",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "Abelardo De La Espriella saluda a Alberto Núñez Feijóo y Santiago Abascal por victoria en España",
-        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-felicita-a-alberto-nunez-feijoo-y-a-santiago-abascal-por-triunfo-electoral-de-la-derecha-en-espana-507364",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "De La Espriella felicita a Alberto Núñez Feijóo y a Santiago Abascal por triunfo electoral de la derecha en España",
-        "capturado": "2026-11-30T10:58:06-05:00"
-      },
-      {
-        "titulo": "Transferport sugiere ampliar el corredor La Dorada-Chiriguaná y pagarlo con transporte de carga",
-        "url": "https://www.portafolio.co/economia/infraestructura/el-tren-se-convierte-en-ferroducto-transferport-propone-expandir-la-dorada-chiriguana-y-financiarla-con-la-carga-507216",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "'El tren se convierte en ferroducto': Transferport propone expandir La Dorada–Chiriguaná y financiarla con la carga",
-        "capturado": "2026-11-29T17:59:17-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Galardonan a tres compañías nacionales a nivel global: estos resultaron ser sus méritos",
+        "url": "https://www.portafolio.co/negocios/empresas/tres-empresas-colombianas-fueron-premiadas-entre-las-mejores-del-mundo-estos-fueron-sus-logros-507700",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Tres empresas colombianas fueron premiadas entre las mejores del mundo: estos fueron sus logros",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Air France-KLM se rebautiza: Aravel Group arranca nueva fase con entradas por 33.000 millones de euros",
+        "url": "https://www.portafolio.co/negocios/empresas/aravel-group-nuevo-nombre-de-air-france-klm-arranca-con-ingresos-de-33-000-millones-de-euros-reportados-en-507690",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Air France-KLM cambia de nombre: Aravel Group inicia nueva etapa con ingresos de 33.000 millones de euros",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Sueldo básico 2027: el gasto por empleado formal llegaría a $2'985.687 con un incremento del 7%",
+        "url": "https://www.portafolio.co/negocios/empresas/salario-minimo-2027-el-costo-mensual-de-un-trabajador-formal-llegaria-a-2-985-687-si-el-aumento-fuera-del-507693",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Salario mínimo 2027: el costo mensual de un trabajador formal llegaría a $2'985.687 si el aumento fuera del 7%",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Grupo Amarey se lleva el Premio Iberoamericano de la Calidad, Categoría Oro",
+        "url": "https://www.portafolio.co/negocios/empresas/grupo-amarey-recibe-el-premio-iberoamericano-de-la-calidad-categoria-oro-507691",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Grupo Amarey recibe el Premio Iberoamericano de la Calidad, Categoría Oro",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Bancóldex emite $150.000 millones en bonos sociales y pionera entidad estatal en hacerlo por tandas",
+        "url": "https://www.portafolio.co/negocios/empresas/bancoldex-coloca-150-000-millones-en-bonos-sociales-y-es-la-primera-entidad-publica-en-hacerlo-por-lotes-sucesivos-507688",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Bancóldex coloca $150.000 millones en bonos sociales y es la primera entidad pública en hacerlo por lotes sucesivos",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Nuevos locales, presentaciones y uniformes, las modificaciones que vería Juan Valdez",
+        "url": "https://www.portafolio.co/negocios/empresas/renovacion-de-tiendas-empaques-y-hasta-uniformes-los-cambios-que-podrian-llegar-a-juan-valdez-507625",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Renovación de tiendas, empaques y hasta uniformes, los cambios que podrían llegar a Juan Valdez",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Trii capta nueva inversión por US$9 millones en Serie A y prepara su llegada a un cuarto país latinoamericano",
+        "url": "https://www.portafolio.co/negocios/empresas/trii-recibe-nueva-inversion-de-us-9-millones-en-serie-a-y-alista-su-salto-a-un-cuarto-pais-de-america-latina-507662",
+        "resumen": "",
+        "autor": "Jose caparroso",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Trii recibe nueva inversión de US$9 millones en Serie A y alista su salto a un cuarto país de América Latina",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "El inicio de año retaría el presupuesto empresarial en Colombia por pasivos, sueldos y obligaciones",
+        "url": "https://www.portafolio.co/negocios/empresas/enero-pondria-a-prueba-las-finanzas-de-las-empresas-en-colombia-por-deudas-nomina-y-pagos-pendientes-507660",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Enero pondría a prueba las finanzas de las empresas en Colombia por deudas, nómina y pagos pendientes",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Banmédica tiene nuevo propietario: conozca los planes de Patria para expandir sus servicios de salud local",
+        "url": "https://www.portafolio.co/negocios/empresas/patria-toma-el-control-de-banmedica-y-prepara-una-millonaria-expansion-de-sus-negocios-de-salud-en-colombia-507655",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Banmédica cambia de dueño: estos son los megaplanes de Patria para ampliar sus negocios de salud en Colombia",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Croydon prevé un alza del 10 % en 2026 y alista cinco nuevos locales para el periodo siguiente",
+        "url": "https://www.portafolio.co/negocios/comercio/croydon-proyecta-crecer-10-en-2026-y-prepara-cinco-nuevas-tiendas-para-el-proximo-ano-507644",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Croydon proyecta crecer 10 % en 2026 y prepara cinco nuevas tiendas para el próximo año",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Esta fue la respuesta de Ecopetrol ante las nuevas normas para acelerar licencias ambientales",
+        "url": "https://www.portafolio.co/negocios/empresas/asi-reacciono-ecopetrol-a-las-nuevas-medidas-para-agilizar-licenciamientos-ambientales-507617",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Así reaccionó Ecopetrol a las nuevas medidas para agilizar licenciamientos ambientales",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
+      {
+        "titulo": "Alerta por encriptación: grandes tecnológicas urgen adoptar criptografía poscuántica ante el avance de la IA",
+        "url": "https://www.portafolio.co/negocios/empresas/alerta-por-la-encriptacion-gigantes-tecnologicos-piden-acelerar-la-criptografia-poscuantica-por-el-avance-de-la-ia-507634",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-03",
+        "titulo_fuente": "Alerta por la encriptación: gigantes tecnológicos piden acelerar la criptografía poscuántica por el avance de la IA",
+        "capturado": "2026-12-03T23:58:40-05:00"
+      },
       {
         "titulo": "Amazon planea comercializar sus procesadores de IA fuera de AWS para competir en el mercado de Nvidia",
         "url": "https://www.portafolio.co/negocios/empresas/amazon-alista-la-venta-de-sus-chips-de-ia-fuera-de-aws-y-busca-abrirse-espacio-en-el-negocio-dominado-por-nvidia-507619",
@@ -1085,126 +1205,6 @@
         "publicacion": "2026-11-29",
         "titulo_fuente": "Comfama supera los 2 millones de créditos y desembolsa $2,2 billones en una década",
         "capturado": "2026-11-29T17:59:17-05:00"
-      },
-      {
-        "titulo": "Aparece un nuevo puesto de trabajo en las oficinas llamado Community Host",
-        "url": "https://www.portafolio.co/negocios/empresas/community-host-el-nuevo-cargo-que-surge-en-los-espacios-laborales-507360",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "Community Host, el nuevo cargo que surge en los espacios laborales",
-        "capturado": "2026-11-29T17:59:17-05:00"
-      },
-      {
-        "titulo": "Innovación: Crean reactor nacional con luz solar para sacar contaminantes del agua",
-        "url": "https://www.portafolio.co/negocios/comercio/innovacion-patentan-reactor-colombiano-que-usa-luz-solar-para-eliminar-contaminantes-persistentes-del-agua-507359",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "Innovación: Patentan reactor colombiano que usa luz solar para eliminar contaminantes persistentes del agua",
-        "capturado": "2026-11-29T17:59:17-05:00"
-      },
-      {
-        "titulo": "Esto proyecta comercializar la salsamentaria más longeva de Bogotá en Navidad",
-        "url": "https://www.portafolio.co/negocios/empresas/para-la-navidad-esto-es-lo-que-espera-vender-la-salsamentaria-mas-antigua-de-bogota-507358",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "Para la Navidad: esto es lo que espera vender la salsamentaria más antigua de Bogotá",
-        "capturado": "2026-11-29T17:59:17-05:00"
-      },
-      {
-        "titulo": "El 84 % de las compañías evalúa a sus compradores, aunque hay desafíos en la experiencia",
-        "url": "https://www.portafolio.co/negocios/empresas/el-84-de-las-empresas-mide-la-satisfaccion-de-sus-clientes-pero-persisten-retos-para-que-mejore-la-experiencia-507351",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "El 84 % de las empresas mide la satisfacción de sus clientes, pero persisten retos para que mejore la experiencia",
-        "capturado": "2026-11-29T17:59:17-05:00"
-      },
-      {
-        "titulo": "Hallan muerto a minero tras 43 horas atrapado en yacimiento aurífero antioqueño",
-        "url": "https://www.portafolio.co/negocios/industrias/luego-de-43-horas-encuentran-sin-vida-a-minero-atrapado-en-una-mina-de-oro-en-antioquia-507348",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Industrias",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "Luego de 43 horas, encuentran sin vida a minero atrapado en una mina de oro en Antioquia",
-        "capturado": "2026-11-29T17:59:17-05:00"
-      },
-      {
-        "titulo": "Smart Fit invirtió $6.000 millones en obra de saneamiento en Urabá por medio de Obras por Impuestos",
-        "url": "https://www.portafolio.co/negocios/empresas/smart-fit-destino-6-000-millones-a-proyecto-de-saneamiento-en-uraba-mediante-obras-por-impuestos-507346",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "Smart Fit destinó $6.000 millones a proyecto de saneamiento en Urabá mediante Obras por Impuestos",
-        "capturado": "2026-11-29T17:59:17-05:00"
-      },
-      {
-        "titulo": "Premiarán el pago puntual: presentan escalafón para exaltar a compañías cumplidas",
-        "url": "https://www.portafolio.co/negocios/empresas/pagar-a-tiempo-tendra-reconocimiento-lanzan-ranking-para-destacar-a-empresas-cumplidas-507341",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "Pagar a tiempo tendrá reconocimiento: lanzan ranking para destacar a empresas cumplidas",
-        "capturado": "2026-11-29T17:59:17-05:00"
-      },
-      {
-        "titulo": "Nuestro Bogotá integra a Decathlon como tienda ancla y prevé subir en 110.000 los visitantes en Navidad",
-        "url": "https://www.portafolio.co/negocios/empresas/nuestro-bogota-suma-a-decathlon-como-tienda-ancla-y-proyecta-un-aumento-de-110-000-visitantes-en-navidad-507340",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "Nuestro Bogotá suma a Decathlon como 'tienda ancla' y proyecta un aumento de 110.000 visitantes en Navidad",
-        "capturado": "2026-11-29T17:59:17-05:00"
-      },
-      {
-        "titulo": "Semana crucial para Nvidia con evento tecnológico y citaciones en el Congreso de Estados Unidos",
-        "url": "https://www.portafolio.co/negocios/empresas/la-semana-clave-de-nvidia-conferencia-tecnologica-y-audiencias-en-el-congreso-de-ee-uu-507336",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "La semana clave de Nvidia: conferencia tecnológica y audiencias en el Congreso de EE. UU.",
-        "capturado": "2026-11-29T11:44:09-05:00"
-      },
-      {
-        "titulo": "Compañías de tecnología y finanzas manifiestan deseo de crecer en Venezuela",
-        "url": "https://www.portafolio.co/negocios/empresas/empresas-tecnologicas-y-financieras-muestran-interes-en-expandirse-en-venezuela-507332",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "Empresas tecnológicas y financieras muestran interés en expandirse en Venezuela",
-        "capturado": "2026-11-29T11:44:09-05:00"
-      },
-      {
-        "titulo": "Salitre Mágico arranca su Festival de Navidad con nieve, un millón de luces y tarifas desde $23.000 en Bogotá",
-        "url": "https://www.portafolio.co/negocios/empresas/salitre-magico-inicia-su-festival-de-navidad-con-nieve-mas-de-un-millon-de-luces-y-planes-desde-23-000-en-bogota-507323",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-28",
-        "titulo_fuente": "Salitre Mágico inicia su Festival de Navidad con nieve, más de un millón de luces y planes desde $23.000 en Bogotá",
-        "capturado": "2026-11-28T19:14:26-05:00"
-      },
-      {
-        "titulo": "CasaLuker exhibe sus 120 años en Chocoshow y el plan que elevó un 16 % las ganancias de 1.599 familias cacaoteras",
-        "url": "https://www.portafolio.co/negocios/empresas/casaluker-lleva-sus-120-anos-a-chocoshow-el-programa-que-aumento-16-los-ingresos-de-1-599-familias-cacaocultoras-507320",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-28",
-        "titulo_fuente": "CasaLuker lleva sus 120 años a Chocoshow: el programa que aumentó 16 % los ingresos de 1.599 familias cacaocultoras",
-        "capturado": "2026-11-28T19:14:26-05:00"
       }
     ]
   }
