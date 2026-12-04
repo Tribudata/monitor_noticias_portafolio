@@ -1,9 +1,59 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-03T23:58:40-05:00",
-  "nuevos_en_esta_corrida": 28,
+  "actualizado": "2026-12-04T08:59:24-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Si vuelve a Bogotá el martes 8 de diciembre por la vía al Llano, recuerde que no existirá carril reversible",
+        "url": "https://www.portafolio.co/economia/si-regresa-a-bogota-el-martes-8-de-diciembre-por-la-via-al-llano-tenga-en-cuenta-que-no-habra-carril-reversible-507720",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Si regresa a Bogotá el martes 8 de diciembre por la vía al Llano, tenga en cuenta que no habrá carril reversible",
+        "capturado": "2026-12-04T08:59:24-05:00"
+      },
+      {
+        "titulo": "Cierres viales por los conciertos de Karol G en El Campín durarán más de cinco días en vías de Bogotá",
+        "url": "https://www.portafolio.co/economia/cierres-viales-por-los-conciertos-de-karol-g-en-el-campin-se-extenderan-mas-de-cinco-dias-en-vias-de-bogota-507716",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Cierres viales por los conciertos de Karol G en El Campín se extenderán más de cinco días en vías de Bogotá",
+        "capturado": "2026-12-04T08:59:24-05:00"
+      },
+      {
+        "titulo": "Foro lecciones empresariales 2027: Decisiones para invertir y crecer",
+        "url": "https://www.portafolio.co/economia/crecimiento/foro-lecciones-empresariales-2027-decisiones-para-invertir-y-crecer-507719",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Foro lecciones empresariales 2027: Decisiones para invertir y crecer",
+        "capturado": "2026-12-04T08:59:24-05:00"
+      },
+      {
+        "titulo": "Turismo ya aporta más de US$ 9.000 millones en divisas a Colombia en nueve meses, un 6,1% más que en 2025",
+        "url": "https://www.portafolio.co/economia/turismo-ya-aporta-mas-de-us-9-000-millones-en-divisas-a-colombia-en-nueve-meses-un-6-1-mas-que-en-507714",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Turismo ya aporta más de US$ 9.000 millones en divisas a Colombia en nueve meses, un 6,1% más que en 2025",
+        "capturado": "2026-12-04T08:59:24-05:00"
+      },
+      {
+        "titulo": "Ley de Rescate Fiscal supera su primer debate: avalan sobretasa a grandes empresas y retorna impuesto a la cerveza",
+        "url": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-fiscal-pasa-su-primer-debate-aprueban-sobretasa-a-grandes-empresas-y-revive-impuesto-a-la-cerveza-507713",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Ley de Rescate Fiscal pasa su primer debate: aprueban sobretasa a grandes empresas y revive impuesto a la cerveza",
+        "capturado": "2026-12-04T08:59:24-05:00"
+      },
       {
         "titulo": "Brecha de $40.000 entre dos escenarios de alza del salario mínimo para 2027, de acuerdo con BDO",
         "url": "https://www.portafolio.co/economia/empleo/la-diferencia-de-40-000-que-habria-entre-dos-escenarios-de-aumento-del-salario-minimo-de-2027-segun-bdo-507703",
@@ -553,59 +603,19 @@
         "publicacion": "2026-11-30",
         "titulo_fuente": "Banco de la República espera que la inflación baje de 5% en 2027 y alcance su meta de 3% durante el año 2028",
         "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "De La Espriella busca pactar Ley Rescate con el Congreso: los temas a tratar en cita en Barranquilla",
-        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-busca-acordar-ley-rescate-con-el-congreso-las-propuestas-que-se-llevaran-a-reunion-en-barranquilla-507427",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "De La Espriella busca acordar Ley Rescate con el Congreso: las propuestas que se llevarán a reunión en Barranquilla",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "El trabajo rural bajó 13,1% anual en octubre y sumó medio año seguido de caída en territorio nacional",
-        "url": "https://www.portafolio.co/economia/el-empleo-agropecuario-cayo-13-1-anual-en-octubre-y-completo-seis-meses-consecutivos-de-contraccion-en-colombia-507425",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "El empleo agropecuario cayó 13,1% anual en octubre y completó seis meses consecutivos de contracción en Colombia",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Discusión por datos del Dane del salario mínimo: posturas de Anif y Piedad Urdinola ante crítica de Oviedo",
-        "url": "https://www.portafolio.co/economia/empleo/debate-por-cifras-del-dane-del-salario-minimo-las-posturas-de-anif-y-piedad-urdinola-frente-a-la-critica-de-oviedo-507417",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Debate por cifras del Dane del salario mínimo: las posturas de Anif y Piedad Urdinola frente a la crítica de Oviedo",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Firma nacional quiere bajar gastos a los cultivadores tras un incremento del 50% en costo de abonos",
-        "url": "https://www.portafolio.co/economia/agro/empresa-colombiana-busca-reducir-los-costos-de-los-agricultores-tras-un-alza-del-50-en-el-precio-de-fertilizantes-507416",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Agro",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Empresa colombiana busca reducir los costos de los agricultores tras un alza del 50% en el precio de fertilizantes",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Impuesto predial en Bogotá: este viernes expira el plazo para cancelar la última cuota de 2026 sin recargos",
-        "url": "https://www.portafolio.co/economia/impuesto-predial-en-bogota-este-viernes-vence-el-plazo-para-pagar-la-ultima-cuota-de-2026-sin-intereses-507415",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Impuesto predial en Bogotá: este viernes vence el plazo para pagar la última cuota de 2026 sin intereses",
-        "capturado": "2026-12-01T01:37:27-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Cerro Matoso avisa sobre posible cese total de su actividad y advierte impacto diario de 3.000 millones de pesos",
+        "url": "https://www.portafolio.co/negocios/empresas/cerro-matoso-advierte-que-podria-paralizar-toda-su-operacion-y-alerta-por-un-impacto-de-3-000-millones-diarios-507717",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Cerro Matoso advierte que podría paralizar toda su operación y alerta por un impacto de $3.000 millones diarios",
+        "capturado": "2026-12-04T08:59:24-05:00"
+      },
       {
         "titulo": "Galardonan a tres compañías nacionales a nivel global: estos resultaron ser sus méritos",
         "url": "https://www.portafolio.co/negocios/empresas/tres-empresas-colombianas-fueron-premiadas-entre-las-mejores-del-mundo-estos-fueron-sus-logros-507700",
@@ -1195,16 +1205,6 @@
         "publicacion": "2026-11-29",
         "titulo_fuente": "D1 avanza en su ayuda a damnificados por el sismo: anuncia $1.187 millones en Buenaventura",
         "capturado": "2026-11-29T23:05:43-05:00"
-      },
-      {
-        "titulo": "Comfama alcanza dos millones de préstamos y entrega 2,2 billones de pesos en diez años",
-        "url": "https://www.portafolio.co/negocios/empresas/comfama-supera-los-2-millones-de-creditos-y-desembolsa-2-2-billones-en-una-decada-507361",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-29",
-        "titulo_fuente": "Comfama supera los 2 millones de créditos y desembolsa $2,2 billones en una década",
-        "capturado": "2026-11-29T17:59:17-05:00"
       }
     ]
   }
