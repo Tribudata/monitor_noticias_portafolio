@@ -1,9 +1,119 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-05T07:26:12-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-05T15:48:11-05:00",
+  "nuevos_en_esta_corrida": 14,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "MIRA cuestiona contratación distrital de 82000 millones de pesos en Bogotá destinada a festejos en vez de infancia",
+        "url": "https://www.portafolio.co/economia/finanzas/plata-para-los-eventos-y-no-para-la-ninez-mira-pone-en-la-lupa-82-000-millones-en-contrataciones-de-bogota-507808",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "¿Plata para los eventos y no para la niñez? MIRA pone en la lupa $82.000 millones en contrataciones de Bogotá",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "Menor efecto fiscal traería el recorte estatal previsto en la Ley de Rescate",
+        "url": "https://www.portafolio.co/economia/crecimiento/reduccion-del-estado-contemplado-en-la-ley-de-rescate-podrian-tener-un-menor-impacto-sobre-las-cuentas-fiscales-507806",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Reducción del Estado, contemplada en la Ley de Rescate, podrían tener un menor impacto sobre las cuentas fiscales",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "Alerta de 18 compañías por efectos del nuevo IVA a los shows",
+        "url": "https://www.portafolio.co/economia/gobierno/ocesa-tuboleta-ticketmaster-paramo-y-otras-14-empresas-alertan-por-el-impacto-del-nuevo-iva-a-los-espectaculos-507805",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Ocesa, Tuboleta, Ticketmaster, Páramo y otras 14 empresas alertan por el impacto del nuevo IVA a los espectáculos",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "Gobierno asigna 15000 millones para arreglar afectaciones por ataques en Villavicencio y promete casas en Cúcuta",
+        "url": "https://www.portafolio.co/economia/gobierno/gobierno-destina-15-000-millones-para-reparar-danos-por-atentados-en-villavicencio-y-anuncia-viviendas-en-cucuta-507803",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Gobierno destina $15.000 millones para reparar daños por atentados en Villavicencio y anuncia viviendas en Cúcuta",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "Gastos de personal para compañías en Colombia en 2027 por salario mínimo y impacto de reforma laboral",
+        "url": "https://www.portafolio.co/economia/empleo/los-costos-laborales-que-enfrentarian-empresas-en-colombia-en-2027-por-salario-minimo-y-efecto-de-reforma-laboral-507801",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Los costos laborales que enfrentarían empresas en Colombia en 2027 por salario mínimo y efecto de reforma laboral",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "Fase final para la ley de rescate financiero con asuntos pendientes por debatir en las plenarias",
+        "url": "https://www.portafolio.co/economia/gobierno/reforma-de-rescate-economico-entra-en-su-recta-final-estos-son-los-temas-pendientes-para-las-plenarias-507802",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Reforma de rescate económico entra en su recta final: los temas pendientes que se discutirán en las plenarias",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "El galón de diésel aumentaría $465 cada mes desde marzo de 2027 hasta alcanzar los $16.000",
+        "url": "https://www.portafolio.co/economia/gobierno/diesel-subiria-465-mensuales-desde-marzo-de-2027-asi-llegaria-a-16-000-por-galon-507795",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Diésel subiría $465 mensuales desde marzo de 2027: así llegaría a $16.000 por galón",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "Por orden judicial que protegió sus derechos, Matador tendrá que borrar seis caricaturas de la primera dama",
+        "url": "https://www.portafolio.co/economia/gobierno/matador-debera-retirar-seis-caricaturas-sobre-la-primera-dama-tras-fallo-judicial-que-amparo-sus-derechos-507792",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Matador deberá retirar seis caricaturas sobre la primera dama tras fallo judicial que amparó sus derechos",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "Álvaro Uribe sugiere examinar la sobretasa a la renta y busca reducir los impuestos corporativos",
+        "url": "https://www.portafolio.co/economia/impuestos/expresidente-alvaro-uribe-pide-revisar-sobretasa-de-renta-y-propone-aliviar-la-carga-tributaria-de-las-empresas-507789",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Expresidente Álvaro Uribe pide revisar sobretasa de renta y propone aliviar la carga tributaria de las empresas",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "Oxfam advierte que Colombia perdería más de $1,2 billones en recaudo si se quita el tributo al patrimonio",
+        "url": "https://www.portafolio.co/economia/gobierno/oxfam-advierte-que-colombia-dejaria-de-recaudar-mas-de-1-2-billones-si-se-elimina-impuesto-al-patrimonio-507788",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Colombia dejaría de recaudar más de $1,2 billones al eliminar el impuesto al patrimonio, según advertencia de Oxfam",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "La tasa de cambio subió esta semana a causa de la Ley de Rescate y el mercado pide certeza sobre el ajuste",
+        "url": "https://www.portafolio.co/economia/finanzas/dolar-volvio-a-subir-esta-semana-por-la-ley-de-rescate-el-mercado-exige-claridad-sobre-el-ajuste-de-24-billones-507785",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Dólar volvió a subir esta semana por la Ley de Rescate: el mercado exige claridad sobre el ajuste de $24 billones",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
       {
         "titulo": "Consulte y baje la versión digital de Portafolio para el fin de semana",
         "url": "https://www.portafolio.co/economia/reforma-tributaria/vea-y-descargue-aqui-la-edicion-digital-de-portafolio-fin-de-semana-507783",
@@ -493,119 +603,39 @@
         "publicacion": "2026-12-02",
         "titulo_fuente": "Gobierno de EE. UU. anunció intención de destinar más de US$13,5 millones para modernizar red eléctrica de Colombia",
         "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Corte Suprema modifica norma laboral: entablar demanda tarde ya no anula la indemnización",
-        "url": "https://www.portafolio.co/economia/gobierno/corte-suprema-cambia-regla-laboral-demandar-tarde-ya-no-elimina-indemnizacion-507606",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Corte Suprema cambia regla laboral: demandar tarde ya no elimina indemnización",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Asocajas nombra nuevo presidente luego de casi diez años de Adriana Guillén y este es su reemplazo",
-        "url": "https://www.portafolio.co/economia/asocajas-cambia-de-presidente-tras-casi-una-decada-de-gestion-de-adriana-guillen-este-sera-su-sucesor-507605",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Asocajas cambia de presidente tras casi una década de gestión de Adriana Guillén: este será su sucesor",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Giros del exterior y apps de hospedaje en Colombia se suman a la norma de salvamento tributario",
-        "url": "https://www.portafolio.co/economia/fue-radicada-la-ponencia-mayoritaria-para-el-primer-debate-de-la-ley-de-ajuste-fiscal-507603",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Las remesas y las aplicaciones de alojamiento en Colombia entran a la ley de rescate fiscal",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "El director ejecutivo de Sura Asset Management afirma que la recuperación de la inversión es favorable",
-        "url": "https://www.portafolio.co/economia/finanzas/es-positiva-la-reactivacion-de-la-inversion-y-ahi-estaremos-dice-el-ceo-de-sura-asset-management-507602",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "‘Es positiva la reactivación de la inversión y ahí estaremos’, dice el CEO de Sura Asset Management",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "De la Espriella reporta fondos privados por 5,4 billones de pesos para actualizar seis terminales aéreas",
-        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-anuncia-inversion-privada-de-5-4-billones-para-modernizar-seis-aeropuertos-de-colombia-507595",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "De la Espriella anuncia inversión privada de $5,4 billones para modernizar seis aeropuertos de Colombia",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "El viaducto de la carrera Séptima con calle 100 registra treinta por ciento de progreso en su obra",
-        "url": "https://www.portafolio.co/economia/regiones/nuevo-puente-de-la-carrera-septima-con-calle-100-alcanza-un-30-de-avance-en-su-construccion-507594",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Nuevo puente de la carrera Séptima con calle 100 alcanza un 30 % de avance en su construcción",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Cuáles son las sanciones monetarias por usar pirotecnia en las celebraciones de diciembre",
-        "url": "https://www.portafolio.co/economia/regiones/cuales-son-las-multas-por-quemar-polvora-en-las-fiestas-de-diciembre-507591",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "¿Cuáles son las multas por quemar pólvora en las fiestas de diciembre?",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Cuantía del pago por laborar en el día festivo del 8 de diciembre del presente año",
-        "url": "https://www.portafolio.co/economia/cuanto-le-deben-pagar-si-trabaja-el-festivo-del-8-de-diciembre-este-ano-507590",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "¿Cuánto le deben pagar si trabaja el festivo del 8 de diciembre este año?",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Variación laboral en Colombia: 22 por ciento más de sueldo y 12 por ciento ascendidos",
-        "url": "https://www.portafolio.co/economia/empleo/el-22-mejoro-su-salario-y-el-12-consiguio-un-ascenso-asi-cambio-la-situacion-laboral-de-los-colombianos-507578",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "El 22 % mejoró su salario y el 12 % consiguió un ascenso: así cambió la situación laboral de los colombianos",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Gopass usa inteligencia artificial para disminuir 116.000 rechazos mensuales en peajes por saldo",
-        "url": "https://www.portafolio.co/economia/infraestructura/gopass-apuesta-por-la-ia-para-reducir-116-000-intentos-fallidos-al-mes-en-peajes-por-falta-de-saldo-507570",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Gopass apuesta por la IA para reducir 116.000 intentos fallidos al mes en peajes por falta de saldo",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Cisnes negros: China en la Luna, Lamine Yamal en bolsa y otras predicciones de Saxo Bank para 2027",
-        "url": "https://www.portafolio.co/economia/crecimiento/cisnes-negros-china-en-la-luna-lamine-yamal-en-bolsa-y-otras-predicciones-de-saxo-bank-para-507573",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "'Cisnes negros': China en la Luna, Lamine Yamal en bolsa y otras 'predicciones' de Saxo Bank para 2027",
-        "capturado": "2026-12-02T22:38:42-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Medidas del pico y placa en Bogotá para diciembre que los conductores deben conocer",
+        "url": "https://www.portafolio.co/negocios/vehiculo/pico-y-placa-en-bogota-durante-diciembre-esto-es-lo-que-deben-tener-en-cuenta-los-conductores-507807",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Pico y placa en Bogotá durante diciembre: esto es lo que deben tener en cuenta los conductores",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "Eduardo Behrentz asume la rectoría de la Escuela Colombiana de Ingeniería para 2026-2028",
+        "url": "https://www.portafolio.co/negocios/industrias/escuela-colombiana-de-ingenieria-nombro-a-eduardo-behrentz-como-nuevo-rector-para-el-periodo-2026-507798",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Escuela Colombiana de Ingeniería nombró a Eduardo Behrentz como nuevo rector para el período 2026- 2028",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
+      {
+        "titulo": "Comercio proyecta quintuplicar la venta de velas en la Noche de Velitas navideña",
+        "url": "https://www.portafolio.co/negocios/comercio/noche-de-velitas-comercio-espera-hasta-cinco-veces-mas-ventas-de-velas-507799",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Noche de Velitas enciende la Navidad: comercio espera hasta cinco veces más ventas de velas para esa fecha",
+        "capturado": "2026-12-05T15:48:11-05:00"
+      },
       {
         "titulo": "Terpel adquiere veintiún estaciones de servicio de Éxito y se conocen los pormenores del negocio",
         "url": "https://www.portafolio.co/negocios/empresas/terpel-se-queda-con-21-estaciones-de-servicio-de-exito-estos-son-los-detalles-de-la-transaccion-entre-las-empresas-507775",
@@ -1174,36 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-11-30",
         "titulo_fuente": "Netflix apuesta por Hollywood y crea una nueva productora con dos fichajes de Warner Bros",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Hito ganadero nacional: nacerá la cría de Alinia Mutum, la vaca Gyr Lechero más galardonada",
-        "url": "https://www.portafolio.co/negocios/inversion/nacera-en-colombia-la-primera-hija-de-alinia-mutum-por-310-millones-la-vaca-gyr-lechero-mas-premiada-del-mundo-507397",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Inversion",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Hito de ganadería en Colombia: nacerá la primera hija de Alinia Mutum, la vaca Gyr Lechero más premiada del mundo",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Haceb ajusta sus estufas a los requerimientos de los hogares reducidos",
-        "url": "https://www.portafolio.co/negocios/industrias/haceb-adapta-sus-hornos-a-las-exigencias-de-las-viviendas-pequenas-507418",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Industrias",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Haceb adapta sus hornos a las exigencias de las viviendas pequeñas",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Airbus compite con el H145M por la flota del Ejército y afirma que no hay obstáculos en Colombia",
-        "url": "https://www.portafolio.co/negocios/empresas/hoy-no-vemos-barreras-en-colombia-airbus-compite-con-el-h145m-para-renovar-la-flota-de-helicopteros-del-ejercito-507398",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "'Hoy no vemos barreras en Colombia': Airbus compite con el H145M para renovar la flota de helicópteros del Ejército",
         "capturado": "2026-12-01T01:37:27-05:00"
       }
     ]
