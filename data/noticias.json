@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-04T16:55:59-05:00",
-  "nuevos_en_esta_corrida": 24,
+  "actualizado": "2026-12-04T22:22:29-05:00",
+  "nuevos_en_esta_corrida": 10,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Consulte y baje la versión digital de Portafolio para el fin de semana",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/vea-y-descargue-aqui-la-edicion-digital-de-portafolio-fin-de-semana-507783",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Vea y descargue aquí la edición digital de Portafolio fin de semana",
+        "capturado": "2026-12-04T22:22:29-05:00"
+      },
+      {
+        "titulo": "Inteligencia artificial generará puestos, mas excluirá a uno de siete empleados",
+        "url": "https://www.portafolio.co/economia/empleo/ia-creara-empleos-pero-dejara-atras-a-1-de-cada-7-trabajadores-507780",
+        "resumen": "",
+        "autor": "Redaccion portafolio",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "IA creará empleos, pero dejará atrás a 1 de cada 7 trabajadores",
+        "capturado": "2026-12-04T22:22:29-05:00"
+      },
+      {
+        "titulo": "Ley de Rescate eliminaría el subsidio del cincuenta por ciento del SOAT en motos, si bien casi todas carecen de vigencia",
+        "url": "https://www.portafolio.co/economia/impuestos/ley-de-rescate-quitaria-el-subsidio-de-50-del-soat-para-motos-aunque-la-mayoria-de-ellas-no-lo-tiene-vigente-507774",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Ley de Rescate quitaría el subsidio de 50 % del SOAT para motos, aunque la mayoría de ellas no lo tiene vigente",
+        "capturado": "2026-12-04T22:22:29-05:00"
+      },
+      {
+        "titulo": "Contraloría cesa indagación sobre el césped del estadio El Campín por estas causas",
+        "url": "https://www.portafolio.co/economia/gobierno/contraloria-archiva-investigacion-por-el-estado-de-la-grama-del-estadio-el-campin-estas-fueron-las-razones-507776",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Contraloría archiva investigación por el estado de la grama del estadio El Campín: estas fueron las razones",
+        "capturado": "2026-12-04T22:22:29-05:00"
+      },
+      {
+        "titulo": "Alza de precios, fenómeno de El Niño yeldo básico: alertas de analistas para Colombia en 2027",
+        "url": "https://www.portafolio.co/economia/crecimiento/inflacion-el-nino-y-salario-minimo-las-advertencias-de-expertos-sobre-lo-que-le-espera-a-colombia-en-507769",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Inflación, El Niño y salario mínimo: las advertencias de expertos sobre lo que le espera a Colombia en 2027",
+        "capturado": "2026-12-04T22:22:29-05:00"
+      },
+      {
+        "titulo": "De buscar capitales en Nueva York a sugerir más gravámenes corporativos: la contradicción que inquieta a analistas",
+        "url": "https://www.portafolio.co/economia/impuestos/de-buscar-inversiones-en-nueva-york-a-proponer-mas-impuestos-a-empresas-el-contraste-que-preocupa-a-los-expertos-507767",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "De buscar inversiones en Nueva York a proponer más impuestos a empresas: el contraste que preocupa a los expertos",
+        "capturado": "2026-12-04T22:22:29-05:00"
+      },
+      {
+        "titulo": "Cerca de 19000 millones de pesos en sanciones aplicó la SIC y sumó más de 36000 reclamos de usuarios en un año",
+        "url": "https://www.portafolio.co/economia/gobierno/la-sic-impuso-multas-por-casi-19-000-millones-y-recibio-mas-de-36-000-quejas-de-consumidores-en-un-ano-507771",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "La SIC impuso multas por casi $19.000 millones y recibió más de 36.000 quejas de consumidores en un año",
+        "capturado": "2026-12-04T22:22:29-05:00"
+      },
       {
         "titulo": "El gravamen del 3% que aplicaría a OnlyFans y otras plataformas de adultos por la Ley de Rescate",
         "url": "https://www.portafolio.co/economia/impuestos/onlyfans-y-otras-plataformas-de-contenido-para-adultos-tendrian-un-nuevo-impuesto-del-3-con-la-ley-de-rescate-507761",
@@ -533,79 +603,39 @@
         "publicacion": "2026-12-02",
         "titulo_fuente": "'Cisnes negros': China en la Luna, Lamine Yamal en bolsa y otras 'predicciones' de Saxo Bank para 2027",
         "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Independientes tendrán que expedir factura electrónica por disposición de la Dian y estas son las normas",
-        "url": "https://www.portafolio.co/economia/impuestos/trabajadores-independientes-deberan-presentar-factura-electronica-segun-la-dian-estos-son-los-nuevos-requisitos-507533",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-01",
-        "titulo_fuente": "Trabajadores independientes deberán presentar factura electrónica según la Dian: estos son los nuevos requisitos",
-        "capturado": "2026-12-01T22:58:26-05:00"
-      },
-      {
-        "titulo": "Ley de rescate fiscal contra el tiempo y aplazan su discusión a menos de 16 días de acabar el periodo",
-        "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-contra-el-reloj-se-aplaza-su-debate-a-menos-de-16-dias-de-cerrar-el-periodo-legislativo-507535",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-01",
-        "titulo_fuente": "Ley de rescate fiscal, contra el reloj: se aplaza su debate a menos de 16 días de cerrar el periodo legislativo",
-        "capturado": "2026-12-01T22:58:26-05:00"
-      },
-      {
-        "titulo": "Presupuesto de Bogotá de 2027 por 42,6 billones supera primer debate en el Concejo y así se distribuirá",
-        "url": "https://www.portafolio.co/economia/gobierno/presupuesto-de-bogota-para-2027-por-42-6-billones-pasa-el-primer-debate-en-concejo-de-esta-manera-se-repartiria-507531",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-01",
-        "titulo_fuente": "Presupuesto de Bogotá para 2027 por $42,6 billones pasa el primer debate en Concejo: de esta manera se repartiría",
-        "capturado": "2026-12-01T22:58:26-05:00"
-      },
-      {
-        "titulo": "Anif calcula que 6,1 millones de colombianos ganarían el salario mínimo ante el debate por dato del Dane",
-        "url": "https://www.portafolio.co/economia/empleo/6-1-millones-de-colombianos-ganarian-el-salario-minimo-la-cifra-de-anif-frente-a-debate-por-dato-del-dane-507529",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-01",
-        "titulo_fuente": "¿6,1 millones de colombianos ganarían el salario mínimo?: la cifra de Anif frente a debate por dato del Dane",
-        "capturado": "2026-12-01T22:58:26-05:00"
-      },
-      {
-        "titulo": "Siete recomendaciones para prevenir sobrecostos financieros en diciembre y cuidar el presupuesto",
-        "url": "https://www.portafolio.co/economia/finanzas/como-evitar-gastos-de-mas-en-diciembre-estos-son-los-7-consejos-que-debe-seguir-507526",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-01",
-        "titulo_fuente": "¿Cómo evitar gastos de más en diciembre? Estos son los 7 consejos que debe seguir",
-        "capturado": "2026-12-01T22:58:26-05:00"
-      },
-      {
-        "titulo": "SIC investiga ocho contratos de Indumil para verificar si hubo favorecimiento a Enaex en minería",
-        "url": "https://www.portafolio.co/economia/gobierno/sic-pone-la-lupa-sobre-ocho-contratos-de-indumil-para-establecer-si-favorecio-a-enaex-en-el-sector-de-la-mineria-507524",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-01",
-        "titulo_fuente": "SIC pone la lupa sobre ocho contratos de Indumil para establecer si favoreció a Enaex en el sector de la minería",
-        "capturado": "2026-12-01T22:58:26-05:00"
-      },
-      {
-        "titulo": "Fecha límite de pago de la prima navideña para vigilantes en 2026",
-        "url": "https://www.portafolio.co/economia/prima-de-navidad-para-vigilantes-en-2026-esta-es-la-fecha-limite-para-recibir-el-pago-507522",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-01",
-        "titulo_fuente": "Prima de Navidad para vigilantes en 2026: esta es la fecha límite para recibir el pago",
-        "capturado": "2026-12-01T22:58:26-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Terpel adquiere veintiún estaciones de servicio de Éxito y se conocen los pormenores del negocio",
+        "url": "https://www.portafolio.co/negocios/empresas/terpel-se-queda-con-21-estaciones-de-servicio-de-exito-estos-son-los-detalles-de-la-transaccion-entre-las-empresas-507775",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Terpel se queda con 21 estaciones de servicio de Éxito: estos son los detalles de la transacción entre las empresas",
+        "capturado": "2026-12-04T22:22:29-05:00"
+      },
+      {
+        "titulo": "Mercado Libre abrió sedes en Medellín y consolida la inversión millonaria hecha en Colombia",
+        "url": "https://www.portafolio.co/negocios/empresas/mercado-libre-inauguro-oficinas-en-medellin-y-refuerza-la-millonaria-inversion-que-destino-a-colombia-en-507772",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Mercado Libre inauguró oficinas en Medellín y refuerza la millonaria inversión que destinó a Colombia en 2026",
+        "capturado": "2026-12-04T22:22:29-05:00"
+      },
+      {
+        "titulo": "Grupo Energía Bogotá adquiere bienes de Brookfield y fortalece su enfoque en transmisión en Brasil",
+        "url": "https://www.portafolio.co/negocios/empresas/grupo-energia-bogota-compra-activos-de-brookfield-y-amplia-su-apuesta-por-la-transmision-electrica-en-brasil-507766",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-04",
+        "titulo_fuente": "Grupo Energía Bogotá compra activos de Brookfield y amplía su apuesta por la transmisión eléctrica en Brasil",
+        "capturado": "2026-12-04T22:22:29-05:00"
+      },
       {
         "titulo": "Créditos navideños: endeudamiento promedio de un millón de pesos por cada operación en el país",
         "url": "https://www.portafolio.co/negocios/comercio/compras-navidenas-a-credito-colombianos-financian-en-promedio-1-millon-por-transaccion-507757",
@@ -1174,36 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-11-30",
         "titulo_fuente": "'Hoy no vemos barreras en Colombia': Airbus compite con el H145M para renovar la flota de helicópteros del Ejército",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Las marcas de autos viran: los híbridos crecen tras inversiones gigantescas en eléctricos",
-        "url": "https://www.portafolio.co/negocios/vehiculo/las-automotrices-cambian-de-rumbo-los-hibridos-ganan-terreno-despues-de-millonarias-inversiones-en-electricos-507412",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Las automotrices cambian de rumbo: los híbridos ganan terreno después de millonarias inversiones en eléctricos",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Germán Ramírez toma la gerencia general de Sandwich Qbano en el país",
-        "url": "https://www.portafolio.co/negocios/comercio/german-ramirez-asume-la-gerencia-general-de-sandwich-qbano-en-colombia-507408",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Comercio",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Germán Ramírez asume la gerencia general de Sandwich Qbano en Colombia",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Las finanzas familiares repuntan pero seguirán tensionadas en 2027",
-        "url": "https://www.portafolio.co/negocios/empresas/el-bolsillo-se-recupera-pero-no-dejara-de-tener-presiones-asi-seran-las-cuentas-de-los-hogares-en-507404",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "El bolsillo se recupera, pero no dejará de tener presiones: así serán las cuentas de los hogares en 2027",
         "capturado": "2026-12-01T01:37:27-05:00"
       }
     ]
