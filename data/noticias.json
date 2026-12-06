@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-05T15:48:11-05:00",
-  "nuevos_en_esta_corrida": 14,
+  "actualizado": "2026-12-05T21:04:00-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Ofertas de empleo remoto desde el país con compañias del exterior y los perfiles más buscados",
+        "url": "https://www.portafolio.co/economia/empleo/trabajar-desde-colombia-para-empresas-extranjeras-los-perfiles-profesionales-con-mayores-oportunidades-laborales-507817",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Trabajar desde Colombia para empresas extranjeras: los perfiles profesionales con mayores oportunidades laborales",
+        "capturado": "2026-12-05T21:04:00-05:00"
+      },
       {
         "titulo": "MIRA cuestiona contratación distrital de 82000 millones de pesos en Bogotá destinada a festejos en vez de infancia",
         "url": "https://www.portafolio.co/economia/finanzas/plata-para-los-eventos-y-no-para-la-ninez-mira-pone-en-la-lupa-82-000-millones-en-contrataciones-de-bogota-507808",
@@ -592,16 +602,6 @@
         "subseccion": "Empleo",
         "publicacion": "2026-12-02",
         "titulo_fuente": "Del desplome del 51 % a una caída del 2,6 %: así cambia el cálculo de quienes ganan el mínimo, según Oviedo",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Estados Unidos destinara mas de US$13,5 millones para la red electrica colombiana",
-        "url": "https://www.portafolio.co/economia/gobierno/estados-unidos-quiere-destinar-mas-de-us-13-5-millones-a-colombia-estos-son-los-sectores-que-se-beneficiarian-507609",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Gobierno de EE. UU. anunció intención de destinar más de US$13,5 millones para modernizar red eléctrica de Colombia",
         "capturado": "2026-12-02T22:38:42-05:00"
       }
     ],
