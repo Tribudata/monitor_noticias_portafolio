@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-06T05:42:14-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-06T14:03:08-05:00",
+  "nuevos_en_esta_corrida": 10,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Analistas prevén alza en el costo de vida de noviembre previo al reporte oficial del Dane",
+        "url": "https://www.portafolio.co/economia/inflacion-de-noviembre-expertos-anticipan-un-nuevo-incremento-del-costo-de-vida-antes-del-dato-del-dane-507750",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Inflación de noviembre: expertos anticipan un nuevo incremento del costo de vida antes del dato del Dane",
+        "capturado": "2026-12-06T14:03:08-05:00"
+      },
+      {
+        "titulo": "Colombia ingresa al top 30 global de congresos y se consolida como segundo mercado regional",
+        "url": "https://www.portafolio.co/economia/colombia-entra-por-primera-vez-al-top-30-mundial-de-congresos-y-ya-es-el-segundo-mercado-de-latinoamerica-507733",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Colombia entra por primera vez al top 30 mundial de congresos y ya es el segundo mercado de Latinoamérica",
+        "capturado": "2026-12-06T14:03:08-05:00"
+      },
+      {
+        "titulo": "Avalúo del predio del Metro de Bogotá: modelo de 11.266 viviendas y ventas por $1,82 billones",
+        "url": "https://www.portafolio.co/economia/infraestructura/catastro-taso-el-lote-para-el-patio-taller-del-metro-simulando-11-266-apartamentos-con-ventas-por-1-82-billones-507751",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Así se tasó el polémico lote del Metro de Bogotá: una simulación de 11.266 apartamentos y ventas por $1,82 billones",
+        "capturado": "2026-12-06T14:03:08-05:00"
+      },
+      {
+        "titulo": "Reforma tributaria: estimado de recaudo caería de $76 a $55 billones tras modificaciones iniciales",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria-recaudo-esperado-bajaria-de-76-a-55-billones-tras-los-cambios-del-primer-debate-507778",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Reforma tributaria: recaudo esperado bajaría de $76 a $55 billones tras los cambios del primer debate",
+        "capturado": "2026-12-06T14:03:08-05:00"
+      },
+      {
+        "titulo": "Graves ataques a hidroeléctricas: asociación solicita acción inmediata del Ejecutivo",
+        "url": "https://www.portafolio.co/economia/gobierno/alerta-por-atentados-contra-hidroelectricas-gremio-pide-intervencion-urgente-del-gobierno-507828",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Alerta por atentados contra hidroeléctricas: gremio pide intervención urgente del Gobierno",
+        "capturado": "2026-12-06T14:03:08-05:00"
+      },
+      {
+        "titulo": "Doble perspectiva: bajo aumento en cartera y mayor rentabilidad para la banca nacional",
+        "url": "https://www.portafolio.co/economia/finanzas/dos-caras-de-la-moneda-el-credito-crece-poco-pero-los-bancos-colombianos-son-mas-rentables-507784",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Dos caras de la moneda: el crédito crece poco pero los bancos colombianos son más rentables",
+        "capturado": "2026-12-06T14:03:08-05:00"
+      },
+      {
+        "titulo": "De La Espriella solicita privación de libertad para Juliana Guerrero tras su presencia en los premios Café y Política",
+        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-pide-carcel-para-juliana-guerrero-tras-su-aparicion-en-los-premios-cafe-y-politica-507824",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "De La Espriella pide cárcel para Juliana Guerrero tras su aparición en los premios 'Café y Política'",
+        "capturado": "2026-12-06T14:03:08-05:00"
+      },
       {
         "titulo": "Ofertas de empleo remoto desde el país con compañias del exterior y los perfiles más buscados",
         "url": "https://www.portafolio.co/economia/empleo/trabajar-desde-colombia-para-empresas-extranjeras-los-perfiles-profesionales-con-mayores-oportunidades-laborales-507817",
@@ -533,79 +603,39 @@
         "publicacion": "2026-12-03",
         "titulo_fuente": "Ley de Rescate del Gobierno De La Espriella eliminaría beneficios tecnológicos: celulares gama baja pagarían IVA",
         "capturado": "2026-12-03T23:58:40-05:00"
-      },
-      {
-        "titulo": "Enajenación de activos, nuevos tributos y reducción del gasto: tres caminos para cubrir el déficit fiscal colombiano",
-        "url": "https://www.portafolio.co/economia/venta-de-activos-mas-impuestos-y-recorte-del-gasto-las-tres-vias-para-cerrar-el-hueco-fiscal-de-colombia-507674",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-03",
-        "titulo_fuente": "Venta de activos, más impuestos y recorte del gasto: las tres vías para cerrar el hueco fiscal de Colombia",
-        "capturado": "2026-12-03T23:58:40-05:00"
-      },
-      {
-        "titulo": "Salario solidario 2027: Ejecutivo pretende sumar a la economía informal al debate sobre el incremento de pagos",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-solidario-2027-gobierno-busca-incluir-a-trabajadores-informales-en-la-discusion-de-ingresos-507669",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-03",
-        "titulo_fuente": "Salario solidario 2027: Gobierno busca incluir a trabajadores informales en la discusión del aumento de ingresos",
-        "capturado": "2026-12-03T23:58:40-05:00"
-      },
-      {
-        "titulo": "El PIB educativo sube 4,8%, más del doble que el PIB total, aunque su población joven se reducirá hacia 2070",
-        "url": "https://www.portafolio.co/economia/el-pib-de-la-educacion-crece-4-8-mas-del-doble-que-la-economia-pero-su-base-de-jovenes-se-encogera-hacia-507659",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-03",
-        "titulo_fuente": "El PIB de la educación crece 4,8%, más del doble que la economía, pero su base de jóvenes se encogerá hacia 2070",
-        "capturado": "2026-12-03T23:58:40-05:00"
-      },
-      {
-        "titulo": "Reacciones de los gremios y acuerdos ante la ponencia de la Ley de Rescate Económico",
-        "url": "https://www.portafolio.co/economia/gobierno/entre-consensos-y-alertas-de-los-gremios-como-reacciono-el-pais-a-la-ponencia-de-la-ley-de-rescate-economico-507616",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Entre consensos y alertas de los gremios: cómo reaccionó el país a la ponencia de la Ley de Rescate Económico",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Alza llegaría al 192 % en 2029 según advertencia de la Iata sobre la reforma tributaria",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria-lo-que-se-plantea-es-un-incremento-que-al-ano-2029-llegaria-a-ser-de-192-advierte-iata-507615",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Reforma tributaria: 'Lo que se plantea es un incremento que al año 2029 llegaría a ser de 192%', advierte Iata",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Modificaciones fiscales de De La Espriella en renta empresarial, IVA y nuevos gravámenes",
-        "url": "https://www.portafolio.co/economia/impuestos/renta-empresarial-iva-y-nuevos-impuestos-los-cambios-que-tendria-la-ley-de-rescate-fiscal-de-de-la-espriella-507612",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Renta empresarial, IVA y nuevos impuestos: los cambios que tendría la Ley de Rescate fiscal de De La Espriella",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Oviedo calcula que el mínimo pasa de una caída del 51 % a una baja del 2,6 %",
-        "url": "https://www.portafolio.co/economia/empleo/del-desplome-del-51-a-una-caida-del-2-6-asi-cambia-el-calculo-de-quienes-ganan-el-minimo-segun-oviedo-507611",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Del desplome del 51 % a una caída del 2,6 %: así cambia el cálculo de quienes ganan el mínimo, según Oviedo",
-        "capturado": "2026-12-02T22:38:42-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Drim Duit anuncia desembolsos por $3 billones para un parque industrial en el Valle del Cauca",
+        "url": "https://www.portafolio.co/negocios/industrias/drim-duit-proyecta-inversiones-por-3-billones-con-su-nuevo-parque-industrial-en-el-valle-del-cauca-507768",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Drim Duit proyecta inversiones por $3 billones con su nuevo parque industrial en el Valle del Cauca",
+        "capturado": "2026-12-06T14:03:08-05:00"
+      },
+      {
+        "titulo": "San Victorino compite con las importaciones asiáticas en diciembre mediante ventas al exterior y redes",
+        "url": "https://www.portafolio.co/negocios/comercio/en-navidad-san-victorino-le-da-la-pelea-al-tsunami-asiatico-con-envios-internacionales-y-marketing-por-redes-507763",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "En Navidad, San Victorino le da la pelea al 'tsunami asiático' con envíos internacionales y marketing por redes",
+        "capturado": "2026-12-06T14:03:08-05:00"
+      },
+      {
+        "titulo": "Interés oculto: Rappi prepara nueva publicidad y Jeff Bezos habla públicamente",
+        "url": "https://www.portafolio.co/negocios/empresas/interes-oculto-rappi-esta-cocinando-nuevos-anuncios-y-jeff-bezos-rompe-el-silencio-507825",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Interés oculto: Rappi está cocinando nuevos anuncios y Jeff Bezos rompe el silencio",
+        "capturado": "2026-12-06T14:03:08-05:00"
+      },
       {
         "titulo": "Medidas del pico y placa en Bogotá para diciembre que los conductores deben conocer",
         "url": "https://www.portafolio.co/negocios/vehiculo/pico-y-placa-en-bogota-durante-diciembre-esto-es-lo-que-deben-tener-en-cuenta-los-conductores-507807",
@@ -1174,36 +1204,6 @@
         "subseccion": "Inversion",
         "publicacion": "2026-11-30",
         "titulo_fuente": "Inversionistas latinoamericanos preparan sus apuestas para 2027: estos son los activos que ganan terreno",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Grupo Energía Bogotá obtuvo aval para emitir hasta 450 millones de acciones y usar sus fondos",
-        "url": "https://www.portafolio.co/negocios/empresas/grupo-energia-bogota-recibio-luz-verde-para-emitir-hasta-450-millones-de-acciones-que-hara-con-los-recursos-507441",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Grupo Energía Bogotá recibió luz verde para emitir hasta 450 millones de acciones: ¿qué hará con los recursos?",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Este es el destino y la distribución del dinero pagado por revisión tecnomecánica o pase",
-        "url": "https://www.portafolio.co/negocios/vehiculo/a-donde-va-la-plata-que-usted-paga-por-la-revision-tecnomecanica-o-la-licencia-de-conduccion-asi-se-reparte-507436",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "¿A dónde va la plata que usted paga por la revisión tecnomecánica o la licencia de conducción? Así se reparte",
-        "capturado": "2026-12-01T01:37:27-05:00"
-      },
-      {
-        "titulo": "Netflix llega a Hollywood al fundar productora con dos exdirectivos de Warner Bros",
-        "url": "https://www.portafolio.co/negocios/empresas/netflix-apuesta-por-hollywood-y-crea-una-nueva-productora-con-dos-fichajes-de-warner-bros-507430",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-11-30",
-        "titulo_fuente": "Netflix apuesta por Hollywood y crea una nueva productora con dos fichajes de Warner Bros",
         "capturado": "2026-12-01T01:37:27-05:00"
       }
     ]
