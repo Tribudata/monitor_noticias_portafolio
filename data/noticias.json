@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-06T14:03:08-05:00",
-  "nuevos_en_esta_corrida": 10,
+  "actualizado": "2026-12-06T20:24:04-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Un incremento del diez por ciento en el salario mínimo obligaría a las compañías a elevar tarifas en un 7,1%",
+        "url": "https://www.portafolio.co/economia/empleo/un-aumento-del-salario-minimo-del-10-exigiria-a-las-empresas-subir-precios-un-7-1-para-mantener-su-rentabilidad-507839",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Un aumento del salario mínimo del 10% exigiría a las empresas subir precios un 7,1% para mantener su rentabilidad",
+        "capturado": "2026-12-06T20:24:04-05:00"
+      },
+      {
+        "titulo": "Contraloría advierte 520000 millones de pesos en peligro dentro de los proyectos de los Puntos de Abastecimiento",
+        "url": "https://www.portafolio.co/economia/gobierno/contraloria-alerta-por-520-000-millones-en-riesgo-en-obras-de-los-puntos-de-abastecimiento-solidario-507840",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Contraloría alerta por $520.000 millones en riesgo en obras de los Puntos de Abastecimiento Solidario",
+        "capturado": "2026-12-06T20:24:04-05:00"
+      },
+      {
+        "titulo": "Colombia avanza en la venta externa de carne bovina hacia Estados Unidos luego de catorce años de demora",
+        "url": "https://www.portafolio.co/economia/gobierno/colombia-da-un-paso-hacia-la-exportacion-de-carne-bovina-a-estados-unidos-tras-14-anos-de-espera-507837",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-06",
+        "titulo_fuente": "Colombia da un paso hacia la exportación de carne bovina a Estados Unidos tras 14 años de espera",
+        "capturado": "2026-12-06T20:24:04-05:00"
+      },
       {
         "titulo": "Analistas prevén alza en el costo de vida de noviembre previo al reporte oficial del Dane",
         "url": "https://www.portafolio.co/economia/inflacion-de-noviembre-expertos-anticipan-un-nuevo-incremento-del-costo-de-vida-antes-del-dato-del-dane-507750",
@@ -572,36 +602,6 @@
         "subseccion": "Finanzas",
         "publicacion": "2026-12-03",
         "titulo_fuente": "Firma calificadora Value and Risk ratificó la máxima nota de ‘AAA’ de la firma Acción Fiduciaria",
-        "capturado": "2026-12-03T23:58:40-05:00"
-      },
-      {
-        "titulo": "Canal del Dique obtiene otros $120.850 millones y se aproxima al cierre financiero de obra de $3 billones",
-        "url": "https://www.portafolio.co/economia/canal-del-dique-recibe-otros-120-850-millones-y-se-acerca-al-cierre-financiero-de-una-obra-de-3-billones-507678",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-03",
-        "titulo_fuente": "Canal del Dique recibe otros $120.850 millones y se acerca al cierre financiero de una obra de $3 billones",
-        "capturado": "2026-12-03T23:58:40-05:00"
-      },
-      {
-        "titulo": "Apuestas deportivas virtuales tendrían IVA del 19% para operadores y tributo del 30% sobre premios",
-        "url": "https://www.portafolio.co/economia/impuestos/apuestas-deportivas-en-linea-tendrian-iva-del-19-para-los-operadores-y-un-impuesto-del-30-sobre-los-premios-507676",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-03",
-        "titulo_fuente": "Apuestas deportivas en línea tendrían IVA del 19% para los operadores y un impuesto del 30% sobre los premios",
-        "capturado": "2026-12-03T23:58:40-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate del Gobierno De La Espriella quitaría exenciones tecnológicas: celulares económicos tendrían IVA",
-        "url": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-del-gobierno-de-la-espriella-eliminaria-beneficios-tecnologicos-celulares-gama-baja-pagarian-iva-507667",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-03",
-        "titulo_fuente": "Ley de Rescate del Gobierno De La Espriella eliminaría beneficios tecnológicos: celulares gama baja pagarían IVA",
         "capturado": "2026-12-03T23:58:40-05:00"
       }
     ],
