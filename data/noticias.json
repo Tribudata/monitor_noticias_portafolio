@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-07T18:57:01-05:00",
-  "nuevos_en_esta_corrida": 32,
+  "actualizado": "2026-12-08T05:25:10-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Abelardo De La Espriella abrió Expoartesanías 2026: el evento prevé ventas por más de $20.000 millones",
+        "url": "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-inauguro-expoartesanias-2026-feria-espera-ventas-superiores-a-los-20-000-millones-507908",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-07",
+        "titulo_fuente": "Abelardo De La Espriella inauguró Expoartesanías 2026: feria espera ventas superiores a los $20.000 millones",
+        "capturado": "2026-12-08T05:25:10-05:00"
+      },
+      {
+        "titulo": "El Concejo aprobó en plenaria el presupuesto de Bogotá para 2027 por $42,65 billones y su distribución",
+        "url": "https://www.portafolio.co/economia/gobierno/bogota-tendra-presupuesto-de-42-65-billones-en-2027-concejo-ya-lo-aprobo-en-plenaria-y-asi-se-repartira-507906",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-07",
+        "titulo_fuente": "Bogotá tendrá presupuesto de $42,65 billones en 2027: Concejo ya lo aprobó en plenaria y así se repartirá",
+        "capturado": "2026-12-08T05:25:10-05:00"
+      },
       {
         "titulo": "IPC continúa al alza y presiona al Emisor previo a su junta final del año",
         "url": "https://www.portafolio.co/economia/finanzas/inflacion-se-mantiene-al-alza-y-presiona-al-banco-de-la-republica-antes-de-su-ultima-reunion-del-ano-507904",
@@ -582,26 +602,6 @@
         "subseccion": "Agro",
         "publicacion": "2026-12-04",
         "titulo_fuente": "De La Espriella anuncia alivios para caficultores endeudados que podrán renegociar condiciones de pago de créditos",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate Económico pasó primer debate en el Congreso y estas son sus modificaciones",
-        "url": "https://www.portafolio.co/economia/impuestos/ley-de-rescate-economico-supero-primer-debate-en-el-congreso-que-cambia-507735",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Ley de Rescate Económico superó primer debate en el Congreso: ¿qué cambia?",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Fenómeno de El Niño afectaría el costo de vida en Colombia y elevaría la inflación al 7,35% en 2027 según BBVA",
-        "url": "https://www.portafolio.co/economia/el-nino-pondria-presion-al-bolsillo-de-los-colombianos-y-llevaria-la-inflacion-hasta-7-35-en-2027-bbva-research-507734",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "El Niño pondría presión al bolsillo de los colombianos y llevaría la inflación hasta 7,35% en 2027: BBVA Research",
         "capturado": "2026-12-04T16:55:59-05:00"
       }
     ],
