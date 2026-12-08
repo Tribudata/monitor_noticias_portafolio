@@ -1,9 +1,139 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-08T05:25:10-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-08T17:00:21-05:00",
+  "nuevos_en_esta_corrida": 24,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "La fluctuación de la divisa afecta la cadena logística más allá de las compras externas",
+        "url": "https://www.portafolio.co/economia/finanzas/la-volatilidad-del-dolar-tambien-impacta-en-la-cadena-logistica-y-va-mas-alla-de-las-importaciones-507941",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "La volatilidad del dólar también impacta en la cadena logística y va más allá de las importaciones",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Alimentos, restaurantes y arriendo impulsan el incremento del costo de vida nacional",
+        "url": "https://www.portafolio.co/economia/crecimiento/los-restaurantes-alimentos-y-arriendos-presionaron-la-inflacion-en-noviembre-507937",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Hacer mercado, salir a comer y pagar arriendo: los gastos que están detrás del repunte de la inflación en Colombia",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Aprendizajes para el país tras la caída de la entidad Ueno en territorio paraguayo",
+        "url": "https://www.portafolio.co/economia/finanzas/las-lecciones-que-deja-para-colombia-la-quiebra-del-banco-ueno-en-paraguay-507905",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Las lecciones que deja para Colombia la quiebra del banco Ueno en Paraguay",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Oficinas e internet concentraron las mayores transacciones financieras del trimestre",
+        "url": "https://www.portafolio.co/economia/finanzas/internet-y-oficinas-los-mayores-montos-transados-en-el-tercer-trimestre-en-el-sistema-financiero-507907",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Internet y oficinas, los mayores montos transados en el tercer trimestre en el sistema financiero",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Falleció Gloria Polanco, excongresista que sobrevivió a casi siete años de cautiverio",
+        "url": "https://www.portafolio.co/economia/crecimiento/murio-gloria-polanco-excongresista-que-sobrevivio-casi-siete-anos-de-secuestro-de-las-farc-507928",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Murió Gloria Polanco, excongresista que sobrevivió a casi siete años de secuestro de las Farc",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Alimentos, vivienda y restaurantes lideraron el peso inflacionario hasta noviembre",
+        "url": "https://www.portafolio.co/economia/crecimiento/vivienda-alimentos-y-restaurantes-los-grupos-de-gasto-que-mas-pesaron-en-la-inflacion-a-noviembre-507921",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Vivienda, alimentos y restaurantes, los grupos de gasto que más pesaron en la inflación a noviembre",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Colombia alcanza 120 afectados por pirotecnia en diciembre: 19 registros ocurrieron en la Noche de Velitas",
+        "url": "https://www.portafolio.co/economia/regiones/colombia-suma-120-quemados-por-polvora-en-diciembre-19-casos-se-reportaron-en-la-noche-de-velitas-507920",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Colombia suma 120 quemados por pólvora en diciembre: 19 casos se reportaron en la Noche de Velitas",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Bogotá recorta a la mitad fondos para obras en colegios y eleva en 65% los recursos para la Policía",
+        "url": "https://www.portafolio.co/economia/gobierno/bogota-reduce-50-los-recursos-para-infraestructura-escolar-y-aumenta-65-la-inversion-para-fortalecer-la-policia-507919",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Bogotá reduce 50% los recursos para infraestructura escolar y aumenta 65% la inversión para fortalecer la Policía",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "El tubérculo encabeza las mayores alzas de costos a cierre de noviembre para los hogares del país",
+        "url": "https://www.portafolio.co/economia/crecimiento/la-papa-lidera-las-mayores-alzas-de-precios-a-noviembre-507917",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "La papa, protagonista en la mesa de familias colombianas, lidera las mayores alzas de precios a corte de noviembre",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Alza de precios del 6,62% genera preocupación frente al incremento del salario básico y la creación de empleo",
+        "url": "https://www.portafolio.co/economia/crecimiento/inflacion-del-6-62-enciende-las-alertas-por-el-aumento-del-salario-minimo-y-la-generacion-de-empleo-507916",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Inflación del 6,62% enciende las alertas por el aumento del salario mínimo y la generación de empleo",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Andi solicita fijar el salario básico de 2027 con bases técnicas ante la continuidad de la alta inflación",
+        "url": "https://www.portafolio.co/economia/crecimiento/andi-pide-que-el-salario-minimo-para-2027-se-defina-con-rigor-tecnico-ante-persistencia-de-la-inflacion-507912",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Andi pide que el salario mínimo para 2027 se defina con rigor técnico ante persistencia de la alta inflación",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Alejandro Gaviria objeta la rebaja del Soat de Petro y alerta sobre elevados costos para la salud",
+        "url": "https://www.portafolio.co/economia/gobierno/alejandro-gaviria-cuestiona-descuento-del-soat-de-petro-y-advierte-sobre-millonarios-costos-para-sistema-de-salud-507911",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Alejandro Gaviria cuestiona descuento del Soat de Petro y advierte sobre millonarios costos para sistema de salud",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Visas para extranjeros en Colombia: Cancillería intensifica revisión de certificados de antecedentes",
+        "url": "https://www.portafolio.co/economia/gobierno/visas-para-extranjeros-en-colombia-cancilleria-amplia-la-verificacion-de-certificados-de-antecedentes-judiciales-507909",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Visas para extranjeros en Colombia: Cancillería amplía la verificación de certificados de antecedentes judiciales",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
       {
         "titulo": "Abelardo De La Espriella abrió Expoartesanías 2026: el evento prevé ventas por más de $20.000 millones",
         "url": "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-inauguro-expoartesanias-2026-feria-espera-ventas-superiores-a-los-20-000-millones-507908",
@@ -473,139 +603,119 @@
         "publicacion": "2026-12-04",
         "titulo_fuente": "La SIC impuso multas por casi $19.000 millones y recibió más de 36.000 quejas de consumidores en un año",
         "capturado": "2026-12-04T22:22:29-05:00"
-      },
-      {
-        "titulo": "El gravamen del 3% que aplicaría a OnlyFans y otras plataformas de adultos por la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/impuestos/onlyfans-y-otras-plataformas-de-contenido-para-adultos-tendrian-un-nuevo-impuesto-del-3-con-la-ley-de-rescate-507761",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "OnlyFans y otras plataformas de contenido para adultos tendrían un nuevo impuesto del 3% con la Ley de Rescate",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Medio millón de tiendas de barrio sufriría impacto en sus ingresos ante una baja en venta de cerveza",
-        "url": "https://www.portafolio.co/economia/impuestos/mas-de-500-000-tiendas-de-barrio-podrian-ver-golpeados-sus-ingresos-por-una-posible-caida-en-el-consumo-de-cerveza-507759",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Más de 500.000 tiendas de barrio podrían ver golpeados sus ingresos por una posible caída en el consumo de cerveza",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Videopodcast: Mujeres y minería, un sector con oportunidades",
-        "url": "https://www.portafolio.co/economia/regiones/videpodcast-mujeres-y-mineria-un-sector-con-oportunidades-507760",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Videpodcast: Mujeres y minería, un sector con oportunidades",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Precios al productor en Colombia bajaron en noviembre pero acumulan alza de 5,69% en 2026",
-        "url": "https://www.portafolio.co/economia/precios-al-productor-en-colombia-cayeron-en-noviembre-pero-acumulan-un-incremento-de-5-69-durante-507755",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Precios al productor en Colombia cayeron en noviembre, pero acumulan un incremento de 5,69% durante 2026",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Prima de diciembre: plazo de las empresas vence el 18 para pagar y prevenir sanciones laborales",
-        "url": "https://www.portafolio.co/economia/gobierno/prima-de-diciembre-empresas-tienen-hasta-el-18-para-pagar-y-evitar-sanciones-por-mora-laboral-507754",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Prima de diciembre: empresas tienen hasta el 18 para pagar y evitar sanciones por mora laboral",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Poderes especiales que recibiría Abelardo De La Espriella para reestructurar el Estado con la ley",
-        "url": "https://www.portafolio.co/economia/gobierno/que-facultades-extraordinarias-tendria-abelardo-de-la-espriella-para-reorganizar-el-estado-con-la-ley-de-rescate-507753",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Qué facultades extraordinarias tendría Abelardo De La Espriella para reorganizar el Estado con la Ley de Rescate",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "De La Espriella despide a subgerente de ENTerritorio y avisa que hay agentes encubiertos en el Estado",
-        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-destituye-a-subgerente-de-enterritorio-y-advierte-que-tiene-agentes-encubiertos-en-el-estado-507749",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "De La Espriella destituye a subgerente de ENTerritorio y advierte que tiene agentes encubiertos en el Estado",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Cubrimiento: Rendición de cuentas Alcaldía de Medellín",
-        "url": "https://www.portafolio.co/economia/regiones/cubrimiento-rendicion-de-cuentas-alcaldia-de-medellin-507748",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Cubrimiento: Rendición de cuentas Alcaldía de Medellín",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "CDT en Colombia: Congreso tumba parte del gravamen al ahorro de millones de usuarios",
-        "url": "https://www.portafolio.co/economia/gobierno/cdt-en-colombia-congreso-elimina-parte-del-impuesto-que-gravaba-el-ahorro-de-millones-de-usuarios-507747",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "CDT en Colombia: Congreso elimina parte del impuesto que gravaba el ahorro de millones de usuarios",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Euro cae más de 14% ante el peso colombiano en un año: así varió la moneda al terminar la semana",
-        "url": "https://www.portafolio.co/economia/finanzas/euro-baja-mas-de-14-frente-al-peso-colombiano-en-un-ano-asi-se-ha-movido-la-divisa-europea-al-cierre-de-la-semana-507742",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Euro baja más de 14% frente al peso colombiano en un año: así se ha movido la divisa europea al cierre de la semana",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Trenes navideños rodarán más de 800 kilómetros en Colombia y llevarán eventos a familias de 15 pueblos",
-        "url": "https://www.portafolio.co/economia/regiones/trenes-de-navidad-recorreran-mas-de-800-kilometros-en-colombia-y-llevaran-actividades-a-familias-de-15-municipios-507741",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Trenes de Navidad recorrerán más de 800 kilómetros en Colombia y llevarán actividades a familias de 15 municipios",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Contraloría cuestiona al Gobierno por campaña de ahorro energético ante El Niño y exige respuestas",
-        "url": "https://www.portafolio.co/economia/gobierno/contraloria-da-jalon-de-orejas-al-gobierno-por-campana-de-ahorro-de-energia-ante-el-nino-y-pide-explicaciones-507739",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Contraloría da 'jalón de orejas' al Gobierno por campaña de ahorro de energía ante El Niño y pide explicaciones",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "De La Espriella informa medidas para cafeteros con deudas que lograrán pactar nuevos plazos de créditos",
-        "url": "https://www.portafolio.co/economia/agro/de-la-espriella-anuncia-alivios-para-caficultores-endeudados-que-podran-renegociar-condiciones-de-pago-de-creditos-507737",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "De La Espriella anuncia alivios para caficultores endeudados que podrán renegociar condiciones de pago de créditos",
-        "capturado": "2026-12-04T16:55:59-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "El cincuenta por ciento de los compradores empleará inteligencia artificial en sus adquisiciones decembrinas",
+        "url": "https://www.portafolio.co/negocios/comercio/uno-de-cada-dos-consumidores-usara-ia-para-hacer-sus-compras-de-fin-de-ano-507942",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Uno de cada dos consumidores usará IA para hacer sus compras de fin de año",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "EE. UU. asigna un millón de dólares para planear un centro de datos de hiperescala en el Caribe nacional",
+        "url": "https://www.portafolio.co/negocios/inversion/atlantico-busca-atraer-inversion-para-construir-un-centro-de-datos-de-hiperescala-con-recursos-de-ee-uu-507938",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Inversion",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Estados Unidos destina US$1 millón para estructurar un centro de datos de hiperescala en el Caribe colombiano",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Muebles Tugó afirma que el impacto de Ikea concluyó y prevé expandirse con nuevas aperturas en 2027",
+        "url": "https://www.portafolio.co/negocios/empresas/muebles-tugo-dice-que-el-efecto-ikea-ya-paso-y-que-apuesta-por-crecer-y-lograr-mas-aperturas-en-el-507880",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Muebles Tugó dice que el 'efecto Ikea' ya pasó y que apuesta por crecer y lograr más aperturas en el 2027",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Olímpica introduce a sus establecimientos la primera alianza de diseñadores para su línea textil propia",
+        "url": "https://www.portafolio.co/negocios/empresas/olimpica-lleva-a-sus-tiendas-la-primera-colaboracion-de-disenadores-para-su-marca-propia-de-ropa-507929",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Olímpica lleva a sus tiendas la primera colaboración de diseñadores para su marca propia de ropa",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Challenger festeja seis décadas: de taller radial a fabricante nacional de aparatos eléctricos",
+        "url": "https://www.portafolio.co/negocios/industrias/challenger-celebra-60-anos-de-taller-de-radios-a-marca-nacional-de-electrodomesticos-507927",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Challenger celebra 60 años: de taller de radios a marca nacional de electrodomésticos",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Venezuela estimula las ventas externas colombianas de zapatos y artículos de cuero",
+        "url": "https://www.portafolio.co/negocios/industrias/venezuela-impulsa-las-exportaciones-colombianas-de-calzado-y-marroquineria-507923",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Venezuela impulsa las exportaciones colombianas de calzado y marroquinería",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Sencia publica un nuevo informe sobre la cancha de El Campín antes del juego entre Millonarios y Cali",
+        "url": "https://www.portafolio.co/negocios/empresas/sencia-entrega-nuevo-reporte-del-estado-de-la-cancha-de-el-campin-previo-al-partido-millonarios-cali-507924",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Sencia entrega nuevo reporte del estado de la cancha de El Campín, previo al partido Millonarios- Cali",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Visa halla más de 1,2 millones de nuevos emprendedores impulsados por la inteligencia artificial",
+        "url": "https://www.portafolio.co/negocios/inversion/la-ia-impulsa-una-nueva-generacion-de-emprendedores-visa-identifica-mas-de-1-2-millones-507925",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Inversion",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "La IA impulsa una nueva generación de emprendedores: Visa identifica más de 1,2 millones",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "David Vélez expone su plan para llevar a Nu a más de 100 países al cumplir cinco años en Wall Street",
+        "url": "https://www.portafolio.co/negocios/empresas/nu-cumple-cinco-anos-en-wall-street-y-david-velez-revela-su-apuesta-para-llegar-a-mas-de-100-paises-507915",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Nu cumple cinco años en Wall Street y David Vélez revela su apuesta para llegar a más de 100 países",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Compañías colombianas hallan liquidez sin bancos usando bodegas y plantas para obtener financiación",
+        "url": "https://www.portafolio.co/negocios/inversion/empresas-colombianas-buscan-liquidez-fuera-de-la-banca-el-modelo-que-convierte-bodegas-y-plantas-en-financiacion-507914",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Inversion",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Empresas colombianas buscan liquidez fuera de la banca: el modelo que convierte bodegas y plantas en financiación",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
+      {
+        "titulo": "Juan Valdez y Jeep llevarán su Espresso a cuatro ciudades colombianas con un recorrido hasta Navidad",
+        "url": "https://www.portafolio.co/negocios/empresas/juan-valdez-y-jeep-llevaran-su-espresso-a-cuatro-ciudades-del-pais-este-es-el-recorrido-hasta-navidad-507913",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Juan Valdez y Jeep llevarán su Espresso a cuatro ciudades del país: este es el recorrido hasta Navidad",
+        "capturado": "2026-12-08T17:00:21-05:00"
+      },
       {
         "titulo": "SAE aclara que no ha dado aval para abrir nuevos locales de Lili Pink",
         "url": "https://www.portafolio.co/negocios/comercio/la-sae-se-pronuncia-sobre-la-expansion-de-lili-pink-no-ha-autorizado-nuevas-tiendas-507896",
@@ -1094,116 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-02",
         "titulo_fuente": "Así se repartirán los $160.000 millones de Hoteles Estelar: Cali y Bogotá encabezan la inversión en diez hoteles",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Federacafé estima que sus compañías costearán todos los bienes públicos cafeteros en un lustro",
-        "url": "https://www.portafolio.co/negocios/empresas/federacafe-proyecta-que-en-cinco-anos-sus-empresas-financien-todos-los-bienes-publicos-cafeteros-507607",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Federacafé proyecta que en cinco años sus empresas financien todos los bienes públicos cafeteros",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Coca-Cola, Colombina y Ramo encabezan las menciones durante la temporada navideña en Colombia",
-        "url": "https://www.portafolio.co/negocios/empresas/coca-cola-colombina-y-ramo-entre-las-marcas-que-lideran-la-conversacion-en-la-navidad-colombiana-507599",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Coca-Cola, Colombina, y Ramo; entre las marcas que lideran la conversación en la Navidad colombiana",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Andi presenta instrumento para evaluar el progreso de empresas nacionales en bioeconomía y química verde",
-        "url": "https://www.portafolio.co/negocios/empresas/andi-lanza-herramienta-para-medir-el-avance-de-las-empresas-colombianas-en-bioeconomia-y-quimica-verde-507601",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Andi lanza herramienta para medir el avance de las empresas colombianas en bioeconomía y química verde",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Desde inicios de 2027, Avianca será la única aerolínea de la región en la Terminal 6 del JFK en Nueva York",
-        "url": "https://www.portafolio.co/negocios/empresas/avianca-sera-la-unica-aerolinea-latinoamericana-en-la-nueva-terminal-6-de-jfk-en-nueva-york-desde-inicios-de-507581",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Avianca será la única aerolínea latinoamericana en la nueva Terminal 6 de JFK, en Nueva York, desde inicios de 2027",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Terpel lideró las alzas en la bolsa colombiana durante la primera jornada de diciembre",
-        "url": "https://www.portafolio.co/negocios/empresas/las-acciones-que-mas-subieron-en-colombia-en-el-primer-dia-de-diciembre-terpel-encabezo-las-ganancias-507593",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Las acciones que más subieron en Colombia en el primer día de diciembre: Terpel encabezó las ganancias",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "La embajadora Consuelo Araújo brinda apoyo a los cafeteros para incrementar su comercio en EE. UU.",
-        "url": "https://www.portafolio.co/negocios/inversion/embajadora-consuelo-araujo-ofrece-respaldo-al-sector-cafetero-para-ampliar-negocios-en-ee-uu-507588",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Inversion",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Embajadora Consuelo Araújo ofrece respaldo al sector cafetero para ampliar negocios en EE. UU.",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "El 2026 de Offcorss: 11 aperturas, crecimiento internacional y desafíos por el sismo del 10 de agosto",
-        "url": "https://www.portafolio.co/negocios/empresas/el-2026-de-offcorss-11-nuevas-tiendas-expansion-en-el-extranjero-y-retos-por-el-terremoto-del-10-de-agosto-507569",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "El 2026 de Offcorss: 11 nuevas tiendas, expansión en el extranjero y retos por el terremoto del 10 de agosto",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Andrés Orozco, con trayectoria en Unilever, Quala, Noel y Celema, es el nuevo gerente de Roa Florhuila",
-        "url": "https://www.portafolio.co/negocios/empresas/tras-su-paso-por-unilever-quala-noel-y-celema-andres-orozco-asumio-la-gerencia-general-de-roa-florhuila-507583",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Tras su paso por Unilever, Quala, Noel y Celema, Andrés Orozco asumió la gerencia general de Roa Florhuila",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Tiquetes aéreos subirán por causa del impuesto al carbono",
-        "url": "https://www.portafolio.co/negocios/empresas/impuesto-al-carbono-subira-los-tiquetes-de-avion-507585",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Impuesto al carbono subirá los tiquetes de avión",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Hoteles Estelar destinará 160.000 millones de pesos para adecuar 10 sedes junto a Marriott e IHG",
-        "url": "https://www.portafolio.co/negocios/empresas/hoteles-estelar-invertira-160-000-millones-para-transformar-10-hoteles-en-alianza-con-marriott-e-ihg-507582",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Hoteles Estelar invertirá $160.000 millones para transformar 10 hoteles en alianza con Marriott e IHG",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Prima de diciembre de 2026: cinco opciones para que las compañías paguen sin dañar su liquidez",
-        "url": "https://www.portafolio.co/negocios/empresas/prima-de-diciembre-de-2026-cinco-alternativas-para-que-las-empresas-cumplan-con-el-pago-sin-afectar-su-liquidez-507580",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Prima de diciembre de 2026: cinco alternativas para que las empresas cumplan con el pago sin afectar su liquidez",
         "capturado": "2026-12-02T22:38:42-05:00"
       }
     ]
