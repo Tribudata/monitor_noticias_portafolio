@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-08T17:00:21-05:00",
-  "nuevos_en_esta_corrida": 24,
+  "actualizado": "2026-12-09T01:36:47-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Economía": [
       {
@@ -607,6 +607,16 @@
     ],
     "Negocios": [
       {
+        "titulo": "Cartera, nómina y prima: el desafío monetario que evaluará a las firmas de Colombia en enero",
+        "url": "https://www.portafolio.co/negocios/empresas/prima-nomina-y-cartera-el-reto-financiero-que-pondra-a-prueba-a-las-empresas-colombianas-en-enero-507943",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "Prima, nómina y cartera: el reto financiero que pondrá a prueba a las empresas colombianas en enero",
+        "capturado": "2026-12-09T01:36:47-05:00"
+      },
+      {
         "titulo": "El cincuenta por ciento de los compradores empleará inteligencia artificial en sus adquisiciones decembrinas",
         "url": "https://www.portafolio.co/negocios/comercio/uno-de-cada-dos-consumidores-usara-ia-para-hacer-sus-compras-de-fin-de-ano-507942",
         "resumen": "",
@@ -1194,16 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-02",
         "titulo_fuente": "Bogotá, entre las mejores ciudades del mundo para ir de compras: esto fue lo que destacó Time Out",
-        "capturado": "2026-12-02T22:38:42-05:00"
-      },
-      {
-        "titulo": "Destinarán 160.000 millones de Hoteles Estelar a diez hoteles, con mayor inversión en Bogotá y Cali",
-        "url": "https://www.portafolio.co/negocios/empresas/asi-se-repartiran-los-160-000-millones-de-hoteles-estelar-cali-y-bogota-encabezan-la-inversion-en-diez-hoteles-507610",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Así se repartirán los $160.000 millones de Hoteles Estelar: Cali y Bogotá encabezan la inversión en diez hoteles",
         "capturado": "2026-12-02T22:38:42-05:00"
       }
     ]
