@@ -1,9 +1,49 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-09T17:06:13-05:00",
-  "nuevos_en_esta_corrida": 32,
+  "actualizado": "2026-12-10T05:38:01-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Germán Bahamón pasa de dirigir la caficultura a presidir el Consejo Gremial Nacional",
+        "url": "https://www.portafolio.co/economia/gobierno/consejo-gremial-nacional-elige-nueva-mesa-directiva-para-508016",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-09",
+        "titulo_fuente": "Del liderazgo cafetero al gremio de gremios: Germán Bahamón asumirá la presidencia del Consejo Gremial Nacional",
+        "capturado": "2026-12-10T05:38:01-05:00"
+      },
+      {
+        "titulo": "Metro de Bogotá contesta a la Contraloría y sostiene que la Línea 1 avanza un 85,51 %",
+        "url": "https://www.portafolio.co/economia/metro-de-bogota-responde-a-la-contraloria-y-defiende-avance-de-85-51-en-la-linea-508015",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-09",
+        "titulo_fuente": "Metro de Bogotá responde a la Contraloría y defiende avance de 85,51 % en la Línea 1",
+        "capturado": "2026-12-10T05:38:01-05:00"
+      },
+      {
+        "titulo": "Reacciones de José Manuel Restrepo y Jonathan Malagón ante el ataque registrado en Pasto",
+        "url": "https://www.portafolio.co/economia/gobierno/rechazo-al-atentado-en-pasto-estas-fueron-las-reacciones-de-jose-manuel-restrepo-y-jonathan-malagon-508014",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-09",
+        "titulo_fuente": "Rechazo al atentado en Pasto: estas fueron las reacciones de José Manuel Restrepo y Jonathan Malagón",
+        "capturado": "2026-12-10T05:38:01-05:00"
+      },
+      {
+        "titulo": "Producción de la industria nacional alcanzó un notable repunte en noviembre de este año",
+        "url": "https://www.portafolio.co/economia/industria-colombiana-cerro-noviembre-con-fuerza-produccion-registro-uno-de-sus-mejores-desempenos-del-ano-508013",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-09",
+        "titulo_fuente": "Industria colombiana cerró noviembre con fuerza: producción registró uno de sus mejores desempeños del año",
+        "capturado": "2026-12-10T05:38:01-05:00"
+      },
       {
         "titulo": "Gobierno afectaría Ley de Rescate hasta con $10 billones anuales desde 2029 por subsidio al diésel",
         "url": "https://www.portafolio.co/economia/subsidio-al-diesel-ley-de-rescate-perderia-hasta-10-billones-anuales-desde-2029-tras-decision-del-gobierno-508012",
@@ -563,49 +603,19 @@
         "publicacion": "2026-12-06",
         "titulo_fuente": "Dos caras de la moneda: el crédito crece poco pero los bancos colombianos son más rentables",
         "capturado": "2026-12-06T14:03:08-05:00"
-      },
-      {
-        "titulo": "De La Espriella solicita privación de libertad para Juliana Guerrero tras su presencia en los premios Café y Política",
-        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-pide-carcel-para-juliana-guerrero-tras-su-aparicion-en-los-premios-cafe-y-politica-507824",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-06",
-        "titulo_fuente": "De La Espriella pide cárcel para Juliana Guerrero tras su aparición en los premios 'Café y Política'",
-        "capturado": "2026-12-06T14:03:08-05:00"
-      },
-      {
-        "titulo": "Ofertas de empleo remoto desde el país con compañias del exterior y los perfiles más buscados",
-        "url": "https://www.portafolio.co/economia/empleo/trabajar-desde-colombia-para-empresas-extranjeras-los-perfiles-profesionales-con-mayores-oportunidades-laborales-507817",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-05",
-        "titulo_fuente": "Trabajar desde Colombia para empresas extranjeras: los perfiles profesionales con mayores oportunidades laborales",
-        "capturado": "2026-12-05T21:04:00-05:00"
-      },
-      {
-        "titulo": "MIRA cuestiona contratación distrital de 82000 millones de pesos en Bogotá destinada a festejos en vez de infancia",
-        "url": "https://www.portafolio.co/economia/finanzas/plata-para-los-eventos-y-no-para-la-ninez-mira-pone-en-la-lupa-82-000-millones-en-contrataciones-de-bogota-507808",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-05",
-        "titulo_fuente": "¿Plata para los eventos y no para la niñez? MIRA pone en la lupa $82.000 millones en contrataciones de Bogotá",
-        "capturado": "2026-12-05T15:48:11-05:00"
-      },
-      {
-        "titulo": "Menor efecto fiscal traería el recorte estatal previsto en la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/crecimiento/reduccion-del-estado-contemplado-en-la-ley-de-rescate-podrian-tener-un-menor-impacto-sobre-las-cuentas-fiscales-507806",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-05",
-        "titulo_fuente": "Reducción del Estado, contemplada en la Ley de Rescate, podrían tener un menor impacto sobre las cuentas fiscales",
-        "capturado": "2026-12-05T15:48:11-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "General Motors ya revela el nuevo Chevrolet JOY EV",
+        "url": "https://www.portafolio.co/negocios/vehiculo/general-motors-anuncia-desde-ya-el-nuevo-chevrolet-joy-ev-508017",
+        "resumen": "",
+        "autor": "Cesar caballero reinoso",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-09",
+        "titulo_fuente": "General Motors anuncia desde ya el nuevo Chevrolet JOY EV",
+        "capturado": "2026-12-10T05:38:01-05:00"
+      },
       {
         "titulo": "SIC inicia inspección tras quejas por aumentos de hasta 88% en tarifas de Tigo y Movistar",
         "url": "https://www.portafolio.co/negocios/comercio/usuarios-denuncian-alzas-de-hasta-88-en-planes-de-tigo-y-movistar-la-sic-ordena-inspeccion-508008",
@@ -1194,16 +1204,6 @@
         "subseccion": "Inversion",
         "publicacion": "2026-12-04",
         "titulo_fuente": "Dueños de PazdelRío entran a EE. UU. con la apertura de un club de pádel y pickleball en Texas",
-        "capturado": "2026-12-04T16:55:59-05:00"
-      },
-      {
-        "titulo": "Great Place To Work anuncia las compañías líderes para laborar en Colombia durante 2026",
-        "url": "https://www.portafolio.co/negocios/empresas/las-empresas-donde-muchos-quisieran-trabajar-great-place-to-work-revela-las-80-destacadas-de-colombia-507732",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-04",
-        "titulo_fuente": "Las empresas donde muchos quisieran trabajar: Great Place To Work revela las más destacadas de Colombia en 2026",
         "capturado": "2026-12-04T16:55:59-05:00"
       }
     ]
