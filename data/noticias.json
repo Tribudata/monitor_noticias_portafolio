@@ -1,9 +1,69 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-11T16:13:36-05:00",
-  "nuevos_en_esta_corrida": 30,
+  "actualizado": "2026-12-12T06:20:07-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Cuatro meses después del sismo, el Fondo Milagro registra menos de diez contratos y noventa y cinco por ciento de gestión territorial",
+        "url": "https://www.portafolio.co/economia/gobierno/tras-cuatro-meses-el-fondo-milagro-aun-no-suma-mas-de-10-contratos-y-el-95-de-la-atencion-al-sismo-es-territorial-508091",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-11",
+        "titulo_fuente": "Tras cuatro meses del sismo, el Fondo Milagro aún no suma más de 10 contratos y el 95% de la gestión es territorial",
+        "capturado": "2026-12-12T06:20:07-05:00"
+      },
+      {
+        "titulo": "Augusto Beltrán Segrera es el nuevo presidente de Fedegán y cuenta con experiencia en comercio exterior",
+        "url": "https://www.portafolio.co/economia/agro/fedegan-tiene-nuevo-presidente-augusto-beltran-segrera-asume-el-cargo-con-trayectoria-ligada-al-comercio-exterior-508166",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-11",
+        "titulo_fuente": "Fedegán tiene nuevo presidente: Augusto Beltrán Segrera asume el cargo, con trayectoria ligada al comercio exterior",
+        "capturado": "2026-12-12T06:20:07-05:00"
+      },
+      {
+        "titulo": "Barranquilla incrementará su base tributaria por fallo judicial sobre mil treinta y seis hectáreas disputadas con Puerto Colombia",
+        "url": "https://www.portafolio.co/economia/regiones/barranquilla-podra-ampliar-base-tributaria-tras-orden-judicial-sobre-1-036-hectareas-en-disputa-con-puerto-colombia-508161",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-11",
+        "titulo_fuente": "Barranquilla podrá ampliar base tributaria tras orden judicial sobre 1.036 hectáreas en disputa con Puerto Colombia",
+        "capturado": "2026-12-12T06:20:07-05:00"
+      },
+      {
+        "titulo": "Salario mínimo 2027: el Gobierno informa progresos en la negociación y prevé un pacto para el próximo lunes",
+        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-gobierno-anuncia-avances-en-la-negociacion-y-espera-lograr-un-acuerdo-el-proximo-lunes-508162",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-11",
+        "titulo_fuente": "Salario mínimo 2027: Gobierno anuncia avances en la negociación y espera lograr un acuerdo el próximo lunes",
+        "capturado": "2026-12-12T06:20:07-05:00"
+      },
+      {
+        "titulo": "Gran operación inmobiliaria en Colombia: Pei adquiere cinco bienes por dos billones doscientos mil millones de pesos",
+        "url": "https://www.portafolio.co/economia/crecimiento/millonario-negocio-inmobiliario-en-colombia-pei-compra-cinco-activos-por-2-2-billones-508159",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-11",
+        "titulo_fuente": "Millonario negocio inmobiliario en Colombia: Pei compra cinco activos por $2,2 billones",
+        "capturado": "2026-12-12T06:20:07-05:00"
+      },
+      {
+        "titulo": "Salario mínimo: encuentros bilaterales concluyen sin monto fijo pero con pacto para buscar un consenso",
+        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-sin-cifra-definitiva-pero-con-acuerdo-para-alcanzar-un-consenso-terminaron-reuniones-bilaterales-508157",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-11",
+        "titulo_fuente": "Salario mínimo: sin cifra definitiva, pero con acuerdo para alcanzar un consenso terminaron reuniones bilaterales",
+        "capturado": "2026-12-12T06:20:07-05:00"
+      },
       {
         "titulo": "Terpel compra nuevo parque solar en Colombia para suplir a unos 23.000 hogares",
         "url": "https://www.portafolio.co/economia/regiones/terpel-apuesta-por-la-energia-solar-en-colombia-adquiere-nuevo-parque-que-abasteceria-a-cerca-de-23-000-hogares-508156",
@@ -543,69 +603,19 @@
         "publicacion": "2026-12-08",
         "titulo_fuente": "Hacer mercado, salir a comer y pagar arriendo: los gastos que están detrás del repunte de la inflación en Colombia",
         "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Aprendizajes para el país tras la caída de la entidad Ueno en territorio paraguayo",
-        "url": "https://www.portafolio.co/economia/finanzas/las-lecciones-que-deja-para-colombia-la-quiebra-del-banco-ueno-en-paraguay-507905",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Las lecciones que deja para Colombia la quiebra del banco Ueno en Paraguay",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Oficinas e internet concentraron las mayores transacciones financieras del trimestre",
-        "url": "https://www.portafolio.co/economia/finanzas/internet-y-oficinas-los-mayores-montos-transados-en-el-tercer-trimestre-en-el-sistema-financiero-507907",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Internet y oficinas, los mayores montos transados en el tercer trimestre en el sistema financiero",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Falleció Gloria Polanco, excongresista que sobrevivió a casi siete años de cautiverio",
-        "url": "https://www.portafolio.co/economia/crecimiento/murio-gloria-polanco-excongresista-que-sobrevivio-casi-siete-anos-de-secuestro-de-las-farc-507928",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Murió Gloria Polanco, excongresista que sobrevivió a casi siete años de secuestro de las Farc",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Alimentos, vivienda y restaurantes lideraron el peso inflacionario hasta noviembre",
-        "url": "https://www.portafolio.co/economia/crecimiento/vivienda-alimentos-y-restaurantes-los-grupos-de-gasto-que-mas-pesaron-en-la-inflacion-a-noviembre-507921",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Vivienda, alimentos y restaurantes, los grupos de gasto que más pesaron en la inflación a noviembre",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Colombia alcanza 120 afectados por pirotecnia en diciembre: 19 registros ocurrieron en la Noche de Velitas",
-        "url": "https://www.portafolio.co/economia/regiones/colombia-suma-120-quemados-por-polvora-en-diciembre-19-casos-se-reportaron-en-la-noche-de-velitas-507920",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Colombia suma 120 quemados por pólvora en diciembre: 19 casos se reportaron en la Noche de Velitas",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Bogotá recorta a la mitad fondos para obras en colegios y eleva en 65% los recursos para la Policía",
-        "url": "https://www.portafolio.co/economia/gobierno/bogota-reduce-50-los-recursos-para-infraestructura-escolar-y-aumenta-65-la-inversion-para-fortalecer-la-policia-507919",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Bogotá reduce 50% los recursos para infraestructura escolar y aumenta 65% la inversión para fortalecer la Policía",
-        "capturado": "2026-12-08T17:00:21-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Banco de Occidente y AV Villas revelan nuevas ventajas para su personal esto se conoce",
+        "url": "https://www.portafolio.co/negocios/industrias/banco-de-occidente-y-av-villas-anuncian-nuevos-beneficios-para-sus-trabajadores-esto-se-sabe-508164",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-11",
+        "titulo_fuente": "Banco de Occidente y AV Villas anuncian nuevos beneficios para sus trabajadores: esto se sabe",
+        "capturado": "2026-12-12T06:20:07-05:00"
+      },
       {
         "titulo": "Un centro comercial del occidente bogotano incrementó sus opciones de comida",
         "url": "https://www.portafolio.co/negocios/comercio/este-centro-comercial-del-occidente-de-bogota-amplio-su-oferta-gastronomica-508153",
@@ -1194,16 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-07",
         "titulo_fuente": "Negocios digitales e IA impulsan creación de empresas colombianas en EE. UU. al cierre de 2026",
-        "capturado": "2026-12-07T18:57:01-05:00"
-      },
-      {
-        "titulo": "Norqain acelera crecimiento en Colombia con apertura en dos urbes adicionales",
-        "url": "https://www.portafolio.co/negocios/empresas/la-marca-de-relojes-norqain-acelera-su-expansion-en-colombia-y-llegara-a-dos-nuevas-ciudades-507887",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-07",
-        "titulo_fuente": "La marca de relojes Norqain acelera su expansión en Colombia y llegará a dos nuevas ciudades",
         "capturado": "2026-12-07T18:57:01-05:00"
       }
     ]
