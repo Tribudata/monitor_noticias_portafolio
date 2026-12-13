@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-12T06:20:07-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-12T22:07:43-05:00",
+  "nuevos_en_esta_corrida": 23,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Razones del alza del costo de vida en noviembre: las causas de la inflación de 6,62%",
+        "url": "https://www.portafolio.co/economia/gobierno/por-que-la-vida-se-encarecio-en-noviembre-estos-son-los-factores-que-explicaron-la-infacion-de-6-508198",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Por qué la vida se encareció en noviembre: estos son los factores que explicaron la infación de 6,62%",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Salario mínimo 2027 se ubicaría entre $1.869.441 y 2.031.000 según las charlas",
+        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedaria-entre-1-869-441-y-2-031-000-asi-avanzan-las-negociaciones-508194",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Salario mínimo 2027 quedaría entre $1.869.441 y 2.031.000: así avanzan las negociaciones",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Gobierno objeta la orden de arresto de la JEP contra la ministra de Minas: detalles",
+        "url": "https://www.portafolio.co/economia/gobierno/gobierno-cuestiona-orden-de-arresto-de-la-jep-contra-la-ministra-de-minas-que-paso-508193",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Gobierno cuestiona orden de arresto de la JEP contra la ministra de Minas: ¿qué pasó?",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Diciembre enciende alarmas por suplantación en Colombia: calculan 4.900 fraudes",
+        "url": "https://www.portafolio.co/economia/gobierno/diciembre-dispara-las-alertas-por-suplantacion-en-colombia-se-proyectan-4-900-intentos-de-fraude-508192",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Diciembre dispara las alertas por suplantación en Colombia: se proyectan 4.900 intentos de fraude",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Arriendos en Colombia subirían hasta 6,6 % en 2027 si la inflación cierra ahí, dice Oviedo",
+        "url": "https://www.portafolio.co/economia/gobierno/arriendos-en-colombia-subirian-hasta-6-6-en-2027-si-la-inflacion-cierra-cerca-de-esa-cifra-advierte-oviedo-508191",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Arriendos en Colombia subirían hasta 6,6 % en 2027 si la inflación cierra cerca de esa cifra, advierte Oviedo",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Deudas en Colombia: cuáles obligaciones es mejor cancelar antes de terminar 2026",
+        "url": "https://www.portafolio.co/economia/finanzas/deudas-en-colombia-estas-son-las-obligaciones-que-conviene-pagar-primero-antes-de-cerrar-508187",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Deudas en Colombia: estas son las obligaciones que conviene pagar primero antes de cerrar 2026",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Mandatario De La Espriella cederá su sueldo a hogar golpeado por sismo y con menor discapacitada",
+        "url": "https://www.portafolio.co/economia/gobierno/familia-afectada-por-el-terremoto-y-con-una-nina-con-discapacidad-recibira-el-salario-de-abelardo-de-la-espriella-508185",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Presidente De La Espriella donará su salario a Familia afectada por el terremoto y con una niña con discapacidad",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Bolsa colombiana debuta bono verde de banca multilateral: CAF emitió $51.000 millones a un lustro",
+        "url": "https://www.portafolio.co/economia/gobierno/bolsa-de-colombia-estrena-bono-verde-de-banco-multilateral-caf-coloco-cop-51-000-millones-a-5-anos-508182",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Bolsa de Colombia estrena bono verde de banco multilateral: CAF colocó $51.000 millones a 5 años",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Ofrecen más de 800 puestos laborales en Antioquia y Bogotá rumbo a la temporada decembrina",
+        "url": "https://www.portafolio.co/economia/empleo/abren-mas-de-800-oportunidades-de-trabajo-en-bogota-y-antioquia-para-la-temporada-de-fin-de-ano-508179",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Abren más de 800 oportunidades de trabajo en Bogotá y Antioquia para la temporada de fin de año",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Mintrabajo precisó que las empresas tienen la potestad de fijar vacaciones colectivas a fin de año",
+        "url": "https://www.portafolio.co/economia/el-ministerio-del-trabajo-aclaro-que-las-companias-pueden-programar-descansos-colectivos-en-diciembre-y-enero-508178",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "El Ministerio del Trabajo aclaró que las compañías pueden programar descansos colectivos en diciembre y enero",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Minsalud divulga directrices recientes para preservar la salud mental infantil menor de seis años",
+        "url": "https://www.portafolio.co/economia/minsalud-anuncia-nuevos-lineamientos-para-cuidar-la-salud-mental-de-los-ninos-menores-de-seis-anos-en-colombia-508175",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Minsalud anuncia nuevos lineamientos para cuidar la salud mental de los niños menores de seis años en Colombia",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Diciembre trae aguinaldo, festejos y obsequios; enero, deudas: el desafío de evitar sobregirarse",
+        "url": "https://www.portafolio.co/economia/diciembre-llega-con-prima-regalos-y-fiestas-enero-con-las-cuentas-el-reto-de-no-endeudarse-de-mas-508174",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Diciembre llega con prima, regalos y fiestas; enero, con las cuentas: el reto de no endeudarse de más",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Gobierno establece horario y solicita apagar alumbrados navideños tres días por semana en Colombia",
+        "url": "https://www.portafolio.co/economia/gobierno/alumbrados-navidenos-en-colombia-gobierno-pide-apagarlos-tres-dias-a-la-semana-y-fija-horario-508173",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Alumbrados navideños en Colombia: Gobierno pide apagarlos tres días a la semana y fija horario",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Dólar en Colombia cayó dieciséis pesos en la semana y cerró cotizando por encima de tres mil quinientos",
+        "url": "https://www.portafolio.co/economia/finanzas/el-precio-del-dolar-en-colombia-bajo-16-durante-la-semana-y-se-ubico-por-arriba-de-los-3-508172",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "El precio del dólar en Colombia bajó $16 durante la semana y se ubicó por arriba de los $3.500",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Ministra de Educación insta a mandatarios locales: Ejecutivo asignará dos billones novecientos setenta mil millones al PAE en 2027",
+        "url": "https://www.portafolio.co/economia/gobierno-destinara-2-97-billones-al-pae-en-2027-ministra-de-educacion-hace-llamado-a-alcaldes-y-gobernadores-508171",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Gobierno destinará $2,97 billones al PAE en 2027: ministra de Educación hace llamado a alcaldes y gobernadores",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Inédita iniciativa de elevar en quince por ciento el mínimo de 2027: doce por ciento al pago y tres al fondo social",
+        "url": "https://www.portafolio.co/economia/gobierno/la-propuesta-poco-conocida-de-aumentar-15-salario-minimo-2027-12-seria-salario-y-3-iria-a-un-fondo-social-508170",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "La propuesta poco conocida de aumentar 15% salario mínimo 2027: 12% sería salario y 3% iría a un fondo social",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
       {
         "titulo": "Cuatro meses después del sismo, el Fondo Milagro registra menos de diez contratos y noventa y cinco por ciento de gestión territorial",
         "url": "https://www.portafolio.co/economia/gobierno/tras-cuatro-meses-el-fondo-milagro-aun-no-suma-mas-de-10-contratos-y-el-95-de-la-atencion-al-sismo-es-territorial-508091",
@@ -443,169 +603,79 @@
         "publicacion": "2026-12-09",
         "titulo_fuente": "Con 800 banqueros y $2,5 billones en créditos, LQN apuesta por una red de asesores independientes",
         "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Fiscalía presentará cargos a cinco personas de campaña de Cepeda en Pacto Histórico por anomalías",
-        "url": "https://www.portafolio.co/economia/gobierno/fiscalia-imputara-a-cinco-miembros-de-la-campana-de-cepeda-en-consulta-del-pacto-historico-por-gastos-irregulares-508005",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Fiscalía imputará a cinco miembros de la campaña de Cepeda en consulta del Pacto Histórico por gastos irregulares",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Mandatario reporta atentado con dron en Pasto que deja un fallecido tras la detonación",
-        "url": "https://www.portafolio.co/economia/gobierno/presidente-denuncia-atentado-con-dron-en-pasto-una-persona-murio-tras-la-explosion-508010",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Presidente denuncia atentado con dron en Pasto; una persona murió tras la explosión",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Procuraduría revisará los cartones de estudio de la totalidad de contratistas y empleados públicos",
-        "url": "https://www.portafolio.co/economia/gobierno/procuraduria-pone-bajo-la-lupa-los-titulos-academicos-de-todos-los-funcionarios-y-contratistas-del-estado-508009",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Procuraduría pone bajo la lupa los títulos académicos de todos los funcionarios y contratistas del Estado",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Causas de la congestión vial en la Calle 80 y los puntos con mayores problemas de movilidad",
-        "url": "https://www.portafolio.co/economia/infraestructura/por-que-la-calle-80-vive-en-trancones-estas-son-las-zonas-mas-criticas-508006",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "¿Por qué la Calle 80 vive en trancones? Estas son las zonas más críticas",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "José Félix Lafaurie niega haber solicitado US$1,5 millones por indemnizar su retiro de Fedegán",
-        "url": "https://www.portafolio.co/economia/agro/jose-felix-lafaurie-desmiente-que-haya-pedido-us-1-5-millones-como-indemnizacion-por-su-salida-de-fedegan-508004",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "José Félix Lafaurie desmiente que haya pedido US$1,5 millones como indemnización por su salida de Fedegán",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Diésel: comitiva con Hacienda, Minas, Ecopetrol y transportadores fijará en 90 días el alza por galón",
-        "url": "https://www.portafolio.co/economia/gobierno/diesel-mesa-con-hacienda-minas-ecopetrol-y-transportadores-tendra-90-dias-para-definir-cuanto-subira-el-galon-508000",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Diésel: mesa con Hacienda, Minas, Ecopetrol y transportadores tendrá 90 días para definir cuánto subirá el galón",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "UPC subiría 12,1% en 2027: analistas alertan que el incremento no disipa dudas sobre la salud financiera",
-        "url": "https://www.portafolio.co/economia/gobierno/upc-subiria-12-1-en-2027-expertos-advierten-que-el-aumento-no-despeja-temores-sobre-las-finanzas-del-sector-salud-507995",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "UPC subiría 12,1% en 2027: expertos advierten que el aumento no despeja temores sobre las finanzas del sector salud",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Salario mínimo de 2027: gremios prevén un incremento de un dígito y sindicatos preparan su pliego",
-        "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-empresarios-anticipan-un-aumento-de-un-digito-y-sindicatos-alistan-su-propuesta-507993",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Salario mínimo de 2027: empresarios anticipan un aumento de un dígito y sindicatos alistan su propuesta",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Déficit de lluvias en Cundinamarca alcanzó el 48%: municipios en calamidad pública por falta de agua",
-        "url": "https://www.portafolio.co/economia/regiones/deficit-de-lluvias-en-cundinamarca-llego-al-48-estos-son-los-municipios-en-calamidad-publica-por-escasez-de-agua-507990",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Déficit de lluvias en Cundinamarca llegó al 48%: estos son los municipios en calamidad pública por escasez de agua",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Banca sigue sólida, aunque continúan amenazas fiscales y signos de desmejora en créditos",
-        "url": "https://www.portafolio.co/economia/finanzas/sistema-financiero-se-mantiene-resiliente-pero-persisten-riesgos-fiscales-y-senales-de-deterioro-en-la-cartera-507987",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Sistema financiero se mantiene resiliente, pero persisten riesgos fiscales y señales de deterioro en la cartera",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Grupo Argos reestructura su esquema para recibir recursos de concesiones viales y aéreas de forma directa",
-        "url": "https://www.portafolio.co/economia/infraestructura/grupo-argos-reorganiza-la-casa-el-dinero-de-sus-vias-y-aeropuertos-llegara-sin-pasar-por-intermediarios-internos-507975",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Grupo Argos reorganiza la casa: el dinero de sus vías y aeropuertos llegará sin pasar por intermediarios internos",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Anif señala que la Ley de Rescate Económico restará 23,8 billones de ajuste fiscal al 2030 en Colombia",
-        "url": "https://www.portafolio.co/economia/anif-advierte-que-la-ley-de-rescate-economico-perderia-23-8-billones-de-ajuste-fiscal-hacia-2030-en-colombia-507986",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Anif advierte que la Ley de Rescate Económico perdería $23,8 billones de ajuste fiscal hacia 2030 en Colombia",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Se suspende el retiro de subsidios al diésel y al Soat según nueva modificación de la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/impuestos/el-desmonte-de-los-subsidios-al-diesel-y-al-soat-no-va-de-la-espriella-reversa-otro-punto-de-su-ley-de-rescate-507984",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "'El desmonte de los subsidios al diésel y al Soat no va': De la Espriella reversa otro punto de su Ley de Rescate",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Proyectan nueva subida de tipos de interés del Banco de la República tras la inflación de noviembre",
-        "url": "https://www.portafolio.co/economia/gobierno/estiman-un-nuevo-aumento-de-la-tasa-de-interes-del-banco-de-la-republica-tras-aumento-de-la-inflacion-en-noviembre-507983",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Estiman nueva alza de la tasa de interés del Banco de la República, tras aumento de la inflación en noviembre",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "La fluctuación de la divisa afecta la cadena logística más allá de las compras externas",
-        "url": "https://www.portafolio.co/economia/finanzas/la-volatilidad-del-dolar-tambien-impacta-en-la-cadena-logistica-y-va-mas-alla-de-las-importaciones-507941",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "La volatilidad del dólar también impacta en la cadena logística y va más allá de las importaciones",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Alimentos, restaurantes y arriendo impulsan el incremento del costo de vida nacional",
-        "url": "https://www.portafolio.co/economia/crecimiento/los-restaurantes-alimentos-y-arriendos-presionaron-la-inflacion-en-noviembre-507937",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Hacer mercado, salir a comer y pagar arriendo: los gastos que están detrás del repunte de la inflación en Colombia",
-        "capturado": "2026-12-08T17:00:21-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Inversión récord de 1,64 billones en Medellín supera la densidad empresarial de Bogotá",
+        "url": "https://www.portafolio.co/negocios/inversion/medellin-rompe-record-de-inversion-con-1-64-billones-y-supera-a-bogota-en-densidad-empresarial-508197",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Inversion",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Medellín rompe récord de inversión con $1,64 billones y supera a Bogotá en densidad empresarial",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Nuevos dueños para Café Oma: conozca a los empresarios que asumen el mando",
+        "url": "https://www.portafolio.co/negocios/empresas/cafe-oma-cambia-de-duenos-quienes-son-los-empresarios-que-toman-el-control-del-negocio-508196",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Café Oma cambia de dueños: ¿quiénes son los empresarios que toman el control del negocio?",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Consumo en Colombia impulsado por novenas navideñas: preparación de los hogares",
+        "url": "https://www.portafolio.co/negocios/empresas/las-novenas-de-navidad-mueven-el-consumo-en-colombia-asi-se-preparan-los-hogares-para-las-celebraciones-508188",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Las novenas de Navidad mueven el consumo en Colombia: así se preparan los hogares para las celebraciones",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "El 34% de los trabajadores emplea inteligencia artificial sin el permiso empresarial",
+        "url": "https://www.portafolio.co/negocios/empresas/el-34-de-los-profesionales-usa-inteligencia-artificial-sin-autorizacion-de-sus-empresas-508186",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "El 34% de los profesionales usa inteligencia artificial sin autorización de sus empresas",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Sistema de manejo asistido de Tesla llegará a Colombia entre cuatro países elegidos",
+        "url": "https://www.portafolio.co/negocios/vehiculo/tesla-traera-a-colombia-su-sistema-de-conduccion-asistida-estos-son-los-cuatro-paises-donde-estara-disponible-508181",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Tesla traerá a Colombia su sistema de conducción asistida: estos son los cuatro países donde estará disponible",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Amenazas cibernéticas industriales en Colombia y el mundo capaces de frenar labores",
+        "url": "https://www.portafolio.co/negocios/empresas/ciberataques-en-colombia-y-el-mundo-empresas-industriales-enfrentan-amenazas-que-pueden-detener-su-operacion-508180",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Ciberataques en Colombia y el mundo: empresas industriales enfrentan amenazas que pueden detener su operación",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
+      {
+        "titulo": "Pagos electrónicos por Black Days 2026 sumaron $9,6 billones, superando a 2025 en 6,75%",
+        "url": "https://www.portafolio.co/negocios/comercio/black-days-2026-dejaron-9-6-billones-en-pagos-electronicos-6-75-mas-que-en-508176",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-12",
+        "titulo_fuente": "Black Days 2026 dejaron $9,6 billones en pagos electrónicos, 6,75% más que en 2025",
+        "capturado": "2026-12-12T22:07:43-05:00"
+      },
       {
         "titulo": "Banco de Occidente y AV Villas revelan nuevas ventajas para su personal esto se conoce",
         "url": "https://www.portafolio.co/negocios/industrias/banco-de-occidente-y-av-villas-anuncian-nuevos-beneficios-para-sus-trabajadores-esto-se-sabe-508164",
@@ -1135,76 +1205,6 @@
         "publicacion": "2026-12-08",
         "titulo_fuente": "Venezuela impulsa las exportaciones colombianas de calzado y marroquinería",
         "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Sencia publica un nuevo informe sobre la cancha de El Campín antes del juego entre Millonarios y Cali",
-        "url": "https://www.portafolio.co/negocios/empresas/sencia-entrega-nuevo-reporte-del-estado-de-la-cancha-de-el-campin-previo-al-partido-millonarios-cali-507924",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Sencia entrega nuevo reporte del estado de la cancha de El Campín, previo al partido Millonarios- Cali",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Visa halla más de 1,2 millones de nuevos emprendedores impulsados por la inteligencia artificial",
-        "url": "https://www.portafolio.co/negocios/inversion/la-ia-impulsa-una-nueva-generacion-de-emprendedores-visa-identifica-mas-de-1-2-millones-507925",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Inversion",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "La IA impulsa una nueva generación de emprendedores: Visa identifica más de 1,2 millones",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "David Vélez expone su plan para llevar a Nu a más de 100 países al cumplir cinco años en Wall Street",
-        "url": "https://www.portafolio.co/negocios/empresas/nu-cumple-cinco-anos-en-wall-street-y-david-velez-revela-su-apuesta-para-llegar-a-mas-de-100-paises-507915",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Nu cumple cinco años en Wall Street y David Vélez revela su apuesta para llegar a más de 100 países",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Compañías colombianas hallan liquidez sin bancos usando bodegas y plantas para obtener financiación",
-        "url": "https://www.portafolio.co/negocios/inversion/empresas-colombianas-buscan-liquidez-fuera-de-la-banca-el-modelo-que-convierte-bodegas-y-plantas-en-financiacion-507914",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Inversion",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Empresas colombianas buscan liquidez fuera de la banca: el modelo que convierte bodegas y plantas en financiación",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Juan Valdez y Jeep llevarán su Espresso a cuatro ciudades colombianas con un recorrido hasta Navidad",
-        "url": "https://www.portafolio.co/negocios/empresas/juan-valdez-y-jeep-llevaran-su-espresso-a-cuatro-ciudades-del-pais-este-es-el-recorrido-hasta-navidad-507913",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Juan Valdez y Jeep llevarán su Espresso a cuatro ciudades del país: este es el recorrido hasta Navidad",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "SAE aclara que no ha dado aval para abrir nuevos locales de Lili Pink",
-        "url": "https://www.portafolio.co/negocios/comercio/la-sae-se-pronuncia-sobre-la-expansion-de-lili-pink-no-ha-autorizado-nuevas-tiendas-507896",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-07",
-        "titulo_fuente": "La SAE se pronuncia sobre la expansión de Lili Pink: no ha autorizado nuevas tiendas",
-        "capturado": "2026-12-07T18:57:01-05:00"
-      },
-      {
-        "titulo": "A finales de 2026, IA y negocios digitales potencian firmas colombianas en USA",
-        "url": "https://www.portafolio.co/negocios/empresas/negocios-digitales-e-ia-impulsan-creacion-de-empresas-colombianas-en-ee-uu-al-cierre-de-507890",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-07",
-        "titulo_fuente": "Negocios digitales e IA impulsan creación de empresas colombianas en EE. UU. al cierre de 2026",
-        "capturado": "2026-12-07T18:57:01-05:00"
       }
     ]
   }
