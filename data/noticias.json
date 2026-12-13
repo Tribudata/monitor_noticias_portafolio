@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-12T22:07:43-05:00",
-  "nuevos_en_esta_corrida": 23,
+  "actualizado": "2026-12-13T13:13:04-05:00",
+  "nuevos_en_esta_corrida": 21,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Datos financieros del duelo definitivo entre Santa Fe y Bucaramanga por el título local",
+        "url": "https://www.portafolio.co/economia/santa-fe-vs-bucaramanga-las-cifras-economicas-detras-de-la-final-del-futbol-colombiano-508220",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Santa Fe vs. Bucaramanga: las cifras económicas detrás de la final del fútbol colombiano",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Debate sobre la ponencia de la reforma tributaria y dudas en torno a sus ingresos",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria-tensiones-alrededor-de-la-ponencia-mientras-crece-incertidumbre-sobre-su-recaudo-508135",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Reforma tributaria: tensiones alrededor de la ponencia, mientras crece incertidumbre sobre su recaudo",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Ley de Rescate frena el gasto público, mas el presupuesto deja brecha del 13,2 del PIB",
+        "url": "https://www.portafolio.co/economia/ley-de-rescate-busca-frenar-el-gasto-estatal-pero-el-presupuesto-mantiene-una-brecha-de-13-2-puntos-del-pib-508101",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Ley de Rescate busca frenar el gasto estatal, pero el presupuesto mantiene una brecha de 13,2 puntos del PIB",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Misiva de De la Espriella remece la política y señala a Petro y Cepeda por ataque en Pasto",
+        "url": "https://www.portafolio.co/economia/gobierno/carta-de-de-la-espriella-sacude-la-politica-acusa-a-petro-y-cepeda-de-instigar-el-atentado-en-su-contra-en-pasto-508218",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Carta de De la Espriella sacude la política: acusa a Petro y Cepeda de instigar el atentado en su contra en Pasto",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Zonas Andina y Pacífica reúnen los montos más altos de microcrédito en el país",
+        "url": "https://www.portafolio.co/economia/regiones/regiones-andina-y-pacifica-concentran-los-mayores-saldos-de-microcredito-en-colombia-508168",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Regiones Andina y Pacífica concentran los mayores saldos de microcrédito en Colombia",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Opciones baratas de navidad: compre obsequios aprovechando el madrugón en San Victorino",
+        "url": "https://www.portafolio.co/economia/regiones/busca-regalos-economicos-para-navidad-asi-puede-aprovechar-el-madrugon-de-san-victorino-para-comprar-regalos-508217",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "¿Busca regalos económicos para Navidad? Así puede aprovechar el madrugón de San Victorino para comprar regalos",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Alcaldía de Bogotá otorga rebajas de hasta el 60% en impuestos: plazos y condiciones para aplicar",
+        "url": "https://www.portafolio.co/economia/impuestos/bogota-ofrece-descuentos-de-hasta-el-60-en-deudas-tributarias-estos-son-los-requisitos-y-el-plazo-para-acceder-508216",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Bogotá ofrece descuentos de hasta el 60% en deudas tributarias: estos son los requisitos y el plazo para acceder",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Galán confirma demoras en paradas del metro capitalino: servicio arrancaría con 14 de las 16 obras",
+        "url": "https://www.portafolio.co/economia/infraestructura/galan-admite-retrasos-en-estaciones-del-metro-de-bogota-operacion-podria-iniciar-con-solo-14-de-las-16-previstas-508214",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Galán admite retrasos en estaciones del metro de Bogotá: operación podría iniciar con solo 14 de las 16 previstas",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Álvaro Uribe plantea bajar el tributo predial nacional: impacto previsto para los dueños de bienes",
+        "url": "https://www.portafolio.co/economia/gobierno/alvaro-uribe-propone-reducir-el-impuesto-predial-en-colombia-que-cambiaria-para-los-propietarios-508213",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Álvaro Uribe propone reducir el impuesto predial en Colombia: ¿qué cambiaría para los propietarios?",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Bruce Mac Master, exlíder de la Andi, señala que norma de salvamento perdió efecto tributario",
+        "url": "https://www.portafolio.co/economia/gobierno/expresidente-de-la-andi-bruce-mac-master-advierte-que-ley-de-rescate-perdio-alcance-fiscal-508212",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Expresidente de la Andi, Bruce Mac Master, advierte que ley de rescate perdió alcance fiscal",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "María Fernanda Cabal critica al Ejecutivo por la salida de Lafaurie de Fedegán: buscan dominio total",
+        "url": "https://www.portafolio.co/economia/gobierno/maria-fernanda-cabal-cuestiona-al-gobierno-por-salida-de-lafaurie-de-fedegan-quieren-controlarlo-todo-508207",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "María Fernanda Cabal cuestiona al Gobierno por salida de Lafaurie de Fedegán: 'Quieren controlarlo todo'",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Corte Constitucional establece que padres tienen derecho a pedir trabajo remoto por cuidado de hijos",
+        "url": "https://www.portafolio.co/economia/gobierno/padres-tambien-podran-solicitar-teletrabajo-por-crianza-corte-constitucional-fija-nuevas-reglas-508205",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Padres también podrán solicitar teletrabajo por crianza: Corte Constitucional fija nuevas reglas",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Alza del salario mínimo 2027 requeriría ser de 13,24 % para subir en cien mil pesos el poder adquisitivo",
+        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-aumento-tendria-que-ser-de-13-24-para-ganar-100-000-mas-en-poder-de-compra-de-trabajadores-508204",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Salario mínimo 2027: aumento tendría que ser de 13,24 % para ganar $100.000 más en poder de compra de trabajadores",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Falta de titulación de predios detiene la gran inversión para estimular el agro en la Altillanura",
+        "url": "https://www.portafolio.co/economia/agro/predios-informales-frenan-la-millonaria-inversion-que-busca-impulsar-el-agro-en-la-altillanura-508203",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Predios informales frenan la millonaria inversión que busca impulsar el agro en la Altillanura",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Iniciativa de rescate económico entra en fase definitiva y se votará entre el 14 y el 16 de diciembre",
+        "url": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-economico-en-recta-final-camara-y-senado-la-votan-en-plenarias-desde-el-14-de-diciembre-508202",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Ley de rescate económico, en recta final: votación está prevista para la semana del 14 al 16 de diciembre",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Retorno de Venezuela al BID habilita opciones de crédito para compañías colombianas",
+        "url": "https://www.portafolio.co/economia/venezuela-vuelve-al-bid-y-abre-oportunidades-de-financiamiento-para-empresas-colombianas-508201",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Venezuela vuelve al BID y abre oportunidades de financiamiento para empresas colombianas",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
       {
         "titulo": "Razones del alza del costo de vida en noviembre: las causas de la inflación de 6,62%",
         "url": "https://www.portafolio.co/economia/gobierno/por-que-la-vida-se-encarecio-en-noviembre-estos-son-los-factores-que-explicaron-la-infacion-de-6-508198",
@@ -443,169 +603,59 @@
         "publicacion": "2026-12-10",
         "titulo_fuente": "161.609 pesos separan las propuestas de alza del salario mínimo 2027 entre sindicatos y empresarios",
         "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Un desperfecto oculto en 13.651 aeronaves Airbus exige una revisión exhaustiva pese a su aspecto normal",
-        "url": "https://www.portafolio.co/economia/se-ve-intacto-pero-puede-apagar-un-motor-la-falla-escondida-que-obliga-a-revisar-a-fondo-13-651-aviones-airbus-508078",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Se ve intacto, pero puede apagar un motor: la falla escondida que obliga a revisar a fondo 13.651 aviones Airbus",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "La oferta empresarial del 6,77% ubicaría el salario mínimo de 2027 en $1.869.441",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedaria-en-1-869-441-con-propuesta-del-6-77-que-hicieron-los-empresarios-508074",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Salario mínimo 2027 quedaría en $1.869.441 con propuesta del 6,77% que hicieron los empresarios",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Aporte de $5.000 permite a ciudadanos donar obsequios navideños a población vulnerable",
-        "url": "https://www.portafolio.co/economia/con-5-000-los-colombianos-podran-contribuir-a-llevar-regalos-de-navidad-a-personas-en-condicion-de-vulnerabilidad-508072",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Con $5.000 los colombianos podrán contribuir a llevar regalos de Navidad a personas en condición de vulnerabilidad",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Estudio Unesco sitúa a Colombia sobre el promedio regional en inversión educativa pero baja en secundaria",
-        "url": "https://www.portafolio.co/economia/informe-unesco-colombia-supera-a-america-latina-en-gasto-educativo-pero-se-queda-atras-en-secundaria-baja-508054",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Informe Unesco: Colombia supera a América Latina en gasto educativo, pero se queda atrás en secundaria baja",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Alianza de los sectores de Claudia López, Roy Barreras y Juan Fernando Cristo rumbo a 2027 y 2030",
-        "url": "https://www.portafolio.co/economia/gobierno/movimientos-de-claudia-lopez-roy-barreras-y-juan-fernando-cristo-se-alian-para-las-elecciones-de-2027-y-508056",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Movimientos de Claudia López, Roy Barreras y Juan Fernando Cristo se alían para las elecciones de 2027 y 2030",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Un incremento salarial del 15% generaría un gasto fiscal extra de $3 billones a Colombia en 2027",
-        "url": "https://www.portafolio.co/economia/salario-minimo-alza-del-15-abriria-un-costo-fiscal-adicional-de-3-billones-para-colombia-durante-508065",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Salario mínimo: alza del 15% abriría un costo fiscal adicional de $3 billones para Colombia durante 2027",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Programación, tramos abiertos y actividades sin costo de la Ciclovía Nocturna en Bogotá hoy",
-        "url": "https://www.portafolio.co/economia/regiones/ciclovia-nocturna-en-bogota-hoy-conozca-los-horarios-las-vias-habilitadas-y-los-planes-gratuitos-508064",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Ciclovía Nocturna en Bogotá hoy: conozca los horarios, las vías habilitadas y los planes gratuitos",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Gremios y sindicatos revelaron sus iniciativas sobre el incremento del salario mínimo para 2027",
-        "url": "https://www.portafolio.co/economia/se-destapan-las-cartas-sindicatos-y-gremios-anunciaron-sus-propuestas-para-el-aumento-del-salario-minimo-508063",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Se destapan las cartas: sindicatos y gremios anunciaron sus propuestas para el aumento del salario mínimo para 2027",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Nuevas limitaciones para monopatines y scooters eléctricos en Bogotá sugeridas por la Alcaldía",
-        "url": "https://www.portafolio.co/economia/regiones/tiene-una-patineta-electrica-o-un-scooter-en-bogota-estas-son-las-nuevas-restricciones-que-propone-el-distrito-508062",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "¿Tiene una patineta eléctrica o un scooter en Bogotá? Estas son las nuevas restricciones que propone el Distrito",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Con la oferta sindical del 16%, el salario mínimo 2027 sería $2.031.050 sin subsidio de transporte",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedaria-en-2-031-050-sin-auxilio-de-transporte-con-propuesta-de-aumentar-508061",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Salario mínimo 2027 quedaría en $2.031.050 sin auxilio de transporte con propuesta de centrales obreras del 16%",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Germán Bahamón pasa de dirigir la caficultura a presidir el Consejo Gremial Nacional",
-        "url": "https://www.portafolio.co/economia/gobierno/consejo-gremial-nacional-elige-nueva-mesa-directiva-para-508016",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Del liderazgo cafetero al gremio de gremios: Germán Bahamón asumirá la presidencia del Consejo Gremial Nacional",
-        "capturado": "2026-12-10T05:38:01-05:00"
-      },
-      {
-        "titulo": "Metro de Bogotá contesta a la Contraloría y sostiene que la Línea 1 avanza un 85,51 %",
-        "url": "https://www.portafolio.co/economia/metro-de-bogota-responde-a-la-contraloria-y-defiende-avance-de-85-51-en-la-linea-508015",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Metro de Bogotá responde a la Contraloría y defiende avance de 85,51 % en la Línea 1",
-        "capturado": "2026-12-10T05:38:01-05:00"
-      },
-      {
-        "titulo": "Reacciones de José Manuel Restrepo y Jonathan Malagón ante el ataque registrado en Pasto",
-        "url": "https://www.portafolio.co/economia/gobierno/rechazo-al-atentado-en-pasto-estas-fueron-las-reacciones-de-jose-manuel-restrepo-y-jonathan-malagon-508014",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Rechazo al atentado en Pasto: estas fueron las reacciones de José Manuel Restrepo y Jonathan Malagón",
-        "capturado": "2026-12-10T05:38:01-05:00"
-      },
-      {
-        "titulo": "Producción de la industria nacional alcanzó un notable repunte en noviembre de este año",
-        "url": "https://www.portafolio.co/economia/industria-colombiana-cerro-noviembre-con-fuerza-produccion-registro-uno-de-sus-mejores-desempenos-del-ano-508013",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Industria colombiana cerró noviembre con fuerza: producción registró uno de sus mejores desempeños del año",
-        "capturado": "2026-12-10T05:38:01-05:00"
-      },
-      {
-        "titulo": "Gobierno afectaría Ley de Rescate hasta con $10 billones anuales desde 2029 por subsidio al diésel",
-        "url": "https://www.portafolio.co/economia/subsidio-al-diesel-ley-de-rescate-perderia-hasta-10-billones-anuales-desde-2029-tras-decision-del-gobierno-508012",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Subsidio al diésel: Ley de Rescate perdería hasta $10 billones anuales desde 2029 tras decisión del Gobierno",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "LQN busca red de asesores independientes con 800 banqueros y $2,5 billones en colocaciones",
-        "url": "https://www.portafolio.co/economia/finanzas/con-800-banqueros-y-2-5-billones-en-creditos-lqn-apuesta-por-una-red-de-asesores-independientes-508011",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Con 800 banqueros y $2,5 billones en créditos, LQN apuesta por una red de asesores independientes",
-        "capturado": "2026-12-09T17:06:13-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Perspectivas de inversión en Colombia hacia 2027 presentan un balance mayormente favorable",
+        "url": "https://www.portafolio.co/negocios/inversion/inversion-en-colombia-para-2027-mas-vientos-a-favor-que-en-contra-508141",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Inversion",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Inversión en Colombia para 2027: más vientos a favor que en contra",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Desafíos para el ingreso de carne colombiana a un mercado estadounidense de US$12.500 millones",
+        "url": "https://www.portafolio.co/negocios/comercio/carne-colombiana-busca-conquistar-estados-unidos-los-retos-para-entrar-a-un-mercado-de-us-12-500-millones-508163",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Carne colombiana busca conquistar Estados Unidos: los retos para entrar a un mercado de US$12.500 millones",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Arancel antidumping a llantas chinas elevaría costos del transporte de carga y duplicaría precios",
+        "url": "https://www.portafolio.co/negocios/comercio/medida-antidumping-a-las-llantas-chinas-podria-duplicar-precios-y-encarecer-el-transporte-de-carga-en-colombia-508145",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Medida antidumping a las llantas chinas podría duplicar precios y encarecer el transporte de carga en Colombia",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "CoreX Holding planea invertir hasta US$5.000 millones en logística, energía y puertos",
+        "url": "https://www.portafolio.co/negocios/comercio/corex-holding-anuncia-inversiones-de-hasta-us-5-000-millones-para-proyectos-portuarios-energia-y-logistica-508211",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "CoreX Holding anuncia inversiones de hasta US$5.000 millones para proyectos portuarios, energía y logística",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
+      {
+        "titulo": "Archies arranca una nueva fase y alista su crecimiento hacia otras ciudades colombianas",
+        "url": "https://www.portafolio.co/negocios/empresas/la-cadena-archies-inicia-una-nueva-etapa-y-prepara-su-expansion-a-nuevas-ciudades-de-colombia-508158",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "La cadena Archies inicia una nueva etapa y prepara su expansión a nuevas ciudades de Colombia",
+        "capturado": "2026-12-13T13:13:04-05:00"
+      },
       {
         "titulo": "Inversión récord de 1,64 billones en Medellín supera la densidad empresarial de Bogotá",
         "url": "https://www.portafolio.co/negocios/inversion/medellin-rompe-record-de-inversion-con-1-64-billones-y-supera-a-bogota-en-densidad-empresarial-508197",
@@ -1154,56 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-12-08",
         "titulo_fuente": "Uno de cada dos consumidores usará IA para hacer sus compras de fin de año",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "EE. UU. asigna un millón de dólares para planear un centro de datos de hiperescala en el Caribe nacional",
-        "url": "https://www.portafolio.co/negocios/inversion/atlantico-busca-atraer-inversion-para-construir-un-centro-de-datos-de-hiperescala-con-recursos-de-ee-uu-507938",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Inversion",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Estados Unidos destina US$1 millón para estructurar un centro de datos de hiperescala en el Caribe colombiano",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Muebles Tugó afirma que el impacto de Ikea concluyó y prevé expandirse con nuevas aperturas en 2027",
-        "url": "https://www.portafolio.co/negocios/empresas/muebles-tugo-dice-que-el-efecto-ikea-ya-paso-y-que-apuesta-por-crecer-y-lograr-mas-aperturas-en-el-507880",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Muebles Tugó dice que el 'efecto Ikea' ya pasó y que apuesta por crecer y lograr más aperturas en el 2027",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Olímpica introduce a sus establecimientos la primera alianza de diseñadores para su línea textil propia",
-        "url": "https://www.portafolio.co/negocios/empresas/olimpica-lleva-a-sus-tiendas-la-primera-colaboracion-de-disenadores-para-su-marca-propia-de-ropa-507929",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Olímpica lleva a sus tiendas la primera colaboración de diseñadores para su marca propia de ropa",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Challenger festeja seis décadas: de taller radial a fabricante nacional de aparatos eléctricos",
-        "url": "https://www.portafolio.co/negocios/industrias/challenger-celebra-60-anos-de-taller-de-radios-a-marca-nacional-de-electrodomesticos-507927",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Challenger celebra 60 años: de taller de radios a marca nacional de electrodomésticos",
-        "capturado": "2026-12-08T17:00:21-05:00"
-      },
-      {
-        "titulo": "Venezuela estimula las ventas externas colombianas de zapatos y artículos de cuero",
-        "url": "https://www.portafolio.co/negocios/industrias/venezuela-impulsa-las-exportaciones-colombianas-de-calzado-y-marroquineria-507923",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Venezuela impulsa las exportaciones colombianas de calzado y marroquinería",
         "capturado": "2026-12-08T17:00:21-05:00"
       }
     ]
