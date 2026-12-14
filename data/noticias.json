@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-13T13:13:04-05:00",
-  "nuevos_en_esta_corrida": 21,
+  "actualizado": "2026-12-14T03:08:06-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Interés oculto: un entorno distinto en la concertación del salario mínimo 2027",
+        "url": "https://www.portafolio.co/economia/gobierno/interes-oculto-un-ambiente-diferente-en-la-negociacion-del-salario-minimo-508230",
+        "resumen": "",
+        "autor": "Redaccion portafolio",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Interés oculto: un ambiente diferente en la negociación del salario mínimo 2027",
+        "capturado": "2026-12-14T03:08:06-05:00"
+      },
+      {
+        "titulo": "Colombia obtuvo cinco aeronaves Black Hawk de EE. UU. gratis, afirmó De La Espriella",
+        "url": "https://www.portafolio.co/economia/gobierno/colombia-recibio-cinco-helicopteros-black-hawk-de-ee-uu-sin-asumir-costo-de-adquisicion-aseguro-de-la-espriella-508224",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Colombia recibió cinco helicópteros Black Hawk de EE. UU. sin asumir costo de adquisición, aseguró De La Espriella",
+        "capturado": "2026-12-14T03:08:06-05:00"
+      },
       {
         "titulo": "Datos financieros del duelo definitivo entre Santa Fe y Bucaramanga por el título local",
         "url": "https://www.portafolio.co/economia/santa-fe-vs-bucaramanga-las-cifras-economicas-detras-de-la-final-del-futbol-colombiano-508220",
@@ -583,29 +603,19 @@
         "publicacion": "2026-12-10",
         "titulo_fuente": "Deuda externa de Colombia llegó a los US$ 252.902 millones en septiembre y alcanzó el 46% del PIB",
         "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Con motocicleta? Conozca detalles sobre la rebaja del 50% en el Soat",
-        "url": "https://www.portafolio.co/economia/tiene-moto-esto-debe-saber-sobre-el-descuento-del-50-en-el-soat-508080",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "¿Tiene moto? Esto debe saber sobre el descuento del 50% en el Soat",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "161.609 pesos distancian las ofertas de incremento al salario mínimo 2027 de centrales y gremios",
-        "url": "https://www.portafolio.co/economia/gobierno/161-609-pesos-separan-las-propuestas-de-alza-del-salario-minimo-2027-entre-sindicatos-y-empresarios-508079",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "161.609 pesos separan las propuestas de alza del salario mínimo 2027 entre sindicatos y empresarios",
-        "capturado": "2026-12-10T23:09:28-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Ataque informático en aerolíneas: Wizz Air advierte sobre fuga de información que salpica a Ryanair y Jet2",
+        "url": "https://www.portafolio.co/negocios/empresas/ciberataque-a-aerolineas-wizz-air-alerta-por-filtracion-de-datos-que-tambien-afecta-a-ryanair-y-jet2-508221",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-13",
+        "titulo_fuente": "Ciberataque a aerolíneas: Wizz Air alerta por filtración de datos que también afecta a Ryanair y Jet2",
+        "capturado": "2026-12-14T03:08:06-05:00"
+      },
       {
         "titulo": "Perspectivas de inversión en Colombia hacia 2027 presentan un balance mayormente favorable",
         "url": "https://www.portafolio.co/negocios/inversion/inversion-en-colombia-para-2027-mas-vientos-a-favor-que-en-contra-508141",
@@ -1195,16 +1205,6 @@
         "publicacion": "2026-12-08",
         "titulo_fuente": "Prima, nómina y cartera: el reto financiero que pondrá a prueba a las empresas colombianas en enero",
         "capturado": "2026-12-09T01:36:47-05:00"
-      },
-      {
-        "titulo": "El cincuenta por ciento de los compradores empleará inteligencia artificial en sus adquisiciones decembrinas",
-        "url": "https://www.portafolio.co/negocios/comercio/uno-de-cada-dos-consumidores-usara-ia-para-hacer-sus-compras-de-fin-de-ano-507942",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Uno de cada dos consumidores usará IA para hacer sus compras de fin de año",
-        "capturado": "2026-12-08T17:00:21-05:00"
       }
     ]
   }
