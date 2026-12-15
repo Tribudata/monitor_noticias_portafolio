@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-14T03:08:06-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-12-15T00:29:03-05:00",
+  "nuevos_en_esta_corrida": 30,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Juan Daniel Oviedo advierte sobre modificaciones al Soat y al diésel en la Ley de Rescate",
+        "url": "https://www.portafolio.co/economia/gobierno/juan-daniel-oviedo-lanza-advertencia-por-cambios-al-soat-y-al-diesel-en-la-ley-de-rescate-508316",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Juan Daniel Oviedo lanza advertencia por cambios al Soat y al diésel en la Ley de Rescate",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Gobierno decreta nuevo recorte de 3,2 billones de pesos y eleva ajuste del gasto a 17 billones",
+        "url": "https://www.portafolio.co/economia/gobierno/gobierno-anuncia-nuevo-recorte-de-3-2-billones-y-eleva-ajuste-del-gasto-a-17-billones-508315",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Gobierno anuncia nuevo recorte de $3,2 billones y eleva ajuste del gasto a $17 billones",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Modifican la Ley de Rescate Económico previo a su votación y revelan ajustes para segundo debate",
+        "url": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-economico-cambia-antes-de-su-votacion-estos-son-los-ajustes-que-llegarian-al-segundo-debate-508314",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Ley de Rescate Económico cambia antes de su votación: estos son los ajustes que llegarían al segundo debate",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Ley de Competitividad no se votará en 2026 y el Gobierno prioriza la iniciativa de Rescate Económico",
+        "url": "https://www.portafolio.co/economia/gobierno/ley-de-competitividad-no-se-votara-en-2026-gobierno-prioriza-proyecto-de-rescate-economico-508313",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Ley de Competitividad no se votará en 2026: Gobierno prioriza proyecto de Rescate Económico",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Nuevas propuestas de salario mínimo 2027 varían mientras empresarios suben y sindicatos bajan",
+        "url": "https://www.portafolio.co/economia/ni-6-77-ni-16-estas-son-las-nuevas-propuestas-de-salario-minimo-2027-empresarios-se-sube-y-sindicatos-se-bajan-508290",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Ni 6,77%, ni 16%: estas son las nuevas propuestas de salario mínimo 2027; empresarios se sube y sindicatos se bajan",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "AMI solicita al Congreso frenar prohibición de publicidad oficial en periódicos de Colombia",
+        "url": "https://www.portafolio.co/economia/publicidad-oficial-en-medios-impresos-bajo-la-lupa-ami-pide-frenar-su-prohibicion-en-la-ley-de-rescate-economico-508310",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Publicidad oficial en periódicos podría quedar prohibida en Colombia: AMI pide frenar la medida en el Congreso",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Revelan el testamento de Warren Buffett y el monto asignado a su cónyuge, descendientes y personal",
+        "url": "https://www.portafolio.co/economia/se-conoce-el-testamento-de-warren-buffett-cuanto-recibieron-su-esposa-sus-hijos-y-sus-empleados-508309",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Se conoce el testamento de Warren Buffett: cuánto recibieron su esposa, sus hijos y sus empleados",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Especialistas en tributación solicitan modificaciones a gravámenes corporativos y de dividendos",
+        "url": "https://www.portafolio.co/economia/ley-de-rescate-economico-expertos-tributarios-piden-cambios-a-impuestos-para-empresas-y-dividendos-508298",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Ley de rescate económico: expertos tributarios piden cambios a impuestos para empresas y dividendos",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "CAF autoriza préstamo por hasta US$200 millones a Indra Group para proyectos tecnológicos regionales",
+        "url": "https://www.portafolio.co/economia/caf-aprueba-credito-de-hasta-us-200-millones-a-indra-group-para-inversiones-tecnologicas-en-la-region-508297",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "CAF aprueba crédito de hasta US$200 millones a Indra Group para inversiones tecnológicas en la región",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Discover Puerto Rico afirma que la industria musical resulta muy atractiva para el turista nacional",
+        "url": "https://www.portafolio.co/economia/el-segmento-de-la-musica-es-uno-que-atrae-muchisimo-al-viajero-colombiano-discover-puerto-rico-508293",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "'El segmento de la música es uno que atrae muchísimo al viajero colombiano': Discover Puerto Rico",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Latam advierte en misiva a agencias de viajes sobre posible veto a viajeros de la lista Clinton",
+        "url": "https://www.portafolio.co/economia/primicia-la-carta-con-la-que-latam-alerta-a-agencias-de-viajes-que-podra-vetar-a-pasajeros-de-la-lista-clinton-508294",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Primicia: la carta con la que Latam advierte a agencias de viajes que podrá vetar a pasajeros de la lista Clinton",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Obsequios navideños dados por Petro generan conflicto diplomático entre Pekín y la administración nacional",
+        "url": "https://www.portafolio.co/economia/gobierno/china-responde-a-la-cancilleria-de-colombia-por-los-regalos-de-navidad-y-rechaza-manipulaciones-politicas-508292",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Regalos de Navidad entregados por Petro desatan controversia diplomática entre China y el Gobierno colombiano",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Gremios proponen 8,86% y centrales obreras exigen 14,4% para el salario mínimo de 2027 sin concertar",
+        "url": "https://www.portafolio.co/economia/salario-minimo-gremios-y-sindicatos-presentan-contrapropuestas-pero-no-se-llega-a-un-acuerdo-para-el-incremento-508283",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Salario mínimo de 2027: empresarios ofrecen 8,86% y sindicatos piden 14,4%, pero no logran un acuerdo",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Titular de la cartera agrícola solicita a las CAR acelerar autorizaciones para pozos ante El Niño",
+        "url": "https://www.portafolio.co/economia/gobierno/ministro-de-agricultura-pide-a-las-car-agilizar-permisos-para-pozos-profundos-por-el-fenomeno-de-el-nino-508288",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Ministro de Agricultura pide a las CAR agilizar permisos para pozos profundos por el fenómeno de El Niño",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "De La Espriella intentaría revocar la reforma al aseo del mandato Petro y estos son los ajustes",
+        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-buscaria-tumbar-reforma-al-servicio-de-aseo-que-dejo-el-gobierno-petro-estos-son-los-cambios-508286",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "De La Espriella buscaría tumbar reforma al servicio de aseo que dejó el Gobierno Petro: estos son los cambios",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Destacan al Auditorio León de Greiff de Bogotá como uno de los auditorios globales más destacados",
+        "url": "https://www.portafolio.co/economia/crecimiento/orgullo-colombiano-el-auditorio-leon-de-greiff-de-bogota-esta-entre-las-mejores-salas-de-conciertos-del-mundo-508287",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Orgullo colombiano: el Auditorio León de Greiff, de Bogotá, está entre las mejores salas de conciertos del mundo",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
       {
         "titulo": "Interés oculto: un entorno distinto en la concertación del salario mínimo 2027",
         "url": "https://www.portafolio.co/economia/gobierno/interes-oculto-un-ambiente-diferente-en-la-negociacion-del-salario-minimo-508230",
@@ -443,169 +603,149 @@
         "publicacion": "2026-12-11",
         "titulo_fuente": "Domino’s Pizza cierra 2026 con una nueva apertura en Cartagena: ya suma cinco tiendas en la ciudad",
         "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Cálculos del costo para una empresa por cada $100.000 de subida en el salario mínimo de 2027",
-        "url": "https://www.portafolio.co/economia/empleo/haga-cuentas-esto-le-costaria-a-una-empresa-cada-100-000-de-aumento-en-el-salario-minimo-del-508142",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Haga cuentas, esto le costaría a una empresa cada $100.000 de aumento en el salario mínimo del 2027",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Gastos que pondrían en aprietos a hogares y empresas colombianas durante el año 2027",
-        "url": "https://www.portafolio.co/economia/el-bolsillo-de-los-colombianos-a-prueba-los-gastos-que-podrian-poner-en-aprietos-a-hogares-y-empresas-en-508140",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "El bolsillo de los colombianos, a prueba: los gastos que podrían poner en aprietos a hogares y empresas en 2027",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Cotelco apoya incremento del 6,77% del salario mínimo 2027 pero alerta peligros para la ocupación",
-        "url": "https://www.portafolio.co/economia/salario-minimo-2027-cotelco-respalda-aumento-del-6-77-y-advierte-sobre-los-riesgos-para-el-empleo-508139",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Salario mínimo 2027: Cotelco respalda aumento del 6,77% y advierte sobre los riesgos para el empleo",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "OIT niega haber aconsejado un alza del 23% al salario mínimo de Colombia para 2026 en el debate",
-        "url": "https://www.portafolio.co/economia/oit-desmiente-que-haya-recomendado-un-aumento-del-23-del-salario-minimo-colombiano-para-2026-en-la-negociacion-508138",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "OIT desmiente que haya recomendado un aumento del 23% del salario mínimo colombiano para 2026 en la negociación",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Minhacienda urge al Congreso la aprobación de la Ley de Rescate por el empeoramiento fiscal",
-        "url": "https://www.portafolio.co/economia/minhacienda-presiona-al-congreso-para-aprobar-la-ley-de-rescate-ante-el-deterioro-de-las-cuentas-publicas-508136",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Minhacienda presiona al Congreso para aprobar la Ley de Rescate ante el deterioro de las cuentas públicas",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Lafaurie manifiesta su desacuerdo con el retiro de Fedegán y señala que existían otras vías",
-        "url": "https://www.portafolio.co/economia/agro/habia-muchas-maneras-de-terminar-este-capitulo-lafaurie-y-su-inconformidad-con-la-salida-de-fedegan-508133",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "'Había muchas maneras de terminar este capítulo': Lafaurie y su inconformidad con la salida de Fedegán",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Tribunal protege a adulta mayor de 72 años agredida a quien Colpensiones negó pensión conyugal",
-        "url": "https://www.portafolio.co/economia/gobierno/cambio-clave-en-las-pensiones-en-colombia-colpensiones-debera-ampliar-los-pagos-a-estas-personas-508130",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Corte respalda a mujer de 72 años víctima de violencia a quien Colpensiones le había negado la pensión de su pareja",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Reforma fiscal en Colombia: sugieren blindar salud, educación y seguridad frente a los recortes",
-        "url": "https://www.portafolio.co/economia/gobierno/ajuste-fiscal-en-colombia-proponen-proteger-salud-educacion-y-seguridad-de-los-recortes-al-gasto-508129",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Ajuste fiscal en Colombia: proponen proteger salud, educación y seguridad de los recortes al gasto",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Metro de Bogotá tiene más de 500 puestos de trabajo con sueldos que pasarían de los 10 millones de pesos",
-        "url": "https://www.portafolio.co/economia/regiones/metro-de-bogota-ofrece-mas-de-500-vacantes-laborales-con-salarios-que-podrian-superar-los-10-millones-508123",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Metro de Bogotá ofrece más de 500 vacantes laborales con salarios que podrían superar los $10 millones",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "De qué forma calcular el pago correspondiente a su liquidación laboral y el dinero que le deben entregar",
-        "url": "https://www.portafolio.co/economia/cuanto-dinero-le-deben-pagar-por-su-liquidacion-laboral-asi-puede-calcular-lo-que-le-corresponde-508122",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "¿Cuánto dinero le deben pagar por su liquidación laboral? Así puede calcular lo que le corresponde",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Polémica en la embajada de Colombia en Estados Unidos por citas en carros oficiales, obsequios y falso asesor",
-        "url": "https://www.portafolio.co/economia/gobierno/escandalo-en-la-embajada-de-colombia-en-ee-uu-citas-amorosas-carros-diplomaticos-regalos-y-un-falso-asesor-508119",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Escándalo en la embajada de Colombia en EE. UU.: citas amorosas carros diplomáticos, regalos y un falso asesor",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Impuesto al valor agregado al turismo extranjero en ley de rescate encarecería viajes y restaría competitividad",
-        "url": "https://www.portafolio.co/economia/gobierno/iva-al-turismo-receptivo-en-ley-de-rescate-podria-encarecer-viajes-a-colombia-y-restarle-competitividad-regional-508118",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "IVA al turismo receptivo en ley de rescate podría encarecer viajes a Colombia y restarle competitividad regional",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Minhacienda apura pactos con colectividades para aprobar la norma de rescate financiero",
-        "url": "https://www.portafolio.co/economia/gobierno/ministerio-de-hacienda-acelera-acuerdos-con-partidos-para-sacar-adelante-la-ley-de-rescate-economico-508090",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Ministerio de Hacienda acelera acuerdos con partidos para sacar adelante la Ley de Rescate Económico",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Fitch conserva calificación de Colombia en BB y alerta por crisis fiscal y baja expansión",
-        "url": "https://www.portafolio.co/economia/crecimiento/fitch-mantiene-la-nota-de-colombia-en-bb-pero-advierte-sobre-el-deterioro-fiscal-y-el-menor-crecimiento-economico-508089",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Fitch mantiene la nota de Colombia en BB, pero advierte sobre el deterioro fiscal y el menor crecimiento económico",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Arrestan a supuestos implicados en ataque a Abelardo De La Espriella en Pasto: detalles",
-        "url": "https://www.portafolio.co/economia/gobierno/capturan-a-presuntos-responsables-del-atentado-contra-abelardo-de-la-espriella-en-pasto-esto-es-lo-que-se-sabe-508082",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Capturan a presuntos responsables del atentado contra Abelardo De La Espriella en Pasto: esto es lo que se sabe",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Pasobras foráneas de Colombia sumaron US$ 252.902 millones a septiembre y llegaron al 46% del PIB",
-        "url": "https://www.portafolio.co/economia/gobierno/deuda-externa-de-colombia-llego-a-los-us-252-902-millones-en-septiembre-y-alcanzo-el-46-del-pib-508081",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Deuda externa de Colombia llegó a los US$ 252.902 millones en septiembre y alcanzó el 46% del PIB",
-        "capturado": "2026-12-10T23:09:28-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Ciberataque a Redsys compromete información de 500.000 tarjetas bancarias y esto es lo que se conoce",
+        "url": "https://www.portafolio.co/negocios/empresas/roban-datos-de-500-000-tarjetas-bancarias-en-ciberataque-a-redsys-esto-se-sabe-508296",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Roban datos de 500.000 tarjetas bancarias en ciberataque a Redsys: esto se sabe",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Latam tendrá 452 aeronaves en 2028 y anuncia en Wall Street una orden por 102 aviones hasta 2030",
+        "url": "https://www.portafolio.co/negocios/empresas/latam-llevara-su-flota-a-452-aviones-en-2028-y-presenta-en-wall-street-un-pedido-de-102-aeronaves-hasta-508282",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Latam llevará su flota a 452 aviones en 2028 y presenta en Wall Street un pedido de 102 aeronaves hasta 2030",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Simón Borrero responde tras una propuesta de compra en Brasil y afirma que Rappi no se vende",
+        "url": "https://www.portafolio.co/negocios/empresas/rappi-no-esta-en-venta-simon-borrero-tras-recibir-oferta-no-solicitada-en-brasil-508274",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "‘Rappi no está en venta’: Simón Borrero, tras recibir oferta no solicitada en Brasil",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Metro de Bogotá ofrece más de 500 puestos de trabajo con sueldos mayores a $10 millones",
+        "url": "https://www.portafolio.co/negocios/empresas/busca-empleo-metro-de-bogota-abre-mas-de-500-vacantes-con-salarios-que-superan-los-10-millones-508275",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "¿Busca empleo? Metro de Bogotá abre más de 500 vacantes con salarios que superan los $10 millones",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Tres mujeres de negocios en Colombia lideran el sector logístico global con una firma creada en 2023",
+        "url": "https://www.portafolio.co/negocios/empresas/tres-empresarias-colombianas-abren-camino-en-el-negocio-logistico-internacional-con-una-compania-fundada-en-508305",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Tres empresarias colombianas abren camino en el negocio logístico internacional con una compañía fundada en 2023",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Tarifas del Soat 2027 para automóviles y motocicletas: conozca cómo cambiarían el año siguiente",
+        "url": "https://www.portafolio.co/negocios/vehiculo/soat-2027-como-quedarian-las-tarifas-para-motos-y-carros-el-proximo-ano-508266",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Soat 2027: ¿Cómo quedarían las tarifas para motos y carros el próximo año?",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Directivo de Effie aconseja a directores de mercadeo respaldar sus presupuestos con cifras",
+        "url": "https://www.portafolio.co/negocios/empresas/ceo-de-effie-pide-a-los-cmo-defender-sus-presupuestos-con-resultados-508259",
+        "resumen": "",
+        "autor": "Jose caparroso",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "CEO de Effie pide a los CMO defender sus presupuestos con resultados",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Air China y Avianca unen fuerzas para ofrecer pasajes a Pekín desde Madrid, Barcelona y Londres",
+        "url": "https://www.portafolio.co/negocios/empresas/avianca-llega-por-primera-vez-a-china-vendera-vuelos-a-pekin-via-madrid-barcelona-y-londres-con-air-china-508248",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Avianca llega por primera vez a China: venderá vuelos a Pekín vía Madrid, Barcelona y Londres con Air China",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Acomoves avisa que vehículos eléctricos en Colombia podrían costar hasta 40 % menos por el IVA",
+        "url": "https://www.portafolio.co/negocios/vehiculo/carros-electricos-en-colombia-podrian-venderse-hasta-40-menos-por-aumento-del-iva-esto-advierte-acomoves-508250",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Carros eléctricos en Colombia podrían venderse hasta 40 % menos por aumento del IVA: esto advierte Acomoves",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Muebles Jamar inaugura gran local y prevé terminar 2026 con 16 % de expansión y $500.000 millones",
+        "url": "https://www.portafolio.co/negocios/comercio/muebles-jamar-que-abrio-megatienda-proyecta-cerrar-2026-con-ventas-de-500-000-millones-y-crecimiento-del-508251",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Muebles Jamar, que abrió megatienda, proyecta cerrar 2026 con ventas de $500.000 millones y crecimiento del 16 %",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Colsubsidio desvincula a empleado tras disputa con persona mayor en farmacia bogotana",
+        "url": "https://www.portafolio.co/negocios/empresas/colsubsidio-retira-a-trabajador-tras-altercado-con-adulto-mayor-en-dispensario-de-medicamentos-en-bogota-508249",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Colsubsidio retira a trabajador tras altercado con adulto mayor en dispensario de medicamentos en Bogotá",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "AstraZeneca se interesa en el mercado contra la obesidad mediante compra de más de US$10.500 millones",
+        "url": "https://www.portafolio.co/negocios/empresas/el-negocio-de-la-obesidad-seduce-a-astrazeneca-prepara-una-adquisicion-que-supera-los-us-10-500-millones-508244",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "El negocio de la obesidad seduce a AstraZeneca: prepara una adquisición que supera los US$10.500 millones",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "Rappi habría contratado a Morgan Stanley para hallar comprador para su negocio de domicilios en Brasil",
+        "url": "https://www.portafolio.co/negocios/empresas/rappi-habria-contratado-a-morgan-stanley-para-buscar-comprador-para-su-negocio-de-domicilios-en-brasil-508243",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Rappi habría contratado a Morgan Stanley para buscar comprador para su negocio de domicilios en Brasil",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
+      {
+        "titulo": "El Campín empezará la recuperación de su césped natural tras la final del fútbol colombiano",
+        "url": "https://www.portafolio.co/negocios/empresas/el-campin-iniciara-la-recuperacion-de-su-gramilla-natural-tras-la-final-del-futbol-colombiano-508233",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "El Campín iniciará la recuperación de su gramilla natural tras la final del fútbol colombiano",
+        "capturado": "2026-12-15T00:29:03-05:00"
+      },
       {
         "titulo": "Ataque informático en aerolíneas: Wizz Air advierte sobre fuga de información que salpica a Ryanair y Jet2",
         "url": "https://www.portafolio.co/negocios/empresas/ciberataque-a-aerolineas-wizz-air-alerta-por-filtracion-de-datos-que-tambien-afecta-a-ryanair-y-jet2-508221",
@@ -1065,146 +1205,6 @@
         "publicacion": "2026-12-09",
         "titulo_fuente": "Primicia: Despegar Business llega a Colombia, la plataforma con IA busca 1.000 empresas el primer año",
         "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Asocoldro solicita eliminar el artículo que anularía la distancia mínima entre farmacias nacionales",
-        "url": "https://www.portafolio.co/negocios/comercio/asocoldro-pide-retirar-articulo-que-eliminaria-la-distancia-minima-entre-droguerias-en-colombia-507998",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Asocoldro pide retirar artículo que eliminaría la distancia mínima entre droguerías en Colombia",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Tesla reduce tarifas del Model 3 y Model Y en Colombia mediante bonos de $12 y $15 millones",
-        "url": "https://www.portafolio.co/negocios/vehiculo/tesla-vuelve-a-dar-un-golpe-de-precio-en-colombia-bajan-el-model-3-y-el-model-y-con-bonos-de-12-y-15-millones-507988",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Tesla vuelve a dar un golpe de precio en Colombia: bajan el Model 3 y el Model Y con bonos de $12 y $15 millones",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Koaj destina más de $3.354 millones a una gran superficie en Bogotá y afianza su estrategia comercial",
-        "url": "https://www.portafolio.co/negocios/empresas/koaj-invierte-mas-de-3-354-millones-en-una-megatienda-en-bogota-y-fortalece-su-apuesta-por-los-grandes-formatos-507996",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Koaj invierte más de $3.354 millones en una megatienda en Bogotá y fortalece su apuesta por los grandes formatos",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Multinacional elige a Colombia como su plaza clave para el próximo lustro",
-        "url": "https://www.portafolio.co/negocios/empresas/multinacional-ficha-a-colombia-como-su-mercado-prioritario-para-los-proximos-cinco-anos-507994",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Multinacional ficha a Colombia como su mercado prioritario para los próximos cinco años",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "SIC vigila a Tigo y evaluará acatamiento de requisitos en su unión con Movistar",
-        "url": "https://www.portafolio.co/negocios/empresas/sic-ordena-inspeccion-a-tigo-y-revisara-cumplimiento-de-condiciones-de-su-integracion-con-movistar-507992",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "SIC ordena inspección a Tigo y revisará cumplimiento de condiciones de su integración con Movistar",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Compañías deben unir edades y cuidar saberes superando prejuicios",
-        "url": "https://www.portafolio.co/negocios/empresas/deben-superar-estereotipos-las-empresas-tienen-el-desafio-de-conectar-generaciones-y-preservar-el-conocimiento-507991",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Deben superar estereotipos: las empresas tienen el desafío de conectar generaciones y preservar el conocimiento",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Grupo Éxito abrirá más puestos de trabajo para servir a 4 millones de usuarios este diciembre",
-        "url": "https://www.portafolio.co/negocios/comercio/grupo-exito-generara-mas-empleos-para-atender-mas-de-4-millones-de-clientes-este-diciembre-507979",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Grupo Éxito generará más empleos para atender más de 4 millones de clientes este diciembre",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Rappi nombra COO enfocado en México e IA para retomar su acelerado crecimiento inicial",
-        "url": "https://www.portafolio.co/negocios/empresas/rappi-estrena-un-coo-que-apostara-por-mexico-y-la-ia-para-recuperar-ritmos-de-crecimiento-de-sus-etapas-tempranas-507981",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Rappi estrena un COO que apostará por México y la IA para recuperar ritmos de crecimiento de sus etapas tempranas",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Crecimiento de autos eléctricos reta pólizas: aseguradora avisa que arreglar un choque sube 76%",
-        "url": "https://www.portafolio.co/negocios/vehiculo/auge-de-carros-electricos-pone-a-prueba-los-seguros-aseguradora-advierte-que-reparar-un-siniestro-cuesta-76-mas-507972",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Auge de carros eléctricos pone a prueba los seguros: aseguradora advierte que reparar un siniestro cuesta 76% más",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Colombia se convierte en eje central para el negocio global de Essity, antes Grupo Familia",
-        "url": "https://www.portafolio.co/negocios/industrias/colombia-se-vuelve-punto-clave-para-la-operacion-internacional-de-essity-antes-grupo-familia-507974",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Colombia se vuelve punto clave para la operación internacional de Essity, antes Grupo Familia",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "El mercado de perfumería en Colombia supera los $2 billones y evoluciona entre lujo, nicho y digital",
-        "url": "https://www.portafolio.co/negocios/empresas/perfumeria-en-colombia-negocio-de-mas-de-2-billones-que-se-reinventa-entre-el-lujo-el-nicho-y-lo-digital-507478",
-        "resumen": "",
-        "autor": "Redaccion portafolio",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Perfumería en Colombia, negocio de más de $2 billones que se reinventa entre el lujo, el nicho y lo digital",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "El oro impulsa las ventas externas de Colombia y alcanzaría más de US$8.000 millones en 2026",
-        "url": "https://www.portafolio.co/negocios/comercio/el-oro-dispara-las-exportaciones-colombianas-y-podria-dejar-mas-de-us-8-000-millones-en-ventas-durante-507973",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "El oro dispara las exportaciones colombianas y podría dejar más de US$8.000 millones en ventas durante 2026",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Colombia roza US$56.000 millones en ventas externas, mas petróleo y oro impulsan el 80% del alza",
-        "url": "https://www.portafolio.co/negocios/comercio/colombia-se-acerca-a-us-56-000-millones-en-exportaciones-pero-petroleo-y-oro-explican-el-80-del-crecimiento-507970",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Colombia se acerca a US$56.000 millones en exportaciones, pero petróleo y oro explican el 80% del crecimiento",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Cartera, nómina y prima: el desafío monetario que evaluará a las firmas de Colombia en enero",
-        "url": "https://www.portafolio.co/negocios/empresas/prima-nomina-y-cartera-el-reto-financiero-que-pondra-a-prueba-a-las-empresas-colombianas-en-enero-507943",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "Prima, nómina y cartera: el reto financiero que pondrá a prueba a las empresas colombianas en enero",
-        "capturado": "2026-12-09T01:36:47-05:00"
       }
     ]
   }
