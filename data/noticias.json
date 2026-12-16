@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-16T07:50:19-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-16T16:31:17-05:00",
+  "nuevos_en_esta_corrida": 23,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Alerta de la SIC por tres juguetes navideños en Colombia que representarían peligro para menores",
+        "url": "https://www.portafolio.co/economia/gobierno/navidad-en-colombia-sic-advierte-sobre-tres-juguetes-que-podrian-poner-en-riesgo-a-los-ninos-508476",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Navidad en Colombia: SIC advierte sobre tres juguetes que podrían poner en riesgo a los niños",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Fedetranscarga señala que el diésel habría costado $5,69 billones al Fepc en vez de $48,55 billones",
+        "url": "https://www.portafolio.co/economia/con-otra-formula-el-diesel-le-habria-costado-5-69-billones-al-fepc-y-no-48-55-billones-segun-fedetranscarga-508471",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Con otra fórmula, el diésel le habría costado $5,69 billones al Fepc y no $48,55 billones, según Fedetranscarga",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Porcentaje de la prima navideña recomendado a guardar para proteger la economía personal en 2027",
+        "url": "https://www.portafolio.co/economia/prima-de-navidad-este-es-el-porcentaje-que-deberia-ahorrar-para-cuidar-sus-finanzas-en-508473",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Prima de Navidad: este es el porcentaje que debería ahorrar para cuidar sus finanzas en 2027",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Asignación de más de $49.000 millones por parte del Gobierno para 100 casas rurales en Providencia",
+        "url": "https://www.portafolio.co/economia/infraestructura/gobierno-destina-mas-de-49-000-millones-para-financiar-100-viviendas-rurales-en-providencia-508470",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Gobierno destina más de $49.000 millones para financiar 100 viviendas rurales en Providencia",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Proyección de Bancolombia para 2027 ubica el dólar en $3.400 y la tasa del Banco de la República en 11,5%",
+        "url": "https://www.portafolio.co/economia/crecimiento/dolar-a-3-400-y-tasa-del-banco-de-la-republica-en-11-5-estimacion-para-2027-de-bancolombia-508467",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Dólar a $3.400 y tasa del Banco de la República en 11,5%, estimación para 2027 de Bancolombia",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Aumento en el pago de seguridad social para independientes por alza del salario mínimo 2027",
+        "url": "https://www.portafolio.co/economia/gobierno/trabajadores-independientes-deberan-pagar-mas-508461",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Trabajadores independientes deberán pagar más a seguridad social tras aumento del salario mínimo 2027: así subió",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Exportaciones de banano en Colombia aumentan, mas afectaciones climáticas transforman la actividad en 2026",
+        "url": "https://www.portafolio.co/economia/agro/banano-colombiano-exportaciones-crecen-pero-las-perdidas-por-clima-cambian-el-rumbo-del-sector-en-508455",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Banano colombiano: exportaciones crecen, pero las pérdidas por clima cambian el rumbo del sector en 2026",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Consumo de bebidas azucaradas en Colombia subió del 63 % al 67 % pese al gravamen",
+        "url": "https://www.portafolio.co/economia/impuestos/el-impuesto-a-las-bebidas-azucaradas-no-freno-su-consumo-en-colombia-paso-del-63-al-508450",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "El impuesto a las bebidas azucaradas no frenó su consumo en Colombia: pasó del 63 % al 67 %",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Minhacienda advierte deuda y que Ley de Rescate habría perdido $27 billones sin contar con los $42 billones",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/no-tenemos-42-billones-ley-de-rescate-ya-habria-perdido-27-billones-y-minhacienda-alerta-por-la-deuda-508448",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "‘No tenemos $42 billones’: Ley de Rescate ya habría perdido $27 billones y Minhacienda alerta por la deuda",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Subsidios de desempleo de la Ley de Rescate servirían cinco años para pagar deudas de salud de las cajas",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/ley-de-rescate-subsidios-para-desempleados-se-usarian-por-cinco-anos-para-cubrir-deudas-de-salud-de-las-cajas-508444",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Ley de Rescate: subsidios para desempleados se usarían por cinco años para cubrir deudas de salud de las cajas",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Modificaciones judiciales de la Ley de Rescate implicarían un nuevo costo para demandar en Colombia",
+        "url": "https://www.portafolio.co/economia/impuestos/demandar-en-colombia-tendria-un-nuevo-costo-para-las-empresas-los-cambios-judiciales-que-propone-la-ley-de-rescate-508442",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Demandar en Colombia tendría un nuevo costo para las empresas: los cambios judiciales que propone la Ley de Rescate",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Factores y fechas clave que definirán el incremento de los cánones de arrendamiento en 2027",
+        "url": "https://www.portafolio.co/economia/subiran-los-arriendos-en-2027-conozca-que-determina-el-aumento-y-cuando-se-definira-508443",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "¿Subirán los arriendos en 2027? Conozca qué determina el aumento y cuándo se definirá",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Morgan Stanley expone sus proyecciones para el dólar en diciembre y vislumbra opciones en los tipos de interés",
+        "url": "https://www.portafolio.co/economia/finanzas/bajara-el-dolar-en-navidad-morgan-stanley-revela-que-espera-para-la-divisa-y-ve-oportunidad-en-tasas-de-interes-508435",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "¿Bajará el dólar en Navidad? Morgan Stanley revela qué espera para la divisa y ve oportunidad en tasas de interés",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Ejecutivo anuncia medida inminente sobre aranceles del 12,5 % en el intercambio comercial con Estados Unidos",
+        "url": "https://www.portafolio.co/economia/finanzas/adios-al-arancel-del-12-5-gobierno-anticipa-anuncio-clave-sobre-comercio-con-ee-uu-508434",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "¿Adiós al arancel del 12,5 %? Gobierno anticipa anuncio clave sobre comercio con EE. UU.",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Alza del salario mínimo subiría por encima de 4,4 millones de pesos la base de aportes a Colpensiones",
+        "url": "https://www.portafolio.co/economia/crecimiento/el-nuevo-salario-minimo-elevaria-a-mas-de-4-4-millones-el-umbral-de-ingresos-para-las-cotizaciones-a-colpensiones-508429",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "El nuevo salario mínimo elevaría a más de $4,4 millones el umbral de ingresos para las cotizaciones a Colpensiones",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Presupuesto de los viajes en el país se destina principalmente a comida, hospedaje y transporte por tierra",
+        "url": "https://www.portafolio.co/economia/gasto-turistico-en-colombia-alimentos-alojamiento-y-transporte-terrestre-concentran-el-presupuesto-de-los-viajes-508425",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Gasto turístico en Colombia: alimentos, alojamiento y transporte terrestre concentran el presupuesto de los viajes",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
       {
         "titulo": "Declaraciones del saliente embajador de Cuba sobre Abelardo De La Espriella y su propiedad",
         "url": "https://www.portafolio.co/economia/gobierno/les-pertenece-a-ustedes-a-mi-no-lo-que-dijo-el-embajador-de-cuba-sobre-de-la-espriella-antes-de-irse-508417",
@@ -443,169 +603,79 @@
         "publicacion": "2026-12-13",
         "titulo_fuente": "¿Busca regalos económicos para Navidad? Así puede aprovechar el madrugón de San Victorino para comprar regalos",
         "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Alcaldía de Bogotá otorga rebajas de hasta el 60% en impuestos: plazos y condiciones para aplicar",
-        "url": "https://www.portafolio.co/economia/impuestos/bogota-ofrece-descuentos-de-hasta-el-60-en-deudas-tributarias-estos-son-los-requisitos-y-el-plazo-para-acceder-508216",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Bogotá ofrece descuentos de hasta el 60% en deudas tributarias: estos son los requisitos y el plazo para acceder",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Galán confirma demoras en paradas del metro capitalino: servicio arrancaría con 14 de las 16 obras",
-        "url": "https://www.portafolio.co/economia/infraestructura/galan-admite-retrasos-en-estaciones-del-metro-de-bogota-operacion-podria-iniciar-con-solo-14-de-las-16-previstas-508214",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Galán admite retrasos en estaciones del metro de Bogotá: operación podría iniciar con solo 14 de las 16 previstas",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Álvaro Uribe plantea bajar el tributo predial nacional: impacto previsto para los dueños de bienes",
-        "url": "https://www.portafolio.co/economia/gobierno/alvaro-uribe-propone-reducir-el-impuesto-predial-en-colombia-que-cambiaria-para-los-propietarios-508213",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Álvaro Uribe propone reducir el impuesto predial en Colombia: ¿qué cambiaría para los propietarios?",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Bruce Mac Master, exlíder de la Andi, señala que norma de salvamento perdió efecto tributario",
-        "url": "https://www.portafolio.co/economia/gobierno/expresidente-de-la-andi-bruce-mac-master-advierte-que-ley-de-rescate-perdio-alcance-fiscal-508212",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Expresidente de la Andi, Bruce Mac Master, advierte que ley de rescate perdió alcance fiscal",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "María Fernanda Cabal critica al Ejecutivo por la salida de Lafaurie de Fedegán: buscan dominio total",
-        "url": "https://www.portafolio.co/economia/gobierno/maria-fernanda-cabal-cuestiona-al-gobierno-por-salida-de-lafaurie-de-fedegan-quieren-controlarlo-todo-508207",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "María Fernanda Cabal cuestiona al Gobierno por salida de Lafaurie de Fedegán: 'Quieren controlarlo todo'",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Corte Constitucional establece que padres tienen derecho a pedir trabajo remoto por cuidado de hijos",
-        "url": "https://www.portafolio.co/economia/gobierno/padres-tambien-podran-solicitar-teletrabajo-por-crianza-corte-constitucional-fija-nuevas-reglas-508205",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Padres también podrán solicitar teletrabajo por crianza: Corte Constitucional fija nuevas reglas",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Alza del salario mínimo 2027 requeriría ser de 13,24 % para subir en cien mil pesos el poder adquisitivo",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-aumento-tendria-que-ser-de-13-24-para-ganar-100-000-mas-en-poder-de-compra-de-trabajadores-508204",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Salario mínimo 2027: aumento tendría que ser de 13,24 % para ganar $100.000 más en poder de compra de trabajadores",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Falta de titulación de predios detiene la gran inversión para estimular el agro en la Altillanura",
-        "url": "https://www.portafolio.co/economia/agro/predios-informales-frenan-la-millonaria-inversion-que-busca-impulsar-el-agro-en-la-altillanura-508203",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Predios informales frenan la millonaria inversión que busca impulsar el agro en la Altillanura",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Iniciativa de rescate económico entra en fase definitiva y se votará entre el 14 y el 16 de diciembre",
-        "url": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-economico-en-recta-final-camara-y-senado-la-votan-en-plenarias-desde-el-14-de-diciembre-508202",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Ley de rescate económico, en recta final: votación está prevista para la semana del 14 al 16 de diciembre",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Retorno de Venezuela al BID habilita opciones de crédito para compañías colombianas",
-        "url": "https://www.portafolio.co/economia/venezuela-vuelve-al-bid-y-abre-oportunidades-de-financiamiento-para-empresas-colombianas-508201",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Venezuela vuelve al BID y abre oportunidades de financiamiento para empresas colombianas",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Razones del alza del costo de vida en noviembre: las causas de la inflación de 6,62%",
-        "url": "https://www.portafolio.co/economia/gobierno/por-que-la-vida-se-encarecio-en-noviembre-estos-son-los-factores-que-explicaron-la-infacion-de-6-508198",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Por qué la vida se encareció en noviembre: estos son los factores que explicaron la infación de 6,62%",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Salario mínimo 2027 se ubicaría entre $1.869.441 y 2.031.000 según las charlas",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedaria-entre-1-869-441-y-2-031-000-asi-avanzan-las-negociaciones-508194",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Salario mínimo 2027 quedaría entre $1.869.441 y 2.031.000: así avanzan las negociaciones",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Gobierno objeta la orden de arresto de la JEP contra la ministra de Minas: detalles",
-        "url": "https://www.portafolio.co/economia/gobierno/gobierno-cuestiona-orden-de-arresto-de-la-jep-contra-la-ministra-de-minas-que-paso-508193",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Gobierno cuestiona orden de arresto de la JEP contra la ministra de Minas: ¿qué pasó?",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Diciembre enciende alarmas por suplantación en Colombia: calculan 4.900 fraudes",
-        "url": "https://www.portafolio.co/economia/gobierno/diciembre-dispara-las-alertas-por-suplantacion-en-colombia-se-proyectan-4-900-intentos-de-fraude-508192",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Diciembre dispara las alertas por suplantación en Colombia: se proyectan 4.900 intentos de fraude",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Arriendos en Colombia subirían hasta 6,6 % en 2027 si la inflación cierra ahí, dice Oviedo",
-        "url": "https://www.portafolio.co/economia/gobierno/arriendos-en-colombia-subirian-hasta-6-6-en-2027-si-la-inflacion-cierra-cerca-de-esa-cifra-advierte-oviedo-508191",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Arriendos en Colombia subirían hasta 6,6 % en 2027 si la inflación cierra cerca de esa cifra, advierte Oviedo",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Deudas en Colombia: cuáles obligaciones es mejor cancelar antes de terminar 2026",
-        "url": "https://www.portafolio.co/economia/finanzas/deudas-en-colombia-estas-son-las-obligaciones-que-conviene-pagar-primero-antes-de-cerrar-508187",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Deudas en Colombia: estas son las obligaciones que conviene pagar primero antes de cerrar 2026",
-        "capturado": "2026-12-12T22:07:43-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Pei avanza en la venta de bienes y confirma propuestas formales tras la adquisición hecha a Terranum",
+        "url": "https://www.portafolio.co/negocios/ya-hemos-recibido-ofertas-en-firme-por-varios-de-nuestros-activos-pei-tras-compra-a-terranum-508459",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "‘Ya hemos recibido ofertas en firme por varios de nuestros activos’: Pei, tras compra a Terranum",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "BYD avanza en el país al adjudicarse contrato con DHL para actualizar su parque automotor de carga",
+        "url": "https://www.portafolio.co/negocios/vehiculo/byd-sigue-ganando-terreno-en-colombia-y-se-queda-con-licitacion-de-dhl-para-renovar-parte-de-su-flota-logistica-508431",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "BYD sigue ganando terreno en Colombia y se queda con licitación de DHL para renovar parte de su flota logística",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "La USO alerta sobre posible huelga general en Ecopetrol debido a supresión de cargos y cesión de áreas",
+        "url": "https://www.portafolio.co/negocios/empresas/la-uso-advierte-un-conflicto-laboral-nacional-en-ecopetrol-por-despidos-y-entrega-de-campos-petroleros-508421",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "La USO advierte un conflicto laboral nacional en Ecopetrol por despidos y entrega de campos petroleros",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Presto actualiza su identidad visual y rescata su esencia bajo la nueva gestión de Nutresa y Gilinski",
+        "url": "https://www.portafolio.co/negocios/empresas/presto-renueva-su-imagen-y-vuelve-a-sus-origenes-estos-son-sus-planes-bajo-una-nueva-etapa-con-nutresa-de-gilinski-508416",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Presto renueva su imagen y vuelve a sus orígenes: estos son sus planes bajo una nueva etapa con Nutresa de Gilinski",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Compañías fijan metas a 2027 y señalan los requerimientos nacionales para captar mayores capitales",
+        "url": "https://www.portafolio.co/negocios/empresas/empresas-trazan-sus-apuestas-para-2027-y-advierten-que-necesita-colombia-para-atraer-mas-inversion-508377",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Empresas trazan sus apuestas para 2027 y advierten qué necesita Colombia para atraer más inversión",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Soacha incrementa su infraestructura comercial y de ocio para suplir la demanda de casi 900.000 personas",
+        "url": "https://www.portafolio.co/negocios/comercio/soacha-amplia-su-oferta-de-comercio-y-entretenimiento-para-atender-las-necesidades-de-cerca-de-900-000-habitantes-508414",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Soacha amplía su oferta de comercio y entretenimiento para atender las necesidades de cerca de 900.000 habitantes",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
+      {
+        "titulo": "Tigo asegura que el servicio de internet en el país ya opera con normalidad tras falla general",
+        "url": "https://www.portafolio.co/negocios/empresas/tigo-confirma-que-ya-restablecio-el-servicio-de-internet-en-colombia-tras-caida-masiva-508401",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Tigo confirma que ya restableció el servicio de internet en Colombia tras caída masiva",
+        "capturado": "2026-12-16T16:31:17-05:00"
+      },
       {
         "titulo": "Tigo afronta nueva dificultad en el país y CRC exige razones por falla general de conectividad",
         "url": "https://www.portafolio.co/negocios/empresas/tigo-enfrenta-nuevo-problema-en-colombia-crc-pide-explicaciones-por-caida-masiva-de-internet-508400",
@@ -1135,76 +1205,6 @@
         "publicacion": "2026-12-11",
         "titulo_fuente": "La Tavola Rústica pone a Colombia entre los 50 mejores restaurantes italianos del mundo",
         "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Diez centros comerciales bogotanos destacan por sus luces de Navidad en 2026",
-        "url": "https://www.portafolio.co/negocios/comercio/los-10-centros-comerciales-con-la-mejor-iluminacion-navidena-de-bogota-en-508098",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Los 10 centros comerciales con la mejor iluminación navideña de Bogotá en 2026",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Ataques cibernéticos generan alerta global y amenazan a aeropuertos, empresas y entidades",
-        "url": "https://www.portafolio.co/negocios/empresas/ciberataques-desatan-alerta-mundial-empresas-aeropuertos-y-entidades-estan-bajo-amenaza-508099",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Ciberataques desatan alerta mundial: empresas, aeropuertos y entidades están bajo amenaza",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Catástrofes naturales en Colombia causaron US$17.470 millones en daños; 84% carecía de póliza",
-        "url": "https://www.portafolio.co/negocios/empresas/desastres-naturales-en-colombia-dejaron-perdidas-por-us-17-470-millones-84-quedo-sin-seguro-508076",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Desastres naturales en Colombia dejaron pérdidas por US$17.470 millones; 84% quedó sin seguro",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Bancos tendrán que borrar historiales en Datacrédito por nueva ley: detalles clave",
-        "url": "https://www.portafolio.co/negocios/empresas/bancos-deberan-eliminar-reportes-en-datacredito-por-nueva-ley-esto-es-lo-que-debe-saber-508075",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Bancos deberán eliminar reportes en Datacrédito por nueva ley: esto es lo que debe saber",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Farmatodo cambia su estrategia de crecimiento hacia Soacha y localidades medianas",
-        "url": "https://www.portafolio.co/negocios/comercio/farmatodo-redirecciona-el-foco-de-su-expansion-ira-a-zonas-como-soacha-y-a-ciudades-intermedias-508066",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Farmatodo redirecciona el foco de su expansión: irá a zonas como Soacha y a ciudades intermedias",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Averigüe si posee fondos en Compensar y revise su saldo de subsidios previo al vencimiento",
-        "url": "https://www.portafolio.co/negocios/empresas/tiene-dinero-en-compensar-y-no-lo-sabe-asi-puede-consultar-el-saldo-de-sus-subsidios-antes-de-que-venzan-508055",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "¿Tiene dinero en Compensar y no lo sabe? Así puede consultar el saldo de sus subsidios antes de que venzan",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Refisal impulsa la variedad de su oferta sumando jabón y bebida isotónica",
-        "url": "https://www.portafolio.co/negocios/empresas/refisal-acelera-la-diversificacion-de-su-portafolio-en-navidad-con-jabon-de-sal-marina-508052",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Refisal acelera la diversificación de su portafolio con jabón y bebida hidratante",
-        "capturado": "2026-12-10T23:09:28-05:00"
       }
     ]
   }
