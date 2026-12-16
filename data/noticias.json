@@ -1,9 +1,49 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-15T20:28:39-05:00",
-  "nuevos_en_esta_corrida": 29,
+  "actualizado": "2026-12-16T07:50:19-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Declaraciones del saliente embajador de Cuba sobre Abelardo De La Espriella y su propiedad",
+        "url": "https://www.portafolio.co/economia/gobierno/les-pertenece-a-ustedes-a-mi-no-lo-que-dijo-el-embajador-de-cuba-sobre-de-la-espriella-antes-de-irse-508417",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "“Les pertenece a ustedes, a mí no”: lo que dijo el embajador de Cuba sobre De La Espriella antes de irse",
+        "capturado": "2026-12-16T07:50:19-05:00"
+      },
+      {
+        "titulo": "El Ejecutivo cita al Congreso a sesiones extraordinarias hasta el 21 de diciembre para la Ley de Rescate Económico",
+        "url": "https://www.portafolio.co/economia/gobierno/gobierno-convoca-a-sesiones-extras-al-congreso-hasta-el-21-de-diciembre-para-debatir-la-ley-de-rescate-economico-508413",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Gobierno convoca a sesiones extras al Congreso hasta el 21 de diciembre para debatir la Ley de Rescate Económico",
+        "capturado": "2026-12-16T07:50:19-05:00"
+      },
+      {
+        "titulo": "Acciones legales ante el secuestro de información por ransomware en las empresas",
+        "url": "https://www.portafolio.co/economia/ransomware-empresarial-que-hacer-legalmente-ante-el-secuestro-de-datos-508404",
+        "resumen": "",
+        "autor": "Redaccion portafolio",
+        "subseccion": "",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Ransomware empresarial: qué hacer legalmente ante el secuestro de datos",
+        "capturado": "2026-12-16T07:50:19-05:00"
+      },
+      {
+        "titulo": "En noviembre las tarifas mayoristas norteamericanas descienden al 5,7 por ciento",
+        "url": "https://www.portafolio.co/economia/precios-mayoristas-en-ee-uu-bajan-al-5-7-en-noviembre-508402",
+        "resumen": "",
+        "autor": "Redaccion portafolio",
+        "subseccion": "",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Precios mayoristas en EE. UU. bajan al 5,7% en noviembre",
+        "capturado": "2026-12-16T07:50:19-05:00"
+      },
       {
         "titulo": "Cancillería emite severa advertencia al embajador y duda de su gestión en medio del impase con China",
         "url": "https://www.portafolio.co/economia/gobierno/continua-la-tension-entre-colombia-y-china-cancilleria-lanza-fuerte-advertencia-al-embajador-y-cuestiona-su-papel-508399",
@@ -562,46 +602,6 @@
         "subseccion": "Finanzas",
         "publicacion": "2026-12-12",
         "titulo_fuente": "Deudas en Colombia: estas son las obligaciones que conviene pagar primero antes de cerrar 2026",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Mandatario De La Espriella cederá su sueldo a hogar golpeado por sismo y con menor discapacitada",
-        "url": "https://www.portafolio.co/economia/gobierno/familia-afectada-por-el-terremoto-y-con-una-nina-con-discapacidad-recibira-el-salario-de-abelardo-de-la-espriella-508185",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Presidente De La Espriella donará su salario a Familia afectada por el terremoto y con una niña con discapacidad",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Bolsa colombiana debuta bono verde de banca multilateral: CAF emitió $51.000 millones a un lustro",
-        "url": "https://www.portafolio.co/economia/gobierno/bolsa-de-colombia-estrena-bono-verde-de-banco-multilateral-caf-coloco-cop-51-000-millones-a-5-anos-508182",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Bolsa de Colombia estrena bono verde de banco multilateral: CAF colocó $51.000 millones a 5 años",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Ofrecen más de 800 puestos laborales en Antioquia y Bogotá rumbo a la temporada decembrina",
-        "url": "https://www.portafolio.co/economia/empleo/abren-mas-de-800-oportunidades-de-trabajo-en-bogota-y-antioquia-para-la-temporada-de-fin-de-ano-508179",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Abren más de 800 oportunidades de trabajo en Bogotá y Antioquia para la temporada de fin de año",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Mintrabajo precisó que las empresas tienen la potestad de fijar vacaciones colectivas a fin de año",
-        "url": "https://www.portafolio.co/economia/el-ministerio-del-trabajo-aclaro-que-las-companias-pueden-programar-descansos-colectivos-en-diciembre-y-enero-508178",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "El Ministerio del Trabajo aclaró que las compañías pueden programar descansos colectivos en diciembre y enero",
         "capturado": "2026-12-12T22:07:43-05:00"
       }
     ],
