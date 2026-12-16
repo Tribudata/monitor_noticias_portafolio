@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-15T00:29:03-05:00",
-  "nuevos_en_esta_corrida": 30,
+  "actualizado": "2026-12-15T20:28:39-05:00",
+  "nuevos_en_esta_corrida": 29,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Cancillería emite severa advertencia al embajador y duda de su gestión en medio del impase con China",
+        "url": "https://www.portafolio.co/economia/gobierno/continua-la-tension-entre-colombia-y-china-cancilleria-lanza-fuerte-advertencia-al-embajador-y-cuestiona-su-papel-508399",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Continúa la tensión entre Colombia y China: Cancillería lanza fuerte advertencia al embajador y cuestiona su papel",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Claro recibe sanción de la SIC por encima de $2.800 millones por llamadas publicitarias y responde",
+        "url": "https://www.portafolio.co/economia/sic-multa-a-claro-con-mas-de-2-800-millones-por-usar-numeros-telefonicos-para-publicidad-que-dijo-la-compania-508397",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "SIC multa a Claro con más de $2.800 millones por usar números telefónicos para publicidad: ¿qué dijo la compañía?",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Nueva ley en Bogotá buscaría agilizar trámites por robo de teléfonos y fleteo según la propuesta",
+        "url": "https://www.portafolio.co/economia/regiones/bogota-propone-acelerar-los-procesos-por-hurto-de-celulares-y-fleteo-asi-funcionaria-la-nueva-ley-508396",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Bogotá propone acelerar los procesos por hurto de celulares y fleteo: así funcionaría la nueva ley",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Vigilancia privada de 24 horas costará más por el salario mínimo 2027 y así cambiará la tarifa",
+        "url": "https://www.portafolio.co/economia/salario-minimo-2027-encarecera-la-vigilancia-privada-asi-subira-el-precio-de-un-puesto-de-24-horas-508395",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Salario mínimo 2027 encarecerá la vigilancia privada: así subirá el precio de un puesto de 24 horas",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Tope de sueldo para recibir auxilio de transporte aumentará 18,13% en 2027",
+        "url": "https://www.portafolio.co/economia/auxilio-de-transporte-subio-a-294-254-para-2027-cuanto-debe-ganar-para-recibirlo-508394",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "El límite salarial de los trabajadores que pueden acceder al auxilio de transporte, que en 2027 subirá 18,13%",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Juan Daniel Oviedo alerta sobre el salario mínimo de 2027 y exige conocer su costo total",
+        "url": "https://www.portafolio.co/economia/gobierno/juan-daniel-oviedo-lanza-advertencia-sobre-el-salario-minimo-de-2027-pide-revelar-cuanto-costara-508393",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Juan Daniel Oviedo lanza advertencia sobre el salario mínimo de 2027: pide revelar cuánto costará",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Proyecto de ley en Colombia sobre criptomonedas quiere salvaguardar fondos de usuarios ante quiebras",
+        "url": "https://www.portafolio.co/economia/gobierno/criptomonedas-en-colombia-proyecto-de-ley-busca-proteger-el-dinero-de-usuarios-si-quiebran-las-plataformas-508391",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Criptomonedas en Colombia: proyecto de ley busca proteger el dinero de usuarios si quiebran las plataformas",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Fiscalía ratifica arresto de un quinto individuo por el atentado contra Abelardo de la Espriella",
+        "url": "https://www.portafolio.co/economia/gobierno/atentado-contra-abelardo-de-la-espriella-fiscalia-confirma-la-captura-de-una-quinta-persona-508388",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Atentado contra Abelardo de la Espriella: Fiscalía confirma la captura de una quinta persona",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Pensionados colombianos verán incremento en su mesada tras la subida del salario mínimo de 2027",
+        "url": "https://www.portafolio.co/economia/gobierno/estos-pensionados-en-colombia-tambien-recibiran-un-aumento-de-su-mesada-tras-alza-del-salario-minimo-508386",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Estos pensionados en Colombia también recibirán un aumento de su mesada tras alza del salario mínimo 2027",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Claves para seleccionar tamaño y modelo correcto al obsequiar un televisor en época navideña",
+        "url": "https://www.portafolio.co/economia/va-a-regalar-un-televisor-en-navidad-estas-son-las-claves-para-elegir-el-tamano-y-modelo-adecuado-508383",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "¿Va a regalar un televisor en Navidad? Estas son las claves para elegir el tamaño y modelo adecuado",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Iniciativa legal en Colombia sobre activos digitales pretende regular y supervisar las plataformas",
+        "url": "https://www.portafolio.co/economia/gobierno/criptomonedas-en-colombia-proyecto-de-ley-busca-poner-nuevas-reglas-y-vigilar-las-plataformas-508380",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Criptomonedas en Colombia: proyecto de ley busca poner nuevas reglas y vigilar las plataformas",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Motivos por los cuales CUT y CPC se distanciaron del incremento salarial de 2027 fijado en 10,1 %",
+        "url": "https://www.portafolio.co/economia/empleo/acuerdo-incompleto-por-que-la-cut-y-la-cpc-se-apartaron-del-aumento-del-10-1-del-salario-minimo-para-508376",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "¿Acuerdo incompleto? Por qué la CUT y la CPC se apartaron del aumento del 10,1 % del salario mínimo para 2027",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "El valor de la Vivienda de Interés Social llegará a $289 millones en 2027 debido al incremento del mínimo y suma casi $100 millones de aumento desde 2024",
+        "url": "https://www.portafolio.co/economia/gobierno/vivienda-de-interes-social-sera-de-289-millones-en-2027-tras-alza-del-minimo-subio-casi-100-millones-desde-508378",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Vivienda de Interés Social será de $289 millones en 2027 tras alza del mínimo: subió casi $100 millones desde 2024",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Gremios se pronuncian sobre el incremento salarial y afirman que el país supera el relato de la confrontación social",
+        "url": "https://www.portafolio.co/economia/gobierno/colombia-sigue-derrotando-la-narrativa-de-la-lucha-de-clases-gremios-reaccionan-a-ajuste-del-salario-minimo-508375",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "'Colombia sigue derrotando la narrativa de la lucha de clases': gremios reaccionan al ajuste del salario mínimo",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Definición del salario mínimo 2027: así fue la división de las organizaciones sindicales ante el incremento del 10,1 %",
+        "url": "https://www.portafolio.co/economia/empleo/acuerdo-para-el-salario-minimo-2027-asi-se-dividieron-las-centrales-obreras-frente-al-aumento-del-10-508373",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Acuerdo para el salario mínimo 2027: así se dividieron las centrales obreras frente al aumento del 10,1 %",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Remuneración básica de 2027 se fijó en $2.222.000 sumando el subsidio de transporte tras un alza de 10,1%",
+        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedo-en-2-222-000-con-auxilio-de-transporte-tras-aumento-de-10-508374",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Salario mínimo 2027 quedó en $2.222.000 con auxilio de transporte tras aumento de 10,1%",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
       {
         "titulo": "Juan Daniel Oviedo advierte sobre modificaciones al Soat y al diésel en la Ley de Rescate",
         "url": "https://www.portafolio.co/economia/gobierno/juan-daniel-oviedo-lanza-advertencia-por-cambios-al-soat-y-al-diesel-en-la-ley-de-rescate-508316",
@@ -443,169 +603,139 @@
         "publicacion": "2026-12-12",
         "titulo_fuente": "El Ministerio del Trabajo aclaró que las compañías pueden programar descansos colectivos en diciembre y enero",
         "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Minsalud divulga directrices recientes para preservar la salud mental infantil menor de seis años",
-        "url": "https://www.portafolio.co/economia/minsalud-anuncia-nuevos-lineamientos-para-cuidar-la-salud-mental-de-los-ninos-menores-de-seis-anos-en-colombia-508175",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Minsalud anuncia nuevos lineamientos para cuidar la salud mental de los niños menores de seis años en Colombia",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Diciembre trae aguinaldo, festejos y obsequios; enero, deudas: el desafío de evitar sobregirarse",
-        "url": "https://www.portafolio.co/economia/diciembre-llega-con-prima-regalos-y-fiestas-enero-con-las-cuentas-el-reto-de-no-endeudarse-de-mas-508174",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Diciembre llega con prima, regalos y fiestas; enero, con las cuentas: el reto de no endeudarse de más",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Gobierno establece horario y solicita apagar alumbrados navideños tres días por semana en Colombia",
-        "url": "https://www.portafolio.co/economia/gobierno/alumbrados-navidenos-en-colombia-gobierno-pide-apagarlos-tres-dias-a-la-semana-y-fija-horario-508173",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Alumbrados navideños en Colombia: Gobierno pide apagarlos tres días a la semana y fija horario",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Dólar en Colombia cayó dieciséis pesos en la semana y cerró cotizando por encima de tres mil quinientos",
-        "url": "https://www.portafolio.co/economia/finanzas/el-precio-del-dolar-en-colombia-bajo-16-durante-la-semana-y-se-ubico-por-arriba-de-los-3-508172",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "El precio del dólar en Colombia bajó $16 durante la semana y se ubicó por arriba de los $3.500",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Ministra de Educación insta a mandatarios locales: Ejecutivo asignará dos billones novecientos setenta mil millones al PAE en 2027",
-        "url": "https://www.portafolio.co/economia/gobierno-destinara-2-97-billones-al-pae-en-2027-ministra-de-educacion-hace-llamado-a-alcaldes-y-gobernadores-508171",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Gobierno destinará $2,97 billones al PAE en 2027: ministra de Educación hace llamado a alcaldes y gobernadores",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Inédita iniciativa de elevar en quince por ciento el mínimo de 2027: doce por ciento al pago y tres al fondo social",
-        "url": "https://www.portafolio.co/economia/gobierno/la-propuesta-poco-conocida-de-aumentar-15-salario-minimo-2027-12-seria-salario-y-3-iria-a-un-fondo-social-508170",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "La propuesta poco conocida de aumentar 15% salario mínimo 2027: 12% sería salario y 3% iría a un fondo social",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Cuatro meses después del sismo, el Fondo Milagro registra menos de diez contratos y noventa y cinco por ciento de gestión territorial",
-        "url": "https://www.portafolio.co/economia/gobierno/tras-cuatro-meses-el-fondo-milagro-aun-no-suma-mas-de-10-contratos-y-el-95-de-la-atencion-al-sismo-es-territorial-508091",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Tras cuatro meses del sismo, el Fondo Milagro aún no suma más de 10 contratos y el 95% de la gestión es territorial",
-        "capturado": "2026-12-12T06:20:07-05:00"
-      },
-      {
-        "titulo": "Augusto Beltrán Segrera es el nuevo presidente de Fedegán y cuenta con experiencia en comercio exterior",
-        "url": "https://www.portafolio.co/economia/agro/fedegan-tiene-nuevo-presidente-augusto-beltran-segrera-asume-el-cargo-con-trayectoria-ligada-al-comercio-exterior-508166",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Fedegán tiene nuevo presidente: Augusto Beltrán Segrera asume el cargo, con trayectoria ligada al comercio exterior",
-        "capturado": "2026-12-12T06:20:07-05:00"
-      },
-      {
-        "titulo": "Barranquilla incrementará su base tributaria por fallo judicial sobre mil treinta y seis hectáreas disputadas con Puerto Colombia",
-        "url": "https://www.portafolio.co/economia/regiones/barranquilla-podra-ampliar-base-tributaria-tras-orden-judicial-sobre-1-036-hectareas-en-disputa-con-puerto-colombia-508161",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Barranquilla podrá ampliar base tributaria tras orden judicial sobre 1.036 hectáreas en disputa con Puerto Colombia",
-        "capturado": "2026-12-12T06:20:07-05:00"
-      },
-      {
-        "titulo": "Salario mínimo 2027: el Gobierno informa progresos en la negociación y prevé un pacto para el próximo lunes",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-gobierno-anuncia-avances-en-la-negociacion-y-espera-lograr-un-acuerdo-el-proximo-lunes-508162",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Salario mínimo 2027: Gobierno anuncia avances en la negociación y espera lograr un acuerdo el próximo lunes",
-        "capturado": "2026-12-12T06:20:07-05:00"
-      },
-      {
-        "titulo": "Gran operación inmobiliaria en Colombia: Pei adquiere cinco bienes por dos billones doscientos mil millones de pesos",
-        "url": "https://www.portafolio.co/economia/crecimiento/millonario-negocio-inmobiliario-en-colombia-pei-compra-cinco-activos-por-2-2-billones-508159",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Millonario negocio inmobiliario en Colombia: Pei compra cinco activos por $2,2 billones",
-        "capturado": "2026-12-12T06:20:07-05:00"
-      },
-      {
-        "titulo": "Salario mínimo: encuentros bilaterales concluyen sin monto fijo pero con pacto para buscar un consenso",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-sin-cifra-definitiva-pero-con-acuerdo-para-alcanzar-un-consenso-terminaron-reuniones-bilaterales-508157",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Salario mínimo: sin cifra definitiva, pero con acuerdo para alcanzar un consenso terminaron reuniones bilaterales",
-        "capturado": "2026-12-12T06:20:07-05:00"
-      },
-      {
-        "titulo": "Terpel compra nuevo parque solar en Colombia para suplir a unos 23.000 hogares",
-        "url": "https://www.portafolio.co/economia/regiones/terpel-apuesta-por-la-energia-solar-en-colombia-adquiere-nuevo-parque-que-abasteceria-a-cerca-de-23-000-hogares-508156",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Terpel apuesta por la energía solar en Colombia: adquiere nuevo parque que abastecería a cerca de 23.000 hogares",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Gobierno solicita acortar alumbrados navideños para prevenir un apagón energético",
-        "url": "https://www.portafolio.co/economia/regiones/se-apagaran-los-alumbrados-navidenos-gobierno-pide-reducir-horarios-para-evitar-racionamiento-de-energia-508152",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "¿Se apagarán los alumbrados navideños? Gobierno pide reducir horarios para evitar racionamiento de energía",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Destinan más de US$145 millones a municipios con ayuda de exalumnos y académicos del MIT y Harvard",
-        "url": "https://www.portafolio.co/economia/regiones/anuncian-mas-de-us-145-millones-para-municipios-colombianos-con-apoyo-de-egresados-y-academicos-del-mit-y-harvard-508149",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Anuncian más de US$145 millones para municipios colombianos con apoyo de egresados y académicos del MIT y Harvard",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Domino’s Pizza abre un local en Cartagena al cerrar 2026 y ya completa cinco tiendas allí",
-        "url": "https://www.portafolio.co/economia/crecimiento/domino-s-pizza-cierra-2026-con-una-nueva-apertura-en-cartagena-ya-suma-cinco-tiendas-en-la-ciudad-508148",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Domino’s Pizza cierra 2026 con una nueva apertura en Cartagena: ya suma cinco tiendas en la ciudad",
-        "capturado": "2026-12-11T16:13:36-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Tigo afronta nueva dificultad en el país y CRC exige razones por falla general de conectividad",
+        "url": "https://www.portafolio.co/negocios/empresas/tigo-enfrenta-nuevo-problema-en-colombia-crc-pide-explicaciones-por-caida-masiva-de-internet-508400",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Tigo enfrenta nuevo problema en Colombia: CRC pide explicaciones por caída masiva de internet",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Nuevamente clientes de Tigo y Movistar denuncian interrupción de servicio de red en el país",
+        "url": "https://www.portafolio.co/negocios/empresas/vuelve-y-juega-usuarios-de-tigo-y-movistar-reportan-caida-de-internet-en-colombia-508392",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Vuelve y juega: usuarios de Tigo y Movistar reportan caída de internet en Colombia",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Familia Gilinski proyecta expandir Presto a más de 100 locales hacia 2027 con su plan comercial",
+        "url": "https://www.portafolio.co/negocios/empresas/los-gilinski-buscan-llevar-a-presto-a-mas-de-100-puntos-de-venta-en-2027-asi-es-su-estrategia-de-expansion-508390",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Los Gilinski buscan llevar a Presto a más de 100 puntos de venta en 2027: así es su estrategia de expansión",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Alquería suma equipo nuevo para identificar anomalías en los estándares lácteos",
+        "url": "https://www.portafolio.co/negocios/industrias/alqueria-incorpora-nueva-tecnologia-para-detectar-alteraciones-en-la-calidad-de-la-leche-508387",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Alquería incorpora nueva tecnología para detectar alteraciones en la calidad de la leche",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Empresas nacionales pasan de rivales a socios frente al crecimiento comercial de China",
+        "url": "https://www.portafolio.co/negocios/comercio/de-competidores-a-aliados-asi-se-estan-reinventando-las-empresas-colombianas-ante-el-avance-comercial-de-china-508385",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "De competidores a aliados: así se están reinventando las empresas colombianas ante el avance comercial de China",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Estaría cerca la supresión del arancel estadounidense de 12,5% para mercancías nacionales",
+        "url": "https://www.portafolio.co/negocios/comercio/se-acerca-el-fin-del-arancel-del-12-5-de-estados-unidos-para-los-productos-colombianos-508382",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "¿Se acerca el fin del arancel del 12,5% de Estados Unidos para los productos colombianos?",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Lifemiles llega a más de 16 millones de usuarios y busca nuevas alianzas comerciales",
+        "url": "https://www.portafolio.co/negocios/comercio/lifemiles-alcanza-mas-de-16-millones-de-usuarios-y-apuesta-por-nuevas-alianzas-comerciales-508361",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Lifemiles alcanza más de 16 millones de usuarios y apuesta por nuevas alianzas comerciales",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Ventas externas de Colombia a Venezuela pasan de US$1.082 millones y prevén subir en 2027",
+        "url": "https://www.portafolio.co/negocios/comercio/las-exportaciones-colombianas-a-venezuela-superan-los-us-1-082-millones-y-apuntan-a-crecer-en-508340",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Las exportaciones colombianas a Venezuela superan los US$1.082 millones y apuntan a crecer en 2027",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Por qué los colombianos prefieren comprar en D1 y Ara, 8 de cada 10 eligen estas tiendas",
+        "url": "https://www.portafolio.co/negocios/comercio/por-que-los-colombianos-prefieren-comprar-en-d1-y-ara-8-de-cada-10-eligen-estas-tiendas-508339",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "¿Por qué los colombianos prefieren comprar en D1 y Ara?, 8 de cada 10 eligen estas tiendas",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Panasonic busca duplicar la comercialización de televisores en el país",
+        "url": "https://www.portafolio.co/negocios/comercio/panasonic-quiere-duplicar-sus-ventas-de-televisores-en-colombia-508289",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Panasonic quiere duplicar sus ventas de televisores en Colombia",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Qué buscan los consumidores esta Navidad, las tendencias que están cambiando las compras",
+        "url": "https://www.portafolio.co/negocios/comercio/que-buscan-los-consumidores-esta-navidad-las-tendencias-que-estan-cambiando-las-compras-508323",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "¿Qué buscan los consumidores esta Navidad? Las tendencias que están cambiando las compras",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "Nueva EPS giró $1,81 billones a la Adres para pagar a 1.683 prestadores de salud",
+        "url": "https://www.portafolio.co/negocios/empresas/nueva-eps-puso-1-81-billones-en-ruta-ante-la-adres-para-atender-a-1-683-prestadores-de-salud-del-pais-508327",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Nueva EPS puso $1,81 billones en ruta ante la Adres para atender a 1.683 prestadores de salud del país",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
+      {
+        "titulo": "La petrolera GeoPark, de Gilinski, revela ambiciosa estrategia para 2027 enfocada en Venezuela y Argentina",
+        "url": "https://www.portafolio.co/negocios/empresas/geopark-de-gilinski-anuncia-un-plan-ambicioso-para-2027-con-sus-esfuerzos-puestos-en-venezuela-y-argentina-508318",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "GeoPark, de Gilinski, anuncia un plan ambicioso para 2027 con sus esfuerzos puestos en Venezuela y Argentina",
+        "capturado": "2026-12-15T20:28:39-05:00"
+      },
       {
         "titulo": "Ciberataque a Redsys compromete información de 500.000 tarjetas bancarias y esto es lo que se conoce",
         "url": "https://www.portafolio.co/negocios/empresas/roban-datos-de-500-000-tarjetas-bancarias-en-ciberataque-a-redsys-esto-se-sabe-508296",
@@ -1075,136 +1205,6 @@
         "publicacion": "2026-12-10",
         "titulo_fuente": "Refisal acelera la diversificación de su portafolio con jabón y bebida hidratante",
         "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "AmCham halla 152 bienes que Colombia fabricaría para suplir los pedidos de Estados Unidos",
-        "url": "https://www.portafolio.co/negocios/comercio/amcham-identifica-152-productos-que-colombia-podria-producir-para-responder-a-la-demanda-de-estados-unidos-508051",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "AmCham identifica 152 productos que Colombia podría producir para responder a la demanda de Estados Unidos",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Time designa a Dario Amodei, magnate de Claude, como Persona del Año 2026",
-        "url": "https://www.portafolio.co/negocios/empresas/dario-amodei-el-multimillonario-detras-de-claude-fue-elegido-por-time-como-la-persona-del-ano-508046",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Dario Amodei, el multimillonario detrás de Claude, fue elegido por Time como la Persona del Año 2026",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Bogotá planea capitalizar 220.000 millones de pesos convirtiendo deuda de ETB en acciones",
-        "url": "https://www.portafolio.co/negocios/empresas/el-distrito-de-bogota-abre-la-puerta-a-capitalizar-a-etb-por-hasta-220-000-millones-508045",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Bogotá busca convertir una deuda pendiente de ETB en nuevas acciones: planes para capitalizar $220.000 millones",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Exlíder de Lulo Bank y socio farmacéutico estrenan Curaplan para medicinas baratas por suscripción",
-        "url": "https://www.portafolio.co/negocios/empresas/exceo-de-lulo-bank-y-un-empresario-farmaceutico-lanzan-curaplan-con-suscripciones-a-medicamentos-a-bajo-costo-508040",
-        "resumen": "",
-        "autor": "Jose caparroso",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "ExCEO de Lulo Bank y un empresario farmacéutico lanzan Curaplan, con suscripciones a medicamentos a bajo costo",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Gastos navideños encajarían deudas mensuales de hasta 527.000 pesos a colombianos",
-        "url": "https://www.portafolio.co/negocios/comercio/compras-navidenas-dejarian-a-los-colombianos-endeudados-con-cuotas-de-hasta-527-000-al-mes-508042",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Compras navideñas dejarían a los colombianos endeudados con cuotas de hasta $527.000 al mes",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Alianzas comerciales elevan facturación hasta 40 por ciento en Colombia según NIQ",
-        "url": "https://www.portafolio.co/negocios/empresas/colaboracion-entre-marcas-impulsa-ventas-hasta-40-en-colombia-niq-508037",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Colaboración entre marcas impulsa ventas hasta 40% en Colombia: NIQ",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Nestlé admite hackeo y piratas informáticos piden 80 millones de dólares para callar datos",
-        "url": "https://www.portafolio.co/negocios/empresas/nestle-confirma-ciberataque-hackers-exigen-us-80-millones-a-cambio-de-no-divulgar-informacion-confidencial-508035",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Nestlé confirma ciberataque: hackers exigen US$80 millones a cambio de no divulgar información confidencial",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "El bienestar femenino implica un billón de dólares y los recursos financieros aún no se adaptan",
-        "url": "https://www.portafolio.co/negocios/empresas/salud-de-las-mujeres-representa-una-oportunidad-de-un-us-1-billon-pero-la-inversion-todavia-no-responde-al-reto-508029",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "Salud de las mujeres representa una oportunidad de un US$1 billón, pero la inversión todavía no responde al reto",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "Buscamos que Bogotá sea nuestro centro neurálgico de crecimiento regional en LATAM afirma DyCare",
-        "url": "https://www.portafolio.co/negocios/empresas/queremos-convertir-a-bogota-en-nuestro-hub-estrategico-de-expansion-en-latinoamerica-dycare-508024",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-10",
-        "titulo_fuente": "‘Queremos convertir a Bogotá en nuestro hub estratégico de expansión en Latinoamérica’: DyCare",
-        "capturado": "2026-12-10T23:09:28-05:00"
-      },
-      {
-        "titulo": "General Motors ya revela el nuevo Chevrolet JOY EV",
-        "url": "https://www.portafolio.co/negocios/vehiculo/general-motors-anuncia-desde-ya-el-nuevo-chevrolet-joy-ev-508017",
-        "resumen": "",
-        "autor": "Cesar caballero reinoso",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "General Motors anuncia desde ya el nuevo Chevrolet JOY EV",
-        "capturado": "2026-12-10T05:38:01-05:00"
-      },
-      {
-        "titulo": "SIC inicia inspección tras quejas por aumentos de hasta 88% en tarifas de Tigo y Movistar",
-        "url": "https://www.portafolio.co/negocios/comercio/usuarios-denuncian-alzas-de-hasta-88-en-planes-de-tigo-y-movistar-la-sic-ordena-inspeccion-508008",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Usuarios denuncian alzas de hasta 88% en planes de Tigo y Movistar: la SIC ordena inspección",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Smart Fit llega a 2.259 sedes e ingresos por US$450 millones, impulsando su crecimiento regional",
-        "url": "https://www.portafolio.co/negocios/empresas/smart-fit-acelera-su-expansion-en-america-latina-alcanza-ingresos-de-us-450-millones-y-llega-a-2-259-gimnasios-508007",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Smart Fit acelera su expansión en América Latina: alcanza ingresos de US$450 millones y llega a 2.259 gimnasios",
-        "capturado": "2026-12-09T17:06:13-05:00"
-      },
-      {
-        "titulo": "Despegar Business aterriza en Colombia y prevé sumar 1.000 empresas impulsada por inteligencia artificial",
-        "url": "https://www.portafolio.co/negocios/empresas/primicia-despegar-business-llega-a-colombia-la-plataforma-con-ia-busca-1-000-empresas-el-primer-ano-507989",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Primicia: Despegar Business llega a Colombia, la plataforma con IA busca 1.000 empresas el primer año",
-        "capturado": "2026-12-09T17:06:13-05:00"
       }
     ]
   }
