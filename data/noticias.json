@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-16T21:02:55-05:00",
-  "nuevos_en_esta_corrida": 10,
+  "actualizado": "2026-12-17T03:43:18-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Cali quiere captar capitales para su obra: estos son los planes y ventajas",
+        "url": "https://www.portafolio.co/economia/regiones/cali-busca-atraer-inversionistas-para-su-reconstruccion-estos-son-los-proyectos-y-beneficios-508488",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Cali busca atraer inversionistas para su reconstrucción: estos son los proyectos y beneficios",
+        "capturado": "2026-12-17T03:43:18-05:00"
+      },
+      {
+        "titulo": "Anif advierte sobre norma de la Ley de Rescate que dejaría captar fondos sin control",
+        "url": "https://www.portafolio.co/economia/gobierno/anif-alerta-por-articulo-de-la-ley-de-rescate-que-permitiria-captar-dinero-sin-vigilancia-508487",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Anif alerta por artículo de la Ley de Rescate que permitiría captar dinero sin vigilancia",
+        "capturado": "2026-12-17T03:43:18-05:00"
+      },
+      {
+        "titulo": "Claro, Tigo y Movistar suman sanciones de la SIC por más de $37.500 millones en 2026",
+        "url": "https://www.portafolio.co/economia/gobierno/claro-tigo-y-movistar-acumulan-multas-de-la-sic-por-mas-de-37-500-millones-en-508486",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Claro, Tigo y Movistar acumulan multas de la SIC por más de $37.500 millones en 2026",
+        "capturado": "2026-12-17T03:43:18-05:00"
+      },
       {
         "titulo": "Pacto comercial entre Colombia y EE. UU. contempla cero aranceles para el agro",
         "url": "https://www.portafolio.co/economia/acuerdo-comercial-entre-colombia-y-ee-uu-anuncian-arancel-cero-para-productos-agricolas-508485",
@@ -573,39 +603,29 @@
         "publicacion": "2026-12-14",
         "titulo_fuente": "De La Espriella buscaría tumbar reforma al servicio de aseo que dejó el Gobierno Petro: estos son los cambios",
         "capturado": "2026-12-15T00:29:03-05:00"
-      },
-      {
-        "titulo": "Destacan al Auditorio León de Greiff de Bogotá como uno de los auditorios globales más destacados",
-        "url": "https://www.portafolio.co/economia/crecimiento/orgullo-colombiano-el-auditorio-leon-de-greiff-de-bogota-esta-entre-las-mejores-salas-de-conciertos-del-mundo-508287",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-14",
-        "titulo_fuente": "Orgullo colombiano: el Auditorio León de Greiff, de Bogotá, está entre las mejores salas de conciertos del mundo",
-        "capturado": "2026-12-15T00:29:03-05:00"
-      },
-      {
-        "titulo": "Interés oculto: un entorno distinto en la concertación del salario mínimo 2027",
-        "url": "https://www.portafolio.co/economia/gobierno/interes-oculto-un-ambiente-diferente-en-la-negociacion-del-salario-minimo-508230",
-        "resumen": "",
-        "autor": "Redaccion portafolio",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Interés oculto: un ambiente diferente en la negociación del salario mínimo 2027",
-        "capturado": "2026-12-14T03:08:06-05:00"
-      },
-      {
-        "titulo": "Colombia obtuvo cinco aeronaves Black Hawk de EE. UU. gratis, afirmó De La Espriella",
-        "url": "https://www.portafolio.co/economia/gobierno/colombia-recibio-cinco-helicopteros-black-hawk-de-ee-uu-sin-asumir-costo-de-adquisicion-aseguro-de-la-espriella-508224",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Colombia recibió cinco helicópteros Black Hawk de EE. UU. sin asumir costo de adquisición, aseguró De La Espriella",
-        "capturado": "2026-12-14T03:08:06-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Este año salieron del país 25.384 Renault Kwid con destino internacional",
+        "url": "https://www.portafolio.co/negocios/vehiculo/colombia-exporto-25-384-renault-kwid-este-ano-508500",
+        "resumen": "",
+        "autor": "Cesar giraldo",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Colombia exportó 25.384 Renault Kwid este año",
+        "capturado": "2026-12-17T03:43:18-05:00"
+      },
+      {
+        "titulo": "La vagoneta Mazda CX-5 representa el nuevo atractivo del fabricante japonés",
+        "url": "https://www.portafolio.co/negocios/vehiculo/suv-mazda-cx-5-la-nueva-seduccion-de-la-marca-nipona-508499",
+        "resumen": "",
+        "autor": "Cesar giraldo",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "SUV Mazda CX-5 la nueva seducción de la marca nipona",
+        "capturado": "2026-12-17T03:43:18-05:00"
+      },
       {
         "titulo": "Ecopetrol reduce un 33% sus vicepresidencias y modifica su esquema organizacional",
         "url": "https://www.portafolio.co/negocios/empresas/ecopetrol-recorta-33-sus-vicepresidencias-y-anuncia-cambios-en-su-estructura-organizacional-508484",
@@ -1184,26 +1204,6 @@
         "subseccion": "Inversion",
         "publicacion": "2026-12-11",
         "titulo_fuente": "¿Puede la vivienda convertirse en una nueva pensión? El debate que abre la longevidad en Colombia",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Jueza ratifica libertad para empresarios del caso Lili Pink por imprecisiones probatorias",
-        "url": "https://www.portafolio.co/negocios/empresas/caso-lili-pink-jueza-confirma-que-empresarios-seguiran-en-libertad-por-falta-de-precision-en-las-pruebas-508124",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Caso Lili Pink: jueza confirma que empresarios seguirán en libertad por falta de precisión en las pruebas",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Jorge Mario Velásquez, exjefe de Grupo Argos, se integra al directorio de PazdelRío",
-        "url": "https://www.portafolio.co/negocios/empresas/expresidente-de-grupo-argos-jorge-mario-velasquez-llega-a-la-junta-directiva-de-pazdelrio-508120",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Expresidente de Grupo Argos, Jorge Mario Velásquez, llega a la junta directiva de PazdelRío",
         "capturado": "2026-12-11T16:13:36-05:00"
       }
     ]
