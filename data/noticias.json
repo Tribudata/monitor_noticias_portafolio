@@ -1,9 +1,49 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-17T15:18:13-05:00",
-  "nuevos_en_esta_corrida": 22,
+  "actualizado": "2026-12-17T18:46:20-05:00",
+  "nuevos_en_esta_corrida": 10,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Moody’s modifica a negativa la perspectiva de Colombia y pone en riesgo su grado de inversión",
+        "url": "https://www.portafolio.co/economia/moody-s-cambia-a-negativa-la-perspectiva-de-colombia-y-pone-en-riesgo-su-grado-de-inversion-508568",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Moody’s cambia a negativa la perspectiva de Colombia y pone en riesgo su grado de inversión",
+        "capturado": "2026-12-17T18:46:20-05:00"
+      },
+      {
+        "titulo": "Caída es una palabra muy suave para lo que ocurrió con el Icetex: rector de La Sabana",
+        "url": "https://www.portafolio.co/economia/caida-es-una-palabra-muy-suave-para-lo-que-ocurrio-con-el-icetex-rector-de-la-sabana-sobre-el-credito-educativo-508546",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "‘Caída es una palabra muy suave para lo que ocurrió con el Icetex’: rector de La Sabana sobre el crédito educativo",
+        "capturado": "2026-12-17T18:46:20-05:00"
+      },
+      {
+        "titulo": "Visa anuncia nuevo gerente general para Colombia: Gustavo Turquia asumirá el cargo en 2027",
+        "url": "https://www.portafolio.co/economia/visa-designa-a-gustavo-turquia-como-nuevo-gerente-general-para-colombia-508563",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Visa anuncia nuevo gerente general para Colombia: Gustavo Turquia asumirá el cargo en 2027",
+        "capturado": "2026-12-17T18:46:20-05:00"
+      },
+      {
+        "titulo": "El mar no es problema, el problema es que no lo sabemos administrar: director general marítimo",
+        "url": "https://www.portafolio.co/economia/gobierno/el-mar-no-es-problema-el-problema-es-que-no-lo-sabemos-administrar-director-general-maritimo-de-colombia-508545",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "‘El mar no es problema, el problema es que no lo sabemos administrar’: director general marítimo de Colombia",
+        "capturado": "2026-12-17T18:46:20-05:00"
+      },
       {
         "titulo": "Salario mínimo de 2027 sumará 222.000 pesos extra a empleados: tres consejos para optimizar su dinero",
         "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-traera-222-000-pesos-adicionales-a-trabajadores-tres-recomendaciones-para-mejorar-las-finanzas-508558",
@@ -563,49 +603,69 @@
         "publicacion": "2026-12-15",
         "titulo_fuente": "Ransomware empresarial: qué hacer legalmente ante el secuestro de datos",
         "capturado": "2026-12-16T07:50:19-05:00"
-      },
-      {
-        "titulo": "En noviembre las tarifas mayoristas norteamericanas descienden al 5,7 por ciento",
-        "url": "https://www.portafolio.co/economia/precios-mayoristas-en-ee-uu-bajan-al-5-7-en-noviembre-508402",
-        "resumen": "",
-        "autor": "Redaccion portafolio",
-        "subseccion": "",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Precios mayoristas en EE. UU. bajan al 5,7% en noviembre",
-        "capturado": "2026-12-16T07:50:19-05:00"
-      },
-      {
-        "titulo": "Cancillería emite severa advertencia al embajador y duda de su gestión en medio del impase con China",
-        "url": "https://www.portafolio.co/economia/gobierno/continua-la-tension-entre-colombia-y-china-cancilleria-lanza-fuerte-advertencia-al-embajador-y-cuestiona-su-papel-508399",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Continúa la tensión entre Colombia y China: Cancillería lanza fuerte advertencia al embajador y cuestiona su papel",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Claro recibe sanción de la SIC por encima de $2.800 millones por llamadas publicitarias y responde",
-        "url": "https://www.portafolio.co/economia/sic-multa-a-claro-con-mas-de-2-800-millones-por-usar-numeros-telefonicos-para-publicidad-que-dijo-la-compania-508397",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "SIC multa a Claro con más de $2.800 millones por usar números telefónicos para publicidad: ¿qué dijo la compañía?",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Nueva ley en Bogotá buscaría agilizar trámites por robo de teléfonos y fleteo según la propuesta",
-        "url": "https://www.portafolio.co/economia/regiones/bogota-propone-acelerar-los-procesos-por-hurto-de-celulares-y-fleteo-asi-funcionaria-la-nueva-ley-508396",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Bogotá propone acelerar los procesos por hurto de celulares y fleteo: así funcionaría la nueva ley",
-        "capturado": "2026-12-15T20:28:39-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Amazon asegura haber aplicado acciones ante sus retrasos logísticos en Colombia",
+        "url": "https://www.portafolio.co/negocios/empresas/amazon-afirma-que-ya-tomo-medidas-frente-a-sus-demoras-en-colombia-508569",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Amazon afirma que ya tomó medidas frente a sus demoras en Colombia",
+        "capturado": "2026-12-17T18:46:20-05:00"
+      },
+      {
+        "titulo": "Midea proyecta en Colombia una expansión superior al 50% para 2027 y el arribo de Teka",
+        "url": "https://www.portafolio.co/negocios/comercio/en-2027-midea-planea-en-colombia-crecer-mas-del-50-y-traer-su-marca-premium-teka-de-electrodomesticos-508278",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "En 2027, Midea planea en Colombia crecer más del 50% y traer su marca premium Teka de electrodomésticos",
+        "capturado": "2026-12-17T18:46:20-05:00"
+      },
+      {
+        "titulo": "El 30,4 % de los puestos en juntas directivas de Cámaras de Comercio serán de mujeres",
+        "url": "https://www.portafolio.co/negocios/empresas/mujeres-ocuparan-el-30-4-de-los-cargos-en-juntas-directivas-de-las-camaras-de-comercio-508524",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Mujeres ocuparán el 30,4 % de los cargos en juntas directivas de las Cámaras de Comercio",
+        "capturado": "2026-12-17T18:46:20-05:00"
+      },
+      {
+        "titulo": "Moderna salta en bolsa por positivos datos de su vacuna contra el cáncer junto a Merck",
+        "url": "https://www.portafolio.co/negocios/empresas/accion-de-moderna-se-dispara-en-la-bolsa-tras-resultados-alentadores-de-su-vacuna-contra-el-cancer-con-merck-508562",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Acción de Moderna se dispara en la bolsa, tras resultados alentadores de su vacuna contra el cáncer, con Merck",
+        "capturado": "2026-12-17T18:46:20-05:00"
+      },
+      {
+        "titulo": "Nvidia asciende 10% en Wall Street en medio de controversia por sus procesadores de IA",
+        "url": "https://www.portafolio.co/negocios/empresas/nvidia-sube-10-en-wall-street-en-medio-de-polemica-por-sus-chips-de-inteligencia-artificial-508560",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Nvidia sube 10% en Wall Street en medio de polémica por sus chips de inteligencia artificial",
+        "capturado": "2026-12-17T18:46:20-05:00"
+      },
+      {
+        "titulo": "La CRC indicó que clientes de Tigo perjudicados por la falla de red recibirán compensación",
+        "url": "https://www.portafolio.co/negocios/empresas/usuarios-de-tigo-afectados-por-la-caida-de-la-senal-seran-recompensados-por-la-compania-explico-la-crc-508559",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Usuarios de Tigo afectados por la caída de la señal serán recompensados por la compañía, explicó la CRC",
+        "capturado": "2026-12-17T18:46:20-05:00"
+      },
       {
         "titulo": "Parmalat entregará mil obsequios navideños a menores de sectores vulnerables colombianos",
         "url": "https://www.portafolio.co/negocios/empresas/parmalat-llevara-1-000-regalos-de-navidad-a-ninos-de-comunidades-vulnerables-en-colombia-508556",
@@ -1145,66 +1205,6 @@
         "publicacion": "2026-12-14",
         "titulo_fuente": "Carros eléctricos en Colombia podrían venderse hasta 40 % menos por aumento del IVA: esto advierte Acomoves",
         "capturado": "2026-12-15T00:29:03-05:00"
-      },
-      {
-        "titulo": "Muebles Jamar inaugura gran local y prevé terminar 2026 con 16 % de expansión y $500.000 millones",
-        "url": "https://www.portafolio.co/negocios/comercio/muebles-jamar-que-abrio-megatienda-proyecta-cerrar-2026-con-ventas-de-500-000-millones-y-crecimiento-del-508251",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-14",
-        "titulo_fuente": "Muebles Jamar, que abrió megatienda, proyecta cerrar 2026 con ventas de $500.000 millones y crecimiento del 16 %",
-        "capturado": "2026-12-15T00:29:03-05:00"
-      },
-      {
-        "titulo": "Colsubsidio desvincula a empleado tras disputa con persona mayor en farmacia bogotana",
-        "url": "https://www.portafolio.co/negocios/empresas/colsubsidio-retira-a-trabajador-tras-altercado-con-adulto-mayor-en-dispensario-de-medicamentos-en-bogota-508249",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-14",
-        "titulo_fuente": "Colsubsidio retira a trabajador tras altercado con adulto mayor en dispensario de medicamentos en Bogotá",
-        "capturado": "2026-12-15T00:29:03-05:00"
-      },
-      {
-        "titulo": "AstraZeneca se interesa en el mercado contra la obesidad mediante compra de más de US$10.500 millones",
-        "url": "https://www.portafolio.co/negocios/empresas/el-negocio-de-la-obesidad-seduce-a-astrazeneca-prepara-una-adquisicion-que-supera-los-us-10-500-millones-508244",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-14",
-        "titulo_fuente": "El negocio de la obesidad seduce a AstraZeneca: prepara una adquisición que supera los US$10.500 millones",
-        "capturado": "2026-12-15T00:29:03-05:00"
-      },
-      {
-        "titulo": "Rappi habría contratado a Morgan Stanley para hallar comprador para su negocio de domicilios en Brasil",
-        "url": "https://www.portafolio.co/negocios/empresas/rappi-habria-contratado-a-morgan-stanley-para-buscar-comprador-para-su-negocio-de-domicilios-en-brasil-508243",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-14",
-        "titulo_fuente": "Rappi habría contratado a Morgan Stanley para buscar comprador para su negocio de domicilios en Brasil",
-        "capturado": "2026-12-15T00:29:03-05:00"
-      },
-      {
-        "titulo": "El Campín empezará la recuperación de su césped natural tras la final del fútbol colombiano",
-        "url": "https://www.portafolio.co/negocios/empresas/el-campin-iniciara-la-recuperacion-de-su-gramilla-natural-tras-la-final-del-futbol-colombiano-508233",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-14",
-        "titulo_fuente": "El Campín iniciará la recuperación de su gramilla natural tras la final del fútbol colombiano",
-        "capturado": "2026-12-15T00:29:03-05:00"
-      },
-      {
-        "titulo": "Ataque informático en aerolíneas: Wizz Air advierte sobre fuga de información que salpica a Ryanair y Jet2",
-        "url": "https://www.portafolio.co/negocios/empresas/ciberataque-a-aerolineas-wizz-air-alerta-por-filtracion-de-datos-que-tambien-afecta-a-ryanair-y-jet2-508221",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Ciberataque a aerolíneas: Wizz Air alerta por filtración de datos que también afecta a Ryanair y Jet2",
-        "capturado": "2026-12-14T03:08:06-05:00"
       }
     ]
   }
