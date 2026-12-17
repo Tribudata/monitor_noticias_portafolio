@@ -1,9 +1,149 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-17T10:38:03-05:00",
-  "nuevos_en_esta_corrida": 25,
+  "actualizado": "2026-12-17T15:18:13-05:00",
+  "nuevos_en_esta_corrida": 22,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Salario mínimo de 2027 sumará 222.000 pesos extra a empleados: tres consejos para optimizar su dinero",
+        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-traera-222-000-pesos-adicionales-a-trabajadores-tres-recomendaciones-para-mejorar-las-finanzas-508558",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Salario mínimo 2027 traerá 222.000 pesos adicionales a trabajadores: tres recomendaciones para mejorar las finanzas",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Fonpet habilitaría proyectos en capitales: iniciativa para otorgar mayor presupuesto a alcaldías",
+        "url": "https://www.portafolio.co/economia/regiones/fonpet-podria-financiar-obras-en-ciudades-capitales-la-propuesta-que-busca-darles-mas-recursos-a-las-alcaldias-508557",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Fonpet podría financiar obras en ciudades capitales: la propuesta que busca darles más recursos a las alcaldías",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Bogotá registra más de 100.000 puestos y 304.000 millones de pesos para empresas mediante su plan",
+        "url": "https://www.portafolio.co/economia/empleo/bogota-reporta-mas-de-100-000-empleos-conseguidos-y-304-mil-millones-para-negocios-con-su-estrategia-laboral-508555",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Bogotá reporta más de 100.000 empleos conseguidos y $304 mil millones para negocios con su estrategia laboral",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Congreso concede poderes por medio año al mandatario para unificar y eliminar entidades estatales",
+        "url": "https://www.portafolio.co/economia/gobierno/congreso-otorga-facultades-de-seis-meses-al-presidente-para-fusionar-y-suprimir-entidades-publicas-como-funciona-508552",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Congreso otorga facultades de seis meses al Presidente para fusionar y suprimir entidades públicas ¿Cómo funciona?",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Alza de 10,1% en el mínimo no sería el peor impacto empresarial: estos rubros crecerían más",
+        "url": "https://www.portafolio.co/economia/empleo/aumento-del-10-1-en-el-salario-minimo-no-seria-el-mayor-golpe-para-las-empresas-estos-costos-subirian-mas-508549",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Aumento del 10,1 % en el salario mínimo no sería el mayor golpe para las empresas: estos costos subirían más",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "El salario mínimo aumentó 10,1%: vincular a un empleado en Colombia superaría los 3 millones",
+        "url": "https://www.portafolio.co/economia/el-salario-minimo-subio-10-1-contratar-a-un-trabajador-en-colombia-podria-costar-mas-de-3-millones-508548",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "El salario mínimo subió 10,1%: contratar a un trabajador en Colombia podría costar más de $3 millones",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Hacienda avisa de posibles modificaciones al presupuesto de 2027 en Colombia por Ley de Rescate",
+        "url": "https://www.portafolio.co/economia/ley-de-rescate-hacienda-advierte-que-podria-necesitar-nuevos-ajustes-presupuestales-durante-2027-en-colombia-508547",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Ley de Rescate: Hacienda advierte que podría necesitar nuevos ajustes presupuestales durante 2027 en Colombia",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Fondo Milagro bajaría 75 % su personal, de 260 a 64 empleados, con ahorro de $57.000 millones",
+        "url": "https://www.portafolio.co/economia/gobierno/fondo-milagro-recortaria-el-75-de-su-planta-pasaria-de-260-a-64-funcionarios-y-ahorraria-57-000-millones-508543",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Fondo Milagro recortaría el 75 % de su planta: pasaría de 260 a 64 funcionarios y ahorraría $57.000 millones",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Minhacienda señala que al finalizar el día de hoy se aprobaría la Ley de Rescate",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/asi-avanza-la-ley-de-rescate-este-17-de-diciembre-ayer-eliminaron-13-articulos-incluyendo-de-soat-y-combustibles-508539",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Así avanza hoy la Ley de Rescate: 'Creo que al final de esta jornada tendremos una ley', dice Minhacienda",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Estrategia de Minagricultura y Asocebú para modificar la genética ganadera colombiana",
+        "url": "https://www.portafolio.co/economia/agro/asi-es-el-plan-de-minagricultura-y-asocebu-para-transformar-la-genetica-de-los-hatos-ganaderos-del-pais-508542",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Así es el plan de Minagricultura y Asocebú para transformar la genética de los hatos ganaderos del país",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Avión chárter accidentado en Florida operaba sin caja negra y con advertencia de tormentas",
+        "url": "https://www.portafolio.co/economia/el-vuelo-charter-que-dejo-nueve-muertos-en-florida-volaba-sin-grabadora-de-datos-de-vuelo-y-con-alerta-de-tormentas-508521",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "El vuelo chárter que dejó nueve muertos en Florida volaba sin grabadora de datos de vuelo y con alerta de tormentas",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Bajan decesos por desnutrición infantil en Colombia, pero siguen alertas sobre menores de cinco años",
+        "url": "https://www.portafolio.co/economia/regiones/desnutricion-infantil-en-colombia-caen-las-muertes-pero-persisten-alertas-por-situacion-de-menores-de-cinco-anos-508537",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Desnutrición infantil en Colombia: caen las muertes, pero persisten alertas por situación de menores de cinco años",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Colombia Mayor hará doble pago previo a Navidad para 2,8 millones de adultos mayores",
+        "url": "https://www.portafolio.co/economia/gobierno/colombia-mayor-tendra-pago-doble-antes-de-navidad-2-8-millones-de-adultos-mayores-recibiran-el-giro-508535",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Colombia Mayor tendrá pago doble antes de Navidad: 2,8 millones de adultos mayores recibirán el giro",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Banca grande sugiere plan para que 1,5 millones de endeudados recuperen crédito y dejen el gota a gota",
+        "url": "https://www.portafolio.co/economia/gobierno/sector-bancario-propone-ruta-para-que-1-5-millones-de-deudores-vuelvan-al-credito-y-se-alejen-del-gota-a-gota-508536",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Grandes bancos proponen ruta para que 1,5 millones de deudores vuelvan al crédito y se alejen del gota a gota",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
       {
         "titulo": "Proyecciones de crecimiento, inversión y costo de vida definirán el panorama económico de Colombia en 2027",
         "url": "https://www.portafolio.co/economia/crecimiento/economia-colombiana-en-2027-cifras-que-marcaran-el-rumbo-del-crecimiento-inversion-y-costo-de-vida-508529",
@@ -463,149 +603,89 @@
         "publicacion": "2026-12-15",
         "titulo_fuente": "Bogotá propone acelerar los procesos por hurto de celulares y fleteo: así funcionaría la nueva ley",
         "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Vigilancia privada de 24 horas costará más por el salario mínimo 2027 y así cambiará la tarifa",
-        "url": "https://www.portafolio.co/economia/salario-minimo-2027-encarecera-la-vigilancia-privada-asi-subira-el-precio-de-un-puesto-de-24-horas-508395",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Salario mínimo 2027 encarecerá la vigilancia privada: así subirá el precio de un puesto de 24 horas",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Tope de sueldo para recibir auxilio de transporte aumentará 18,13% en 2027",
-        "url": "https://www.portafolio.co/economia/auxilio-de-transporte-subio-a-294-254-para-2027-cuanto-debe-ganar-para-recibirlo-508394",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "El límite salarial de los trabajadores que pueden acceder al auxilio de transporte, que en 2027 subirá 18,13%",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Juan Daniel Oviedo alerta sobre el salario mínimo de 2027 y exige conocer su costo total",
-        "url": "https://www.portafolio.co/economia/gobierno/juan-daniel-oviedo-lanza-advertencia-sobre-el-salario-minimo-de-2027-pide-revelar-cuanto-costara-508393",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Juan Daniel Oviedo lanza advertencia sobre el salario mínimo de 2027: pide revelar cuánto costará",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Proyecto de ley en Colombia sobre criptomonedas quiere salvaguardar fondos de usuarios ante quiebras",
-        "url": "https://www.portafolio.co/economia/gobierno/criptomonedas-en-colombia-proyecto-de-ley-busca-proteger-el-dinero-de-usuarios-si-quiebran-las-plataformas-508391",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Criptomonedas en Colombia: proyecto de ley busca proteger el dinero de usuarios si quiebran las plataformas",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Fiscalía ratifica arresto de un quinto individuo por el atentado contra Abelardo de la Espriella",
-        "url": "https://www.portafolio.co/economia/gobierno/atentado-contra-abelardo-de-la-espriella-fiscalia-confirma-la-captura-de-una-quinta-persona-508388",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Atentado contra Abelardo de la Espriella: Fiscalía confirma la captura de una quinta persona",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Pensionados colombianos verán incremento en su mesada tras la subida del salario mínimo de 2027",
-        "url": "https://www.portafolio.co/economia/gobierno/estos-pensionados-en-colombia-tambien-recibiran-un-aumento-de-su-mesada-tras-alza-del-salario-minimo-508386",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Estos pensionados en Colombia también recibirán un aumento de su mesada tras alza del salario mínimo 2027",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Claves para seleccionar tamaño y modelo correcto al obsequiar un televisor en época navideña",
-        "url": "https://www.portafolio.co/economia/va-a-regalar-un-televisor-en-navidad-estas-son-las-claves-para-elegir-el-tamano-y-modelo-adecuado-508383",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "¿Va a regalar un televisor en Navidad? Estas son las claves para elegir el tamaño y modelo adecuado",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Iniciativa legal en Colombia sobre activos digitales pretende regular y supervisar las plataformas",
-        "url": "https://www.portafolio.co/economia/gobierno/criptomonedas-en-colombia-proyecto-de-ley-busca-poner-nuevas-reglas-y-vigilar-las-plataformas-508380",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Criptomonedas en Colombia: proyecto de ley busca poner nuevas reglas y vigilar las plataformas",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Motivos por los cuales CUT y CPC se distanciaron del incremento salarial de 2027 fijado en 10,1 %",
-        "url": "https://www.portafolio.co/economia/empleo/acuerdo-incompleto-por-que-la-cut-y-la-cpc-se-apartaron-del-aumento-del-10-1-del-salario-minimo-para-508376",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "¿Acuerdo incompleto? Por qué la CUT y la CPC se apartaron del aumento del 10,1 % del salario mínimo para 2027",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "El valor de la Vivienda de Interés Social llegará a $289 millones en 2027 debido al incremento del mínimo y suma casi $100 millones de aumento desde 2024",
-        "url": "https://www.portafolio.co/economia/gobierno/vivienda-de-interes-social-sera-de-289-millones-en-2027-tras-alza-del-minimo-subio-casi-100-millones-desde-508378",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Vivienda de Interés Social será de $289 millones en 2027 tras alza del mínimo: subió casi $100 millones desde 2024",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Gremios se pronuncian sobre el incremento salarial y afirman que el país supera el relato de la confrontación social",
-        "url": "https://www.portafolio.co/economia/gobierno/colombia-sigue-derrotando-la-narrativa-de-la-lucha-de-clases-gremios-reaccionan-a-ajuste-del-salario-minimo-508375",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "'Colombia sigue derrotando la narrativa de la lucha de clases': gremios reaccionan al ajuste del salario mínimo",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Definición del salario mínimo 2027: así fue la división de las organizaciones sindicales ante el incremento del 10,1 %",
-        "url": "https://www.portafolio.co/economia/empleo/acuerdo-para-el-salario-minimo-2027-asi-se-dividieron-las-centrales-obreras-frente-al-aumento-del-10-508373",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Acuerdo para el salario mínimo 2027: así se dividieron las centrales obreras frente al aumento del 10,1 %",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Remuneración básica de 2027 se fijó en $2.222.000 sumando el subsidio de transporte tras un alza de 10,1%",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedo-en-2-222-000-con-auxilio-de-transporte-tras-aumento-de-10-508374",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Salario mínimo 2027 quedó en $2.222.000 con auxilio de transporte tras aumento de 10,1%",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Juan Daniel Oviedo advierte sobre modificaciones al Soat y al diésel en la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/gobierno/juan-daniel-oviedo-lanza-advertencia-por-cambios-al-soat-y-al-diesel-en-la-ley-de-rescate-508316",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-14",
-        "titulo_fuente": "Juan Daniel Oviedo lanza advertencia por cambios al Soat y al diésel en la Ley de Rescate",
-        "capturado": "2026-12-15T00:29:03-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Parmalat entregará mil obsequios navideños a menores de sectores vulnerables colombianos",
+        "url": "https://www.portafolio.co/negocios/empresas/parmalat-llevara-1-000-regalos-de-navidad-a-ninos-de-comunidades-vulnerables-en-colombia-508556",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Parmalat llevará 1.000 regalos de Navidad a niños de comunidades vulnerables en Colombia",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "El campo teme excesivas concesiones de Colombia a EE. UU. en el reciente tratado comercial",
+        "url": "https://www.portafolio.co/negocios/comercio/colombia-esta-cediendo-demasiado-a-ee-uu-lo-que-preocupa-al-campo-por-el-nuevo-acuerdo-comercial-508550",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "¿Colombia está cediendo demasiado a EE. UU.? Lo que preocupa al campo por el nuevo acuerdo comercial",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Wärtsilä avisa que plantas térmicas no operarían en 2030 y solicita extender los plazos",
+        "url": "https://www.portafolio.co/negocios/empresas/waertsilae-advierte-que-las-nuevas-termicas-no-alcanzarian-a-entrar-en-operacion-en-2030-y-pide-ampliar-los-plazos-508541",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Wärtsilä advierte que las nuevas térmicas no alcanzarían a entrar en operación en 2030 y pide ampliar los plazos",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Seis revistas científicas colombianas logran mejor desempeño global: antes eran tres",
+        "url": "https://www.portafolio.co/negocios/estas-son-las-6-revistas-cientificas-de-colombia-con-el-mejor-desempeno-internacional-eran-3-hace-un-ano-508518",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Estas son las 6 revistas científicas de Colombia con el mejor desempeño internacional: eran 3 hace un año",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Hogares de Colombia aumentan su consumo de marcas propias y artículos prémium",
+        "url": "https://www.portafolio.co/negocios/empresas/marcas-propias-y-productos-premium-ganan-terreno-en-el-consumo-de-los-hogares-colombianos-508359",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Marcas propias y productos prémium ganan terreno en el consumo de los hogares colombianos",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "KFC destina más de 4.500 millones a su primer restaurante Autopollo en Cali",
+        "url": "https://www.portafolio.co/negocios/comercio/kfc-invierte-mas-de-4-500-millones-en-cali-para-abrir-su-primer-restaurante-autopollo-en-colombia-508534",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "KFC invierte más de $4.500 millones en Cali para abrir su primer restaurante Autopollo en Colombia",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "El sector de videojuegos alcanza US$282.000 millones y enfrenta dificultades para monetizar",
+        "url": "https://www.portafolio.co/negocios/industrias/industria-de-los-videojuegos-mueve-us-282-000-millones-pero-crece-el-problema-para-convertir-el-juego-en-ingresos-508528",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Industria de los videojuegos mueve US$282.000 millones, pero crece el problema para convertir el juego en ingresos",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
+      {
+        "titulo": "Escasa demanda, costos elevados y crédito costoso: los obstáculos para empresas colombianas en 2027",
+        "url": "https://www.portafolio.co/negocios/empresas/baja-demanda-altos-costos-y-credito-caro-las-barreras-que-enfrentaran-las-empresas-colombianas-durante-508533",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Baja demanda, altos costos y crédito caro: las barreras que enfrentarán las empresas colombianas durante 2027",
+        "capturado": "2026-12-17T15:18:13-05:00"
+      },
       {
         "titulo": "Consumo navideño en Colombia: sobre 120.000 pedidos de buñuelos en diciembre",
         "url": "https://www.portafolio.co/negocios/comercio/mas-de-120-000-pedidos-de-bunuelos-en-diciembre-asi-se-mueve-el-consumo-navideno-en-colombia-508532",
@@ -1125,86 +1205,6 @@
         "publicacion": "2026-12-13",
         "titulo_fuente": "Ciberataque a aerolíneas: Wizz Air alerta por filtración de datos que también afecta a Ryanair y Jet2",
         "capturado": "2026-12-14T03:08:06-05:00"
-      },
-      {
-        "titulo": "Perspectivas de inversión en Colombia hacia 2027 presentan un balance mayormente favorable",
-        "url": "https://www.portafolio.co/negocios/inversion/inversion-en-colombia-para-2027-mas-vientos-a-favor-que-en-contra-508141",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Inversion",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Inversión en Colombia para 2027: más vientos a favor que en contra",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Desafíos para el ingreso de carne colombiana a un mercado estadounidense de US$12.500 millones",
-        "url": "https://www.portafolio.co/negocios/comercio/carne-colombiana-busca-conquistar-estados-unidos-los-retos-para-entrar-a-un-mercado-de-us-12-500-millones-508163",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Carne colombiana busca conquistar Estados Unidos: los retos para entrar a un mercado de US$12.500 millones",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Arancel antidumping a llantas chinas elevaría costos del transporte de carga y duplicaría precios",
-        "url": "https://www.portafolio.co/negocios/comercio/medida-antidumping-a-las-llantas-chinas-podria-duplicar-precios-y-encarecer-el-transporte-de-carga-en-colombia-508145",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Medida antidumping a las llantas chinas podría duplicar precios y encarecer el transporte de carga en Colombia",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "CoreX Holding planea invertir hasta US$5.000 millones en logística, energía y puertos",
-        "url": "https://www.portafolio.co/negocios/comercio/corex-holding-anuncia-inversiones-de-hasta-us-5-000-millones-para-proyectos-portuarios-energia-y-logistica-508211",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "CoreX Holding anuncia inversiones de hasta US$5.000 millones para proyectos portuarios, energía y logística",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Archies arranca una nueva fase y alista su crecimiento hacia otras ciudades colombianas",
-        "url": "https://www.portafolio.co/negocios/empresas/la-cadena-archies-inicia-una-nueva-etapa-y-prepara-su-expansion-a-nuevas-ciudades-de-colombia-508158",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "La cadena Archies inicia una nueva etapa y prepara su expansión a nuevas ciudades de Colombia",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Inversión récord de 1,64 billones en Medellín supera la densidad empresarial de Bogotá",
-        "url": "https://www.portafolio.co/negocios/inversion/medellin-rompe-record-de-inversion-con-1-64-billones-y-supera-a-bogota-en-densidad-empresarial-508197",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Inversion",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Medellín rompe récord de inversión con $1,64 billones y supera a Bogotá en densidad empresarial",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Nuevos dueños para Café Oma: conozca a los empresarios que asumen el mando",
-        "url": "https://www.portafolio.co/negocios/empresas/cafe-oma-cambia-de-duenos-quienes-son-los-empresarios-que-toman-el-control-del-negocio-508196",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Café Oma cambia de dueños: ¿quiénes son los empresarios que toman el control del negocio?",
-        "capturado": "2026-12-12T22:07:43-05:00"
-      },
-      {
-        "titulo": "Consumo en Colombia impulsado por novenas navideñas: preparación de los hogares",
-        "url": "https://www.portafolio.co/negocios/empresas/las-novenas-de-navidad-mueven-el-consumo-en-colombia-asi-se-preparan-los-hogares-para-las-celebraciones-508188",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-12",
-        "titulo_fuente": "Las novenas de Navidad mueven el consumo en Colombia: así se preparan los hogares para las celebraciones",
-        "capturado": "2026-12-12T22:07:43-05:00"
       }
     ]
   }
