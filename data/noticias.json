@@ -1,9 +1,69 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-16T16:31:17-05:00",
-  "nuevos_en_esta_corrida": 23,
+  "actualizado": "2026-12-16T21:02:55-05:00",
+  "nuevos_en_esta_corrida": 10,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Pacto comercial entre Colombia y EE. UU. contempla cero aranceles para el agro",
+        "url": "https://www.portafolio.co/economia/acuerdo-comercial-entre-colombia-y-ee-uu-anuncian-arancel-cero-para-productos-agricolas-508485",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Acuerdo comercial entre Colombia y EE. UU.: anuncian arancel cero para productos agrícolas",
+        "capturado": "2026-12-16T21:02:55-05:00"
+      },
+      {
+        "titulo": "Arancel cero y tasas del 10%: los compromisos de Colombia en el pacto comercial con EE. UU.",
+        "url": "https://www.portafolio.co/economia/gobierno/arancel-cero-y-tarifas-del-10-los-compromisos-que-adquiere-colombia-con-el-acuerdo-comercial-con-ee-uu-508481",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Arancel cero y tarifas del 10%: los compromisos que adquiere Colombia con el acuerdo comercial con EE. UU.",
+        "capturado": "2026-12-16T21:02:55-05:00"
+      },
+      {
+        "titulo": "Fin del arancel del 12,5 %: De la Espriella informa pacto comercial entre Colombia y EE. UU.",
+        "url": "https://www.portafolio.co/economia/gobierno/adios-al-arancel-del-12-5-de-la-espriella-anuncia-acuerdo-comercial-entre-colombia-y-estados-unidos-508480",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Adiós al arancel del 12,5 %: De la Espriella anuncia acuerdo comercial entre Colombia y Estados Unidos",
+        "capturado": "2026-12-16T21:02:55-05:00"
+      },
+      {
+        "titulo": "Pasquines advierten que deuda colombiana tocaría el 91,2% del PIB en 2030 sin reforma",
+        "url": "https://www.portafolio.co/economia/deuda-de-colombia-podria-llegar-al-91-2-del-pib-en-2030-si-no-se-hace-un-ajuste-fiscal-segun-expertos-508478",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Deuda de Colombia podría llegar al 91,2% del PIB en 2030 si no se hace un ajuste fiscal, según expertos",
+        "capturado": "2026-12-16T21:02:55-05:00"
+      },
+      {
+        "titulo": "Gabriela Tafur y la Tadeo Lozano se unen para que alumnos generen ingresos con miniseries",
+        "url": "https://www.portafolio.co/economia/gabriela-tafur-se-alia-con-la-universidad-jorge-tadeo-lozano-para-que-estudiantes-ganen-dinero-con-sus-miniseries-508477",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Gabriela Tafur se alía con la Universidad Jorge Tadeo Lozano para que estudiantes ganen dinero con sus miniseries",
+        "capturado": "2026-12-16T21:02:55-05:00"
+      },
+      {
+        "titulo": "Nueva advertencia: el Gobierno carece de fondos para cubrir los pagos de deuda",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/nuevo-campanazo-de-alerta-nacion-no-cuenta-con-recursos-suficientes-para-responder-por-los-vencimientos-de-deuda-508448",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Nuevo campanazo de alerta: Nación no cuenta con recursos suficientes para responder por los vencimientos de deuda",
+        "capturado": "2026-12-16T21:02:55-05:00"
+      },
       {
         "titulo": "Alerta de la SIC por tres juguetes navideños en Colombia que representarían peligro para menores",
         "url": "https://www.portafolio.co/economia/gobierno/navidad-en-colombia-sic-advierte-sobre-tres-juguetes-que-podrian-poner-en-riesgo-a-los-ninos-508476",
@@ -543,69 +603,49 @@
         "publicacion": "2026-12-13",
         "titulo_fuente": "Colombia recibió cinco helicópteros Black Hawk de EE. UU. sin asumir costo de adquisición, aseguró De La Espriella",
         "capturado": "2026-12-14T03:08:06-05:00"
-      },
-      {
-        "titulo": "Datos financieros del duelo definitivo entre Santa Fe y Bucaramanga por el título local",
-        "url": "https://www.portafolio.co/economia/santa-fe-vs-bucaramanga-las-cifras-economicas-detras-de-la-final-del-futbol-colombiano-508220",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Santa Fe vs. Bucaramanga: las cifras económicas detrás de la final del fútbol colombiano",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Debate sobre la ponencia de la reforma tributaria y dudas en torno a sus ingresos",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria-tensiones-alrededor-de-la-ponencia-mientras-crece-incertidumbre-sobre-su-recaudo-508135",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Reforma tributaria: tensiones alrededor de la ponencia, mientras crece incertidumbre sobre su recaudo",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate frena el gasto público, mas el presupuesto deja brecha del 13,2 del PIB",
-        "url": "https://www.portafolio.co/economia/ley-de-rescate-busca-frenar-el-gasto-estatal-pero-el-presupuesto-mantiene-una-brecha-de-13-2-puntos-del-pib-508101",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Ley de Rescate busca frenar el gasto estatal, pero el presupuesto mantiene una brecha de 13,2 puntos del PIB",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Misiva de De la Espriella remece la política y señala a Petro y Cepeda por ataque en Pasto",
-        "url": "https://www.portafolio.co/economia/gobierno/carta-de-de-la-espriella-sacude-la-politica-acusa-a-petro-y-cepeda-de-instigar-el-atentado-en-su-contra-en-pasto-508218",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Carta de De la Espriella sacude la política: acusa a Petro y Cepeda de instigar el atentado en su contra en Pasto",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Zonas Andina y Pacífica reúnen los montos más altos de microcrédito en el país",
-        "url": "https://www.portafolio.co/economia/regiones/regiones-andina-y-pacifica-concentran-los-mayores-saldos-de-microcredito-en-colombia-508168",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "Regiones Andina y Pacífica concentran los mayores saldos de microcrédito en Colombia",
-        "capturado": "2026-12-13T13:13:04-05:00"
-      },
-      {
-        "titulo": "Opciones baratas de navidad: compre obsequios aprovechando el madrugón en San Victorino",
-        "url": "https://www.portafolio.co/economia/regiones/busca-regalos-economicos-para-navidad-asi-puede-aprovechar-el-madrugon-de-san-victorino-para-comprar-regalos-508217",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-13",
-        "titulo_fuente": "¿Busca regalos económicos para Navidad? Así puede aprovechar el madrugón de San Victorino para comprar regalos",
-        "capturado": "2026-12-13T13:13:04-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Ecopetrol reduce un 33% sus vicepresidencias y modifica su esquema organizacional",
+        "url": "https://www.portafolio.co/negocios/empresas/ecopetrol-recorta-33-sus-vicepresidencias-y-anuncia-cambios-en-su-estructura-organizacional-508484",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Ecopetrol recorta 33% sus vicepresidencias y anuncia cambios en su estructura organizacional",
+        "capturado": "2026-12-16T21:02:55-05:00"
+      },
+      {
+        "titulo": "Ecopetrol apunta a Vaca Muerta: las estrategias para reactivar su expansión",
+        "url": "https://www.portafolio.co/negocios/inversion/ecopetrol-pone-la-mira-en-vaca-muerta-estas-son-las-apuestas-con-las-que-quiere-recuperar-su-crecimiento-508483",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Inversion",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Ecopetrol pone la mira en Vaca Muerta: estas son las apuestas con las que quiere recuperar su crecimiento",
+        "capturado": "2026-12-16T21:02:55-05:00"
+      },
+      {
+        "titulo": "Gremios opinan sobre el fin de aranceles estadounidenses: Asocolflores aplaude la medida",
+        "url": "https://www.portafolio.co/negocios/comercio/gremios-reaccionan-a-eliminacion-de-aranceles-de-ee-uu-asocolflores-celebra-la-decision-508482",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Gremios reaccionan a eliminación de aranceles de EE. UU.: Asocolflores celebra la decisión",
+        "capturado": "2026-12-16T21:02:55-05:00"
+      },
+      {
+        "titulo": "Supersociedades inicia reorganización de Espumados por pasivos de $62.860 millones",
+        "url": "https://www.portafolio.co/negocios/empresas/supersociedades-abre-proceso-de-reorganizacion-para-espumados-reporto-deudas-por-62-860-millones-508479",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Supersociedades abre proceso de reorganización para Espumados: reportó deudas por $62.860 millones",
+        "capturado": "2026-12-16T21:02:55-05:00"
+      },
       {
         "titulo": "Pei avanza en la venta de bienes y confirma propuestas formales tras la adquisición hecha a Terranum",
         "url": "https://www.portafolio.co/negocios/ya-hemos-recibido-ofertas-en-firme-por-varios-de-nuestros-activos-pei-tras-compra-a-terranum-508459",
@@ -1164,46 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-11",
         "titulo_fuente": "Expresidente de Grupo Argos, Jorge Mario Velásquez, llega a la junta directiva de PazdelRío",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Sperry arriba al mercado nacional de la mano de Coltenis para ampliar su distribución",
-        "url": "https://www.portafolio.co/negocios/comercio/la-marca-sperry-entra-al-mercado-colombiano-con-coltenis-y-busca-expandir-su-red-de-distribucion-508121",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "La marca Sperry entra al mercado colombiano con Coltenis y busca expandir su red de distribución",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Bogotá y Cundinamarca festejan Navidad con caravanas y más de 2300 comercios unidos",
-        "url": "https://www.portafolio.co/negocios/comercio/bogota-y-cundinamarca-celebran-la-navidad-con-caravanas-y-mas-de-2-300-comercios-participantes-508109",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Bogotá y Cundinamarca celebran la Navidad con caravanas y más de 2.300 comercios participantes",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "Elon Musk advierte acerca de la crisis de deuda en centros de datos de IA afectando a Meta",
-        "url": "https://www.portafolio.co/negocios/empresas/ni-siquiera-meta-esta-a-salvo-elon-musk-advierte-sobre-la-crisis-de-deuda-de-los-centros-de-datos-de-ia-508112",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "Ni siquiera Meta está a salvo: Elon Musk advierte sobre la crisis de deuda de los centros de datos de IA",
-        "capturado": "2026-12-11T16:13:36-05:00"
-      },
-      {
-        "titulo": "La Tavola Rústica ubica a Colombia dentro de los 50 mejores restaurantes italianos globales",
-        "url": "https://www.portafolio.co/negocios/empresas/la-tavola-rustica-pone-a-colombia-entre-los-50-mejores-restaurantes-italianos-del-mundo-508106",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-11",
-        "titulo_fuente": "La Tavola Rústica pone a Colombia entre los 50 mejores restaurantes italianos del mundo",
         "capturado": "2026-12-11T16:13:36-05:00"
       }
     ]
