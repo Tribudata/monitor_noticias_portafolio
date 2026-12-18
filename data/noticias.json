@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-17T18:46:20-05:00",
-  "nuevos_en_esta_corrida": 10,
+  "actualizado": "2026-12-17T23:02:16-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Cámara de Representantes registra más de 322.000 ciberataques en apenas seis horas",
+        "url": "https://www.portafolio.co/economia/gobierno/camara-de-representantes-reporta-mas-de-322-000-ciberataques-en-solo-seis-horas-508574",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Cámara de Representantes reporta más de 322.000 ciberataques en solo seis horas",
+        "capturado": "2026-12-17T23:02:16-05:00"
+      },
+      {
+        "titulo": "Senado supera a la Cámara y avala casi el 80% de los artículos de la Ley de Rescate Fiscal",
+        "url": "https://www.portafolio.co/economia/gobierno/senado-le-toma-ventaja-a-la-camara-y-aprueba-cerca-del-80-de-los-articulos-de-la-ley-de-rescate-fiscal-508573",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-17",
+        "titulo_fuente": "Senado le toma ventaja a la Cámara y aprueba cerca del 80% de los artículos de la Ley de Rescate Fiscal",
+        "capturado": "2026-12-17T23:02:16-05:00"
+      },
       {
         "titulo": "Moody’s modifica a negativa la perspectiva de Colombia y pone en riesgo su grado de inversión",
         "url": "https://www.portafolio.co/economia/moody-s-cambia-a-negativa-la-perspectiva-de-colombia-y-pone-en-riesgo-su-grado-de-inversion-508568",
@@ -582,26 +602,6 @@
         "subseccion": "Gobierno",
         "publicacion": "2026-12-16",
         "titulo_fuente": "“Les pertenece a ustedes, a mí no”: lo que dijo el embajador de Cuba sobre De La Espriella antes de irse",
-        "capturado": "2026-12-16T07:50:19-05:00"
-      },
-      {
-        "titulo": "El Ejecutivo cita al Congreso a sesiones extraordinarias hasta el 21 de diciembre para la Ley de Rescate Económico",
-        "url": "https://www.portafolio.co/economia/gobierno/gobierno-convoca-a-sesiones-extras-al-congreso-hasta-el-21-de-diciembre-para-debatir-la-ley-de-rescate-economico-508413",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Gobierno convoca a sesiones extras al Congreso hasta el 21 de diciembre para debatir la Ley de Rescate Económico",
-        "capturado": "2026-12-16T07:50:19-05:00"
-      },
-      {
-        "titulo": "Acciones legales ante el secuestro de información por ransomware en las empresas",
-        "url": "https://www.portafolio.co/economia/ransomware-empresarial-que-hacer-legalmente-ante-el-secuestro-de-datos-508404",
-        "resumen": "",
-        "autor": "Redaccion portafolio",
-        "subseccion": "",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Ransomware empresarial: qué hacer legalmente ante el secuestro de datos",
         "capturado": "2026-12-16T07:50:19-05:00"
       }
     ],
