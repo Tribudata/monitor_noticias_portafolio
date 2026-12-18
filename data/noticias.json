@@ -1,9 +1,89 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-18T11:36:48-05:00",
-  "nuevos_en_esta_corrida": 23,
+  "actualizado": "2026-12-18T15:56:41-05:00",
+  "nuevos_en_esta_corrida": 9,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Confecámaras alerta que reducción de tarifas pondría en riesgo la operación de 34 cámaras de comercio",
+        "url": "https://www.portafolio.co/economia/confecamaras-advierte-que-34-camaras-de-comercio-podrian-dejar-de-operar-por-recorte-de-tarifas-508622",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "Confecámaras advierte que 34 cámaras de comercio podrían dejar de operar por recorte de tarifas",
+        "capturado": "2026-12-18T15:56:41-05:00"
+      },
+      {
+        "titulo": "Informe de Wingo para 2026: siete de cada diez nuevas rutas unen regiones con el exterior sin pasar por Bogotá",
+        "url": "https://www.portafolio.co/economia/balance-de-wingo-en-2026-siete-de-sus-diez-rutas-nuevas-conectan-regiones-con-otros-destinos-sin-escala-en-bogota-508615",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "Balance de Wingo en 2026: siete de sus diez rutas nuevas conectan regiones con otros destinos sin escala en Bogotá",
+        "capturado": "2026-12-18T15:56:41-05:00"
+      },
+      {
+        "titulo": "Pasos para afiliarse desde 11000 pesos al mes si es independiente y carece de caja de compensación",
+        "url": "https://www.portafolio.co/economia/es-independiente-y-no-tiene-caja-de-compensacion-asi-puede-afiliarse-desde-11-000-mensuales-508619",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "¿Es independiente y no tiene caja de compensación? así puede afiliarse desde $11.000 mensuales",
+        "capturado": "2026-12-18T15:56:41-05:00"
+      },
+      {
+        "titulo": "Logrará Colombia las metas fijadas sobre el rumbo económico para el año 2027",
+        "url": "https://www.portafolio.co/economia/crecimiento/colombia-cumplira-las-metas-sobre-el-rumbo-economico-en-508618",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "¿Colombia cumplirá las metas sobre el rumbo económico en 2027?",
+        "capturado": "2026-12-18T15:56:41-05:00"
+      },
+      {
+        "titulo": "Oviedo respondió a demanda del Dane por 584,6 millones de pesos afirmando que atenderán cada requerimiento",
+        "url": "https://www.portafolio.co/economia/gobierno/oviedo-reacciono-a-demanda-del-dane-que-busca-recuperar-584-6-millones-atenderemos-cada-requerimiento-508617",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "Oviedo reaccionó a demanda del Dane que busca recuperar $584,6 millones: 'Atenderemos cada requerimiento'",
+        "capturado": "2026-12-18T15:56:41-05:00"
+      },
+      {
+        "titulo": "Tasa de interés del Banco de la República aumentó a 12,50% en la última reunión del año",
+        "url": "https://www.portafolio.co/economia/crecimiento/banco-de-la-republica-subio-a-12-50-la-tasa-de-interes-en-su-ultima-reunion-del-ano-508616",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "Banco de la República subió a 12,50% la tasa de interés en su última reunión del año",
+        "capturado": "2026-12-18T15:56:41-05:00"
+      },
+      {
+        "titulo": "Resultados del reciente encuentro anual del Banco de la República acerca de los tipos de interés",
+        "url": "https://www.portafolio.co/economia/crecimiento/conclusiones-de-la-ultima-reunion-del-ano-del-banco-de-la-republica-sobre-tasas-de-interes-508613",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "Conclusiones de la última reunión del año del Banco de la República sobre tasas de interés",
+        "capturado": "2026-12-18T15:56:41-05:00"
+      },
+      {
+        "titulo": "Arroz y pollo: las acciones que informa la administración frente a las modificaciones con EE. UU.",
+        "url": "https://www.portafolio.co/economia/agro/arroz-y-pollo-las-medidas-que-anuncia-el-gobierno-ante-los-cambios-comerciales-con-estados-unidos-508610",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "Arroz y pollo: las medidas que anuncia el Gobierno ante los cambios comerciales con Estados Unidos",
+        "capturado": "2026-12-18T15:56:41-05:00"
+      },
       {
         "titulo": "Parlamento baja IVA a servicios tecnológicos al 5% y conserva exclusión para colegios y universidades",
         "url": "https://www.portafolio.co/economia/congreso-reduce-el-iva-a-servicios-tecnologicos-del-19-al-5-y-mantiene-exclusion-para-instituciones-educativas-508607",
@@ -523,89 +603,19 @@
         "publicacion": "2026-12-16",
         "titulo_fuente": "Arancel cero y tarifas del 10%: los compromisos que adquiere Colombia con el acuerdo comercial con EE. UU.",
         "capturado": "2026-12-16T21:02:55-05:00"
-      },
-      {
-        "titulo": "Fin del arancel del 12,5 %: De la Espriella informa pacto comercial entre Colombia y EE. UU.",
-        "url": "https://www.portafolio.co/economia/gobierno/adios-al-arancel-del-12-5-de-la-espriella-anuncia-acuerdo-comercial-entre-colombia-y-estados-unidos-508480",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Adiós al arancel del 12,5 %: De la Espriella anuncia acuerdo comercial entre Colombia y Estados Unidos",
-        "capturado": "2026-12-16T21:02:55-05:00"
-      },
-      {
-        "titulo": "Pasquines advierten que deuda colombiana tocaría el 91,2% del PIB en 2030 sin reforma",
-        "url": "https://www.portafolio.co/economia/deuda-de-colombia-podria-llegar-al-91-2-del-pib-en-2030-si-no-se-hace-un-ajuste-fiscal-segun-expertos-508478",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Deuda de Colombia podría llegar al 91,2% del PIB en 2030 si no se hace un ajuste fiscal, según expertos",
-        "capturado": "2026-12-16T21:02:55-05:00"
-      },
-      {
-        "titulo": "Gabriela Tafur y la Tadeo Lozano se unen para que alumnos generen ingresos con miniseries",
-        "url": "https://www.portafolio.co/economia/gabriela-tafur-se-alia-con-la-universidad-jorge-tadeo-lozano-para-que-estudiantes-ganen-dinero-con-sus-miniseries-508477",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Gabriela Tafur se alía con la Universidad Jorge Tadeo Lozano para que estudiantes ganen dinero con sus miniseries",
-        "capturado": "2026-12-16T21:02:55-05:00"
-      },
-      {
-        "titulo": "Nueva advertencia: el Gobierno carece de fondos para cubrir los pagos de deuda",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/nuevo-campanazo-de-alerta-nacion-no-cuenta-con-recursos-suficientes-para-responder-por-los-vencimientos-de-deuda-508448",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Nuevo campanazo de alerta: Nación no cuenta con recursos suficientes para responder por los vencimientos de deuda",
-        "capturado": "2026-12-16T21:02:55-05:00"
-      },
-      {
-        "titulo": "Alerta de la SIC por tres juguetes navideños en Colombia que representarían peligro para menores",
-        "url": "https://www.portafolio.co/economia/gobierno/navidad-en-colombia-sic-advierte-sobre-tres-juguetes-que-podrian-poner-en-riesgo-a-los-ninos-508476",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Navidad en Colombia: SIC advierte sobre tres juguetes que podrían poner en riesgo a los niños",
-        "capturado": "2026-12-16T16:31:17-05:00"
-      },
-      {
-        "titulo": "Fedetranscarga señala que el diésel habría costado $5,69 billones al Fepc en vez de $48,55 billones",
-        "url": "https://www.portafolio.co/economia/con-otra-formula-el-diesel-le-habria-costado-5-69-billones-al-fepc-y-no-48-55-billones-segun-fedetranscarga-508471",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Con otra fórmula, el diésel le habría costado $5,69 billones al Fepc y no $48,55 billones, según Fedetranscarga",
-        "capturado": "2026-12-16T16:31:17-05:00"
-      },
-      {
-        "titulo": "Porcentaje de la prima navideña recomendado a guardar para proteger la economía personal en 2027",
-        "url": "https://www.portafolio.co/economia/prima-de-navidad-este-es-el-porcentaje-que-deberia-ahorrar-para-cuidar-sus-finanzas-en-508473",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Prima de Navidad: este es el porcentaje que debería ahorrar para cuidar sus finanzas en 2027",
-        "capturado": "2026-12-16T16:31:17-05:00"
-      },
-      {
-        "titulo": "Asignación de más de $49.000 millones por parte del Gobierno para 100 casas rurales en Providencia",
-        "url": "https://www.portafolio.co/economia/infraestructura/gobierno-destina-mas-de-49-000-millones-para-financiar-100-viviendas-rurales-en-providencia-508470",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Gobierno destina más de $49.000 millones para financiar 100 viviendas rurales en Providencia",
-        "capturado": "2026-12-16T16:31:17-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "El comercio se la juega toda en Navidad y los compradores muestran disposición para el gasto",
+        "url": "https://www.portafolio.co/negocios/comercio/el-comercio-se-juega-sus-ultimas-cartas-en-navidad-los-consumidores-se-muestran-dispuestos-a-gastar-508614",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "El comercio se juega sus últimas cartas en Navidad: los consumidores se muestran dispuestos a gastar",
+        "capturado": "2026-12-18T15:56:41-05:00"
+      },
       {
         "titulo": "Cinco pautas para seleccionar una ancheta navideña adecuada sin excesos de presupuesto",
         "url": "https://www.portafolio.co/negocios/comercio/cinco-claves-para-elegir-una-buena-ancheta-de-navidad-sin-gastar-de-mas-508606",
@@ -1194,16 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-12-15",
         "titulo_fuente": "¿Qué buscan los consumidores esta Navidad? Las tendencias que están cambiando las compras",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Nueva EPS giró $1,81 billones a la Adres para pagar a 1.683 prestadores de salud",
-        "url": "https://www.portafolio.co/negocios/empresas/nueva-eps-puso-1-81-billones-en-ruta-ante-la-adres-para-atender-a-1-683-prestadores-de-salud-del-pais-508327",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Nueva EPS puso $1,81 billones en ruta ante la Adres para atender a 1.683 prestadores de salud del país",
         "capturado": "2026-12-15T20:28:39-05:00"
       }
     ]
