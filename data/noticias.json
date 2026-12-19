@@ -1,9 +1,49 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-19T11:34:05-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-19T15:01:49-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Inician operación buses de TransMilenio en tres tramos de la carrera 68 con estaciones habilitadas",
+        "url": "https://www.portafolio.co/economia/infraestructura/por-primera-vez-ruedan-buses-de-transmilenio-en-tres-tramos-de-la-carrera-68-estas-son-las-estaciones-habilitadas-508658",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Por primera vez ruedan buses de TransMilenio en tres tramos de la carrera 68: estas son las estaciones habilitadas",
+        "capturado": "2026-12-19T15:01:49-05:00"
+      },
+      {
+        "titulo": "Ley de salvamento fiscal daría al Presidente 6 meses para fusionar ministerios y reorganizar el Estado",
+        "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-presidente-tendria-6-meses-para-fusionar-ministerios-entidades-y-reorganizar-el-estado-508659",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Ley de rescate fiscal: Presidente tendría 6 meses para fusionar ministerios, entidades y reorganizar el Estado",
+        "capturado": "2026-12-19T15:01:49-05:00"
+      },
+      {
+        "titulo": "Colombia es el segundo productor mundial de açaí y participa en un mercado de US$1.900 millones",
+        "url": "https://www.portafolio.co/economia/agro/colombia-es-el-segundo-productor-de-acai-del-mundo-su-participacion-en-un-mercado-de-us-1-900-millones-508656",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Colombia es el segundo productor de açaí del mundo: su participación en un mercado de US$1.900 millones",
+        "capturado": "2026-12-19T15:01:49-05:00"
+      },
+      {
+        "titulo": "Postulan hasta julio de 2027 la vigencia del nuevo marco tarifario de aseo en Colombia",
+        "url": "https://www.portafolio.co/economia/regiones/aplazan-hasta-julio-de-2027-la-entrada-en-vigor-del-nuevo-marco-tarifario-del-servicio-publico-de-aseo-en-colombia-508653",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Aplazan hasta julio de 2027 la entrada en vigor del nuevo marco tarifario del servicio público de aseo en Colombia",
+        "capturado": "2026-12-19T15:01:49-05:00"
+      },
       {
         "titulo": "Ideam alerta por calor este fin de semana en Colombia y pronostica el tiempo en Bogotá",
         "url": "https://www.portafolio.co/economia/regiones/ideam-advierte-por-altas-temperaturas-en-colombia-este-fin-de-semana-asi-estara-el-clima-en-bogota-508652",
@@ -563,49 +603,29 @@
         "publicacion": "2026-12-17",
         "titulo_fuente": "El vuelo chárter que dejó nueve muertos en Florida volaba sin grabadora de datos de vuelo y con alerta de tormentas",
         "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Bajan decesos por desnutrición infantil en Colombia, pero siguen alertas sobre menores de cinco años",
-        "url": "https://www.portafolio.co/economia/regiones/desnutricion-infantil-en-colombia-caen-las-muertes-pero-persisten-alertas-por-situacion-de-menores-de-cinco-anos-508537",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Desnutrición infantil en Colombia: caen las muertes, pero persisten alertas por situación de menores de cinco años",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Colombia Mayor hará doble pago previo a Navidad para 2,8 millones de adultos mayores",
-        "url": "https://www.portafolio.co/economia/gobierno/colombia-mayor-tendra-pago-doble-antes-de-navidad-2-8-millones-de-adultos-mayores-recibiran-el-giro-508535",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Colombia Mayor tendrá pago doble antes de Navidad: 2,8 millones de adultos mayores recibirán el giro",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Banca grande sugiere plan para que 1,5 millones de endeudados recuperen crédito y dejen el gota a gota",
-        "url": "https://www.portafolio.co/economia/gobierno/sector-bancario-propone-ruta-para-que-1-5-millones-de-deudores-vuelvan-al-credito-y-se-alejen-del-gota-a-gota-508536",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Grandes bancos proponen ruta para que 1,5 millones de deudores vuelvan al crédito y se alejen del gota a gota",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Proyecciones de crecimiento, inversión y costo de vida definirán el panorama económico de Colombia en 2027",
-        "url": "https://www.portafolio.co/economia/crecimiento/economia-colombiana-en-2027-cifras-que-marcaran-el-rumbo-del-crecimiento-inversion-y-costo-de-vida-508529",
-        "resumen": "",
-        "autor": "Jose caparroso",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Economía colombiana en 2027: cifras que marcarán el rumbo del crecimiento, inversión y costo de vida",
-        "capturado": "2026-12-17T10:38:03-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "A partir de enero de 2027 Trii elevará cerca de un 11 % las tarifas para operar acciones de Colombia",
+        "url": "https://www.portafolio.co/negocios/inversion/trii-subira-casi-un-11-las-comisiones-para-comprar-y-vender-acciones-colombianas-a-partir-de-enero-de-508655",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Inversion",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Trii subirá casi un 11 % las comisiones para comprar y vender acciones colombianas a partir de enero de 2027",
+        "capturado": "2026-12-19T15:01:49-05:00"
+      },
+      {
+        "titulo": "El mercado de pick-ups en Colombia sube 11,2 % y estas camionetas lideran las matrículas en 2026",
+        "url": "https://www.portafolio.co/negocios/vehiculo/mercado-de-pick-ups-en-colombia-crece-11-2-estas-son-las-camionetas-que-lideran-las-matriculas-en-508654",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Mercado de pick-ups en Colombia crece 11,2 %: estas son las camionetas que lideran las matrículas en 2026",
+        "capturado": "2026-12-19T15:01:49-05:00"
+      },
       {
         "titulo": "Bavaria suma una cerveza libre de gluten a su oferta local para atender las nuevas tendencias de compra",
         "url": "https://www.portafolio.co/negocios/empresas/bavaria-incorpora-una-cerveza-sin-gluten-a-su-portafolio-colombiano-para-responder-a-nuevas-preferencias-de-consumo-508650",
@@ -1184,26 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-12-15",
         "titulo_fuente": "Lifemiles alcanza más de 16 millones de usuarios y apuesta por nuevas alianzas comerciales",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Ventas externas de Colombia a Venezuela pasan de US$1.082 millones y prevén subir en 2027",
-        "url": "https://www.portafolio.co/negocios/comercio/las-exportaciones-colombianas-a-venezuela-superan-los-us-1-082-millones-y-apuntan-a-crecer-en-508340",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Las exportaciones colombianas a Venezuela superan los US$1.082 millones y apuntan a crecer en 2027",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Por qué los colombianos prefieren comprar en D1 y Ara, 8 de cada 10 eligen estas tiendas",
-        "url": "https://www.portafolio.co/negocios/comercio/por-que-los-colombianos-prefieren-comprar-en-d1-y-ara-8-de-cada-10-eligen-estas-tiendas-508339",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "¿Por qué los colombianos prefieren comprar en D1 y Ara?, 8 de cada 10 eligen estas tiendas",
         "capturado": "2026-12-15T20:28:39-05:00"
       }
     ]
