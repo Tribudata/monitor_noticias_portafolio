@@ -1,9 +1,59 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-18T19:09:36-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-19T00:35:32-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "María Fernanda Cabal señaló cinco peligros económicos nacionales y sugirió disminuir el gasto estatal",
+        "url": "https://www.portafolio.co/economia/maria-fernanda-cabal-alerto-por-cinco-riesgos-para-la-economia-colombiana-y-propuso-recortar-el-gasto-publico-508637",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "María Fernanda Cabal alertó por cinco riesgos para la economía colombiana y propuso recortar el gasto público",
+        "capturado": "2026-12-19T00:35:32-05:00"
+      },
+      {
+        "titulo": "El gremio agrario advierte que un nuevo gravamen al carbono encarecería los insumos agrícolas",
+        "url": "https://www.portafolio.co/economia/gobierno/nuevo-impuesto-al-carbono-podria-encarecer-los-fertilizantes-alerta-del-sector-agropecuario-508636",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "Nuevo impuesto al carbono podría encarecer los fertilizantes: alerta del sector agropecuario",
+        "capturado": "2026-12-19T00:35:32-05:00"
+      },
+      {
+        "titulo": "El Congreso avaló exención de renta por dieciséis años para reducir pagos de empresas colombianas",
+        "url": "https://www.portafolio.co/economia/empresas-en-colombia-podran-pagar-menos-renta-congreso-aprobo-beneficio-tributario-por-16-anos-508635",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "Empresas en Colombia podrán pagar menos renta: Congreso aprobó beneficio tributario por 16 años",
+        "capturado": "2026-12-19T00:35:32-05:00"
+      },
+      {
+        "titulo": "Habi incursiona en el mercado bursátil con su oferta de préstamos para vivienda y así operará",
+        "url": "https://www.portafolio.co/economia/habi-lleva-su-negocio-de-creditos-de-vivienda-al-mercado-de-capitales-como-funcionara-508634",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "Habi lleva su negocio de créditos de vivienda al mercado de capitales: ¿cómo funcionará?",
+        "capturado": "2026-12-19T00:35:32-05:00"
+      },
+      {
+        "titulo": "Descuentos vigentes hasta el 24 de diciembre para adquirir los obsequios de Navidad faltantes",
+        "url": "https://www.portafolio.co/economia/aun-no-compra-los-regalos-de-navidad-estas-son-las-ofertas-disponibles-hasta-el-24-de-diciembre-508633",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "¿Aún no compra los regalos de Navidad? Estas son las ofertas disponibles hasta el 24 de diciembre",
+        "capturado": "2026-12-19T00:35:32-05:00"
+      },
       {
         "titulo": "El gasto estatal en contratistas creció nueve veces desde 2012 y la Ley de Rescate no los bajaría todos",
         "url": "https://www.portafolio.co/economia/reforma-tributaria/gasto-en-contratistas-del-estado-se-multiplico-por-nueve-desde-2012-la-ley-de-rescate-no-los-reduciria-todos-508629",
@@ -552,56 +602,6 @@
         "subseccion": "Infraestructura",
         "publicacion": "2026-12-17",
         "titulo_fuente": "Dragado del puerto de Barranquilla sigue sin adjudicar a dos semanas de la fecha de inicio del nuevo contrato",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "En diciembre Colombia firmará acuerdo comercial con El Salvador de Bukele y prevé pacto con Ecuador en marzo",
-        "url": "https://www.portafolio.co/economia/gobierno/colombia-firmara-una-acuerdo-comercial-con-el-salvador-de-bukele-este-diciembre-y-preve-pacto-con-ecuador-en-marzo-508512",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Colombia firmará un acuerdo comercial con El Salvador de Bukele este diciembre y prevé pacto con Ecuador en marzo",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Asocolflores tras quitarse aranceles en EE. UU.: recuperamos competitividad y protegemos 240.000 empleos",
-        "url": "https://www.portafolio.co/economia/agro/recuperamos-la-competitividad-y-protegemos-240-000-empleos-asocolflores-tras-eliminacion-de-aranceles-de-ee-uu-508508",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "‘Recuperamos la competitividad y protegemos 240.000 empleos’: Asocolflores tras eliminación de aranceles de EE. UU.",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Mesa Fiscal solicita conservar el ajuste fiscal inicial de la Ley de Rescate sin sacar medidas del proyecto",
-        "url": "https://www.portafolio.co/economia/mesa-fiscal-pide-mantener-el-ajuste-fiscal-inicial-de-la-ley-de-rescate-y-no-retirar-medidas-del-proyecto-508506",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Mesa Fiscal pide mantener el ajuste fiscal inicial de la Ley de Rescate y no retirar medidas del proyecto",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Tributaria: IVA del 19% a paneles solares desde 2028 afectaría hogares y pequeños negocios en Colombia",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria-iva-del-19-a-paneles-solares-desde-2028-impactaria-a-hogares-y-pequenos-negocios-en-colombia-508504",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Reforma tributaria: IVA del 19% a paneles solares desde 2028 impactaría a hogares y pequeños negocios en Colombia",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Medidas caídas de la ley de rescate económico en el Congreso: SOAT, gasolina, ACPM y cajas de compensación",
-        "url": "https://www.portafolio.co/economia/gobierno/soat-gasolina-acpm-y-cajas-de-compensacion-medidas-que-se-cayeron-de-la-ley-de-rescate-economico-en-el-congreso-508503",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "SOAT, gasolina, ACPM y cajas de compensación: medidas que se cayeron de la ley de rescate económico en el Congreso",
         "capturado": "2026-12-17T10:38:03-05:00"
       }
     ],
