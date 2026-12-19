@@ -1,9 +1,69 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-19T06:31:27-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-19T11:34:05-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Ideam alerta por calor este fin de semana en Colombia y pronostica el tiempo en Bogotá",
+        "url": "https://www.portafolio.co/economia/regiones/ideam-advierte-por-altas-temperaturas-en-colombia-este-fin-de-semana-asi-estara-el-clima-en-bogota-508652",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Ideam advierte por altas temperaturas en Colombia este fin de semana: así estará el clima en Bogotá",
+        "capturado": "2026-12-19T11:34:05-05:00"
+      },
+      {
+        "titulo": "Cual fue el impacto del alza del salario minimo en el incremento de tasas del Banco de la Republica",
+        "url": "https://www.portafolio.co/economia/finanzas/que-tanto-influyo-el-aumento-del-salario-minimo-en-la-decision-del-banco-de-la-republica-de-subir-las-tasas-508649",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "¿Qué tanto influyó el aumento del salario mínimo en la decisión del Banco de la República de subir las tasas?",
+        "capturado": "2026-12-19T11:34:05-05:00"
+      },
+      {
+        "titulo": "Mipymes podrian ver caer hasta 49,5 % sus ganancias por el salario minimo de 2027 segun estudio",
+        "url": "https://www.portafolio.co/economia/empleo/con-alza-del-salario-minimo-para-2027-mipymes-podrian-perder-hasta-49-5-de-sus-utilidades-dice-nuevo-analisis-508646",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Con alza del salario mínimo para 2027, mipymes podrían perder hasta 49,5 % de sus utilidades, dice nuevo análisis",
+        "capturado": "2026-12-19T11:34:05-05:00"
+      },
+      {
+        "titulo": "Lider de la Andi admite que tratado con EE UU adelantaria el fin de aranceles al arroz",
+        "url": "https://www.portafolio.co/economia/agro/presidenta-de-la-andi-reconoce-que-acuerdo-comercial-con-ee-uu-anticiparia-eliminacion-de-los-aranceles-al-arroz-508647",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Presidenta de la Andi reconoce que acuerdo comercial con EE. UU. anticiparía eliminación de los aranceles al arroz",
+        "capturado": "2026-12-19T11:34:05-05:00"
+      },
+      {
+        "titulo": "CGT aplaude que quitaron articulo de Ley de Rescate que movia dineros de cajas a salud",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/cgt-celebra-retiro-de-articulo-de-la-ley-de-rescate-que-trasladaba-recursos-de-cajas-de-compensacion-a-la-salud-508645",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "CGT celebra retiro de artículo de la Ley de Rescate que trasladaba recursos de cajas de compensación a la salud",
+        "capturado": "2026-12-19T11:34:05-05:00"
+      },
+      {
+        "titulo": "Proyecto de Ley de Rescate Fiscal va a conciliacion tras mas de cuatro dias de discusion",
+        "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-pasa-a-conciliacion-tras-mas-de-cuatro-dias-de-debate-en-senado-y-camara-508644",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Ley de Rescate Fiscal pasa a conciliación tras más de cuatro días de debate en Senado y Cámara",
+        "capturado": "2026-12-19T11:34:05-05:00"
+      },
       {
         "titulo": "María Fernanda Cabal señaló cinco peligros económicos nacionales y sugirió disminuir el gasto estatal",
         "url": "https://www.portafolio.co/economia/maria-fernanda-cabal-alerto-por-cinco-riesgos-para-la-economia-colombiana-y-propuso-recortar-el-gasto-publico-508637",
@@ -543,69 +603,29 @@
         "publicacion": "2026-12-17",
         "titulo_fuente": "Economía colombiana en 2027: cifras que marcarán el rumbo del crecimiento, inversión y costo de vida",
         "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Gremios señalan que el incremento del 10,1 % en el salario mínimo de 2027 dinamizaría la venta de autopartes",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-sube-10-1-en-2027-mas-ingreso-en-hogares-podria-reactivar-la-venta-de-autopartes-dice-gremio-508527",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Salario mínimo sube 10,1 % en 2027: más ingreso en hogares podría reactivar la venta de autopartes, dice gremio",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Augusto Beltrán asume la dirección de Fedegán y revela los retos para el sector ganadero en Colombia",
-        "url": "https://www.portafolio.co/economia/agro/que-cambiara-en-la-ganaderia-colombiana-estas-son-las-apuestas-de-augusto-beltran-al-frente-de-fedegan-508517",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "¿Qué cambiará en la ganadería colombiana? Estas son las apuestas de Augusto Beltrán al frente de Fedegán",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Nación gira $40.895 millones atrasados del programa Orquídeas de Gustavo Petro para científicas",
-        "url": "https://www.portafolio.co/economia/gobierno/gobierno-desembolsa-40-895-millones-pendientes-del-programa-orquideas-de-gustavo-petro-para-mujeres-investigadoras-508520",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Gobierno desembolsa $40.895 millones pendientes del programa Orquídeas de Gustavo Petro para mujeres investigadoras",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio en Colombia abre por debajo de $3.450 por expectativa de determinación del Banco de la República",
-        "url": "https://www.portafolio.co/economia/finanzas/el-dolar-en-colombia-inicia-debajo-de-los-3-450-ante-la-expectativa-por-decision-clave-del-banco-de-la-republica-508519",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "El dólar en Colombia inicia debajo de los $3.450 ante la expectativa por decisión clave del Banco de la República",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Demanda de heredera de Nemesio Camacho contra Bogotá por licencia frena la modernización de El Campín",
-        "url": "https://www.portafolio.co/economia/infraestructura/el-campin-enfrenta-nueva-traba-para-su-renovacion-heredera-de-nemesio-camacho-demanda-a-bogota-por-licencia-508510",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "El Campín enfrenta nueva traba para su renovación: heredera de Nemesio Camacho demanda a Bogotá por licencia",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "A dos semanas de iniciar el nuevo contrato, aún no se adjudica el dragado del puerto de Barranquilla",
-        "url": "https://www.portafolio.co/economia/infraestructura/dragado-del-puerto-de-barranquilla-sigue-sin-adjudicar-a-dos-semanas-de-la-fecha-de-inicio-del-nuevo-contrato-508507",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Dragado del puerto de Barranquilla sigue sin adjudicar a dos semanas de la fecha de inicio del nuevo contrato",
-        "capturado": "2026-12-17T10:38:03-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Bavaria suma una cerveza libre de gluten a su oferta local para atender las nuevas tendencias de compra",
+        "url": "https://www.portafolio.co/negocios/empresas/bavaria-incorpora-una-cerveza-sin-gluten-a-su-portafolio-colombiano-para-responder-a-nuevas-preferencias-de-consumo-508650",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Bavaria incorpora una cerveza sin gluten a su portafolio colombiano para responder a nuevas preferencias de consumo",
+        "capturado": "2026-12-19T11:34:05-05:00"
+      },
+      {
+        "titulo": "Moody's conserva la calificación de Ecopetrol con perspectiva desfavorable a pesar de sus mejores finanzas",
+        "url": "https://www.portafolio.co/negocios/empresas/ecopetrol-mejora-sus-indicadores-financieros-pero-moody-s-mantiene-su-nota-crediticia-con-perspectiva-negativa-508643",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Ecopetrol mejora sus indicadores financieros, pero Moody's mantiene su nota crediticia con perspectiva negativa",
+        "capturado": "2026-12-19T11:34:05-05:00"
+      },
       {
         "titulo": "El comercio se la juega toda en Navidad y los compradores muestran disposición para el gasto",
         "url": "https://www.portafolio.co/negocios/comercio/el-comercio-se-juega-sus-ultimas-cartas-en-navidad-los-consumidores-se-muestran-dispuestos-a-gastar-508614",
@@ -1184,26 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-12-15",
         "titulo_fuente": "¿Por qué los colombianos prefieren comprar en D1 y Ara?, 8 de cada 10 eligen estas tiendas",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Panasonic busca duplicar la comercialización de televisores en el país",
-        "url": "https://www.portafolio.co/negocios/comercio/panasonic-quiere-duplicar-sus-ventas-de-televisores-en-colombia-508289",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Panasonic quiere duplicar sus ventas de televisores en Colombia",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Qué buscan los consumidores esta Navidad, las tendencias que están cambiando las compras",
-        "url": "https://www.portafolio.co/negocios/comercio/que-buscan-los-consumidores-esta-navidad-las-tendencias-que-estan-cambiando-las-compras-508323",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "¿Qué buscan los consumidores esta Navidad? Las tendencias que están cambiando las compras",
         "capturado": "2026-12-15T20:28:39-05:00"
       }
     ]
