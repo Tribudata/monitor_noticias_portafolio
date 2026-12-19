@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-19T15:01:49-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-19T18:17:07-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Centro Democrático exige condiciones para apoyar la Ley de Rescate en el cierre del debate legislativo",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/centro-democratico-pone-condiciones-para-respaldar-la-ley-de-rescate-en-la-recta-final-del-tramite-legislativo-508664",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Centro Democrático pone condiciones para respaldar la Ley de Rescate en la recta final del trámite legislativo",
+        "capturado": "2026-12-19T18:17:07-05:00"
+      },
+      {
+        "titulo": "Confecámaras solicita conservar la iniciativa de tarifas mercantiles en la conciliación tributaria",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/confecamaras-pide-mantener-la-propuesta-sobre-tarifas-mercantiles-en-la-conciliacion-de-la-reforma-tributaria-508662",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Confecámaras pide mantener la propuesta sobre tarifas mercantiles en la conciliación de la reforma tributaria",
+        "capturado": "2026-12-19T18:17:07-05:00"
+      },
+      {
+        "titulo": "Reportan 28 convenios de Foncolombia por 84000 millones de pesos sin licitación previa",
+        "url": "https://www.portafolio.co/economia/gobierno/denuncian-contratos-por-84-000-millones-con-foncolombia-son-28-convenios-y-ninguno-tuvo-licitacion-508660",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-19",
+        "titulo_fuente": "Denuncian contratos por $84.000 millones con Foncolombia: son 28 convenios y ninguno tuvo licitación",
+        "capturado": "2026-12-19T18:17:07-05:00"
+      },
       {
         "titulo": "Inician operación buses de TransMilenio en tres tramos de la carrera 68 con estaciones habilitadas",
         "url": "https://www.portafolio.co/economia/infraestructura/por-primera-vez-ruedan-buses-de-transmilenio-en-tres-tramos-de-la-carrera-68-estas-son-las-estaciones-habilitadas-508658",
@@ -572,36 +602,6 @@
         "subseccion": "Gobierno",
         "publicacion": "2026-12-17",
         "titulo_fuente": "Fondo Milagro recortaría el 75 % de su planta: pasaría de 260 a 64 funcionarios y ahorraría $57.000 millones",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Minhacienda señala que al finalizar el día de hoy se aprobaría la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/asi-avanza-la-ley-de-rescate-este-17-de-diciembre-ayer-eliminaron-13-articulos-incluyendo-de-soat-y-combustibles-508539",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Así avanza hoy la Ley de Rescate: 'Creo que al final de esta jornada tendremos una ley', dice Minhacienda",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Estrategia de Minagricultura y Asocebú para modificar la genética ganadera colombiana",
-        "url": "https://www.portafolio.co/economia/agro/asi-es-el-plan-de-minagricultura-y-asocebu-para-transformar-la-genetica-de-los-hatos-ganaderos-del-pais-508542",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Así es el plan de Minagricultura y Asocebú para transformar la genética de los hatos ganaderos del país",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Avión chárter accidentado en Florida operaba sin caja negra y con advertencia de tormentas",
-        "url": "https://www.portafolio.co/economia/el-vuelo-charter-que-dejo-nueve-muertos-en-florida-volaba-sin-grabadora-de-datos-de-vuelo-y-con-alerta-de-tormentas-508521",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "El vuelo chárter que dejó nueve muertos en Florida volaba sin grabadora de datos de vuelo y con alerta de tormentas",
         "capturado": "2026-12-17T15:18:13-05:00"
       }
     ],
