@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-20T10:02:58-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-20T14:27:43-05:00",
+  "nuevos_en_esta_corrida": 16,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Minagricultura calcula que arroz de EE. UU. llegaría $13.000 más barato que el nacional por cambios al TLC",
+        "url": "https://www.portafolio.co/economia/agro/carga-de-arroz-de-ee-uu-llegaria-13-000-mas-barata-que-la-colombiana-calcula-minagricultura-ante-cambios-al-tlc-508682",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Carga de arroz de EE. UU. llegaría $13.000 más barata que la colombiana, calcula Minagricultura ante cambios al TLC",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "Colombia hace giros instantáneos, pero enviar dinero al exterior resulta lento y costoso",
+        "url": "https://www.portafolio.co/economia/finanzas/colombia-mueve-dinero-en-segundos-pero-es-lento-y-caro-cuando-se-transfiere-hacia-el-exterior-508681",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Colombia mueve dinero en segundos, pero es lento y caro cuando se transfiere hacia el exterior",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "Conciliación de la Ley de Rescate definiría sobretasa a empresas, renta y 4x1.000",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/sobretasa-a-empresas-renta-y-4x1-000-puntos-claves-que-estarian-en-juego-en-la-conciliacion-de-la-ley-de-rescate-508679",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Sobretasa a empresas, renta y 4x1.000: puntos claves que estarían en juego en la conciliación de la Ley de Rescate",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "Contrabando de alcohol y cigarrillos pone en riesgo la salud pública y el recaudo nacional",
+        "url": "https://www.portafolio.co/economia/regiones/contrabando-de-cigarrillos-y-alcohol-el-negocio-ilegal-que-amenaza-el-recaudo-y-la-salud-de-los-colombianos-508620",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Contrabando de cigarrillos y alcohol: el negocio ilegal que amenaza el recaudo y la salud de los colombianos",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "Hay dinero pero escasean iniciativas: Colombia sacaría dos o tres obras anuales y son casi todas viejas",
+        "url": "https://www.portafolio.co/economia/infraestructura/hay-capital-pero-faltan-proyectos-colombia-sacaria-dos-o-tres-obras-al-ano-y-la-mayoria-son-viejos-conocidos-508625",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Hay capital, pero faltan proyectos: Colombia sacaría dos o tres obras al año y la mayoría son 'viejos conocidos'",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "Compromisos comerciales de Colombia con Estados Unidos ponen en alerta a arroz, leche y pollo",
+        "url": "https://www.portafolio.co/economia/agro/a-cambio-de-que-arroz-leche-y-pollo-en-alerta-por-los-compromisos-comerciales-de-colombia-con-estados-unidos-508623",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "¿A cambio de qué? Arroz, leche y pollo, en alerta por los compromisos comerciales de Colombia con Estados Unidos",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "Puerto Nuevo prepara US$45 millones para expandir su labor y funcionar como terminal multipropósito",
+        "url": "https://www.portafolio.co/economia/infraestructura/puerto-nuevo-alista-inversion-de-us-45-millones-para-ampliar-operaciones-y-ser-una-terminal-multiproposito-508677",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Puerto Nuevo alista inversión de US$45 millones para ampliar operaciones y ser una terminal multipropósito",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "CDT, cheques y dividendos no cobrados irían al Fondo de Justicia con la Ley de Rescate: ¿tras qué lapso?",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/cdt-cheques-y-dividendos-sin-cobrar-pasarian-al-fondo-de-justicia-con-la-ley-de-rescate-despues-de-que-plazo-508675",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "CDT, cheques y dividendos sin cobrar pasarían al Fondo de Justicia con la Ley de Rescate: ¿después de qué plazo?",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "Incremento salarial presiona precios y llevaría la tasa máxima sobre el 12,50% actual",
+        "url": "https://www.portafolio.co/economia/alza-salarial-presiona-la-inflacion-y-podria-elevar-el-techo-del-ciclo-de-tasas-por-encima-del-12-50-actual-508676",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Alza salarial presiona la inflación y podría elevar el techo del ciclo de tasas por encima del 12,50% actual",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "La obra por impuestos mayor de Colombia inicia en el Urabá: destinan $112.743 millones a alcantarillado",
+        "url": "https://www.portafolio.co/economia/infraestructura/la-obra-por-impuestos-mas-grande-de-colombia-ya-arranco-tendra-una-inversion-de-112-743-millones-508673",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "La obra por impuestos más grande de Colombia ya arrancó en el Urabá: invierten $112.743 millones en alcantarillado",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "Tributo a plásticos de un solo uso vale $2,62 por gramo: Congreso avaló su retiro en la Ley de Rescate",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/impuesto-a-plasticos-de-un-solo-uso-cuesta-2-62-por-gramo-congreso-aprobo-eliminarlo-en-la-ley-de-rescate-508671",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Impuesto a plásticos de un solo uso cuesta $2,62 por gramo: Congreso aprobó eliminarlo en la Ley de Rescate",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "Subida del salario mínimo y gravamen al patrimonio: Uribe avisa peligros para la inversión y el trabajo",
+        "url": "https://www.portafolio.co/economia/empleo/aumento-del-salario-minimo-e-impuesto-al-patrimonio-uribe-advierte-sobre-los-riesgos-para-la-inversion-y-el-empleo-508670",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Aumento del salario mínimo e impuesto al patrimonio: Uribe advierte sobre los riesgos para la inversión y el empleo",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
       {
         "titulo": "Petro cuestiona al Emisor por subir al 12,50% los tipos de interés en el país",
         "url": "https://www.portafolio.co/economia/crecimiento/petro-arremete-contra-el-banco-de-la-republica-por-decision-de-elevar-al-12-5-la-tasa-de-interes-en-colombia-508668",
@@ -483,129 +603,49 @@
         "publicacion": "2026-12-18",
         "titulo_fuente": "Aumento del salario mínimo para 2027 presionaría al Banco de la República a subir nuevamente la tasa de interés",
         "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Cámara de Representantes registra más de 322.000 ciberataques en apenas seis horas",
-        "url": "https://www.portafolio.co/economia/gobierno/camara-de-representantes-reporta-mas-de-322-000-ciberataques-en-solo-seis-horas-508574",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Cámara de Representantes reporta más de 322.000 ciberataques en solo seis horas",
-        "capturado": "2026-12-17T23:02:16-05:00"
-      },
-      {
-        "titulo": "Senado supera a la Cámara y avala casi el 80% de los artículos de la Ley de Rescate Fiscal",
-        "url": "https://www.portafolio.co/economia/gobierno/senado-le-toma-ventaja-a-la-camara-y-aprueba-cerca-del-80-de-los-articulos-de-la-ley-de-rescate-fiscal-508573",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Senado le toma ventaja a la Cámara y aprueba cerca del 80% de los artículos de la Ley de Rescate Fiscal",
-        "capturado": "2026-12-17T23:02:16-05:00"
-      },
-      {
-        "titulo": "Moody’s modifica a negativa la perspectiva de Colombia y pone en riesgo su grado de inversión",
-        "url": "https://www.portafolio.co/economia/moody-s-cambia-a-negativa-la-perspectiva-de-colombia-y-pone-en-riesgo-su-grado-de-inversion-508568",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Moody’s cambia a negativa la perspectiva de Colombia y pone en riesgo su grado de inversión",
-        "capturado": "2026-12-17T18:46:20-05:00"
-      },
-      {
-        "titulo": "Caída es una palabra muy suave para lo que ocurrió con el Icetex: rector de La Sabana",
-        "url": "https://www.portafolio.co/economia/caida-es-una-palabra-muy-suave-para-lo-que-ocurrio-con-el-icetex-rector-de-la-sabana-sobre-el-credito-educativo-508546",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "‘Caída es una palabra muy suave para lo que ocurrió con el Icetex’: rector de La Sabana sobre el crédito educativo",
-        "capturado": "2026-12-17T18:46:20-05:00"
-      },
-      {
-        "titulo": "Visa anuncia nuevo gerente general para Colombia: Gustavo Turquia asumirá el cargo en 2027",
-        "url": "https://www.portafolio.co/economia/visa-designa-a-gustavo-turquia-como-nuevo-gerente-general-para-colombia-508563",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Visa anuncia nuevo gerente general para Colombia: Gustavo Turquia asumirá el cargo en 2027",
-        "capturado": "2026-12-17T18:46:20-05:00"
-      },
-      {
-        "titulo": "El mar no es problema, el problema es que no lo sabemos administrar: director general marítimo",
-        "url": "https://www.portafolio.co/economia/gobierno/el-mar-no-es-problema-el-problema-es-que-no-lo-sabemos-administrar-director-general-maritimo-de-colombia-508545",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "‘El mar no es problema, el problema es que no lo sabemos administrar’: director general marítimo de Colombia",
-        "capturado": "2026-12-17T18:46:20-05:00"
-      },
-      {
-        "titulo": "Salario mínimo de 2027 sumará 222.000 pesos extra a empleados: tres consejos para optimizar su dinero",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-traera-222-000-pesos-adicionales-a-trabajadores-tres-recomendaciones-para-mejorar-las-finanzas-508558",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Salario mínimo 2027 traerá 222.000 pesos adicionales a trabajadores: tres recomendaciones para mejorar las finanzas",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Fonpet habilitaría proyectos en capitales: iniciativa para otorgar mayor presupuesto a alcaldías",
-        "url": "https://www.portafolio.co/economia/regiones/fonpet-podria-financiar-obras-en-ciudades-capitales-la-propuesta-que-busca-darles-mas-recursos-a-las-alcaldias-508557",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Fonpet podría financiar obras en ciudades capitales: la propuesta que busca darles más recursos a las alcaldías",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Bogotá registra más de 100.000 puestos y 304.000 millones de pesos para empresas mediante su plan",
-        "url": "https://www.portafolio.co/economia/empleo/bogota-reporta-mas-de-100-000-empleos-conseguidos-y-304-mil-millones-para-negocios-con-su-estrategia-laboral-508555",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Bogotá reporta más de 100.000 empleos conseguidos y $304 mil millones para negocios con su estrategia laboral",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Congreso concede poderes por medio año al mandatario para unificar y eliminar entidades estatales",
-        "url": "https://www.portafolio.co/economia/gobierno/congreso-otorga-facultades-de-seis-meses-al-presidente-para-fusionar-y-suprimir-entidades-publicas-como-funciona-508552",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Congreso otorga facultades de seis meses al Presidente para fusionar y suprimir entidades públicas ¿Cómo funciona?",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Alza de 10,1% en el mínimo no sería el peor impacto empresarial: estos rubros crecerían más",
-        "url": "https://www.portafolio.co/economia/empleo/aumento-del-10-1-en-el-salario-minimo-no-seria-el-mayor-golpe-para-las-empresas-estos-costos-subirian-mas-508549",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Aumento del 10,1 % en el salario mínimo no sería el mayor golpe para las empresas: estos costos subirían más",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "El salario mínimo aumentó 10,1%: vincular a un empleado en Colombia superaría los 3 millones",
-        "url": "https://www.portafolio.co/economia/el-salario-minimo-subio-10-1-contratar-a-un-trabajador-en-colombia-podria-costar-mas-de-3-millones-508548",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "El salario mínimo subió 10,1%: contratar a un trabajador en Colombia podría costar más de $3 millones",
-        "capturado": "2026-12-17T15:18:13-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "La gastronomía de alta gama en el país adquiere prestigio global aunque atraviesa un mercado tenso",
+        "url": "https://www.portafolio.co/negocios/comercio/la-alta-cocina-colombiana-gana-reconocimiento-internacional-pero-enfrenta-un-sector-bajo-presion-508638",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "La alta cocina colombiana gana reconocimiento internacional, pero enfrenta un sector bajo presión",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "El bienio 2026 y 2027 concentra los desembolsos más complejos según Brinsa, fabricante de Refisal y Blancox",
+        "url": "https://www.portafolio.co/negocios/industrias/los-anos-mas-exigentes-en-inversiones-son-2026-y-2027-brinsa-duenos-de-refisal-y-blancox-508627",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "‘Los años más exigentes en inversiones son 2026 y 2027’: Brinsa, dueños de Refisal y Blancox",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "Firma norteamericanas califican el Plan Destrabe como vía para avivar los capitales extranjeros en suelo nacional",
+        "url": "https://www.portafolio.co/negocios/empresas/empresas-estadounidenses-ven-en-el-plan-destrabe-una-oportunidad-para-reactivar-la-inversion-extranjera-en-colombia-508674",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Empresas estadounidenses ven en el Plan Destrabe una oportunidad para reactivar la inversión extranjera en Colombia",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
+      {
+        "titulo": "La capital instruirá sin costo a noventa micro y pequeñas empresas para potenciar sus ventas externas y mercados",
+        "url": "https://www.portafolio.co/negocios/empresas/bogota-capacitara-gratuitamente-a-90-mipymes-para-fortalecer-su-potencial-exportador-y-acceder-a-nuevos-mercados-508672",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Bogotá capacitará gratuitamente a 90 mipymes para fortalecer su potencial exportador y acceder a nuevos mercados",
+        "capturado": "2026-12-20T14:27:43-05:00"
+      },
       {
         "titulo": "MinTIC sancionó con $9.456 millones a operadores móviles tras multas de la SIC a Claro, Tigo y Movistar",
         "url": "https://www.portafolio.co/negocios/empresas/mintic-multo-por-9-456-millones-a-operadores-moviles-dias-despues-de-sanciones-de-la-sic-a-claro-tigo-y-movistar-508669",
@@ -1164,46 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-15",
         "titulo_fuente": "Tigo enfrenta nuevo problema en Colombia: CRC pide explicaciones por caída masiva de internet",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Nuevamente clientes de Tigo y Movistar denuncian interrupción de servicio de red en el país",
-        "url": "https://www.portafolio.co/negocios/empresas/vuelve-y-juega-usuarios-de-tigo-y-movistar-reportan-caida-de-internet-en-colombia-508392",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Vuelve y juega: usuarios de Tigo y Movistar reportan caída de internet en Colombia",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Familia Gilinski proyecta expandir Presto a más de 100 locales hacia 2027 con su plan comercial",
-        "url": "https://www.portafolio.co/negocios/empresas/los-gilinski-buscan-llevar-a-presto-a-mas-de-100-puntos-de-venta-en-2027-asi-es-su-estrategia-de-expansion-508390",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Los Gilinski buscan llevar a Presto a más de 100 puntos de venta en 2027: así es su estrategia de expansión",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Alquería suma equipo nuevo para identificar anomalías en los estándares lácteos",
-        "url": "https://www.portafolio.co/negocios/industrias/alqueria-incorpora-nueva-tecnologia-para-detectar-alteraciones-en-la-calidad-de-la-leche-508387",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Alquería incorpora nueva tecnología para detectar alteraciones en la calidad de la leche",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Empresas nacionales pasan de rivales a socios frente al crecimiento comercial de China",
-        "url": "https://www.portafolio.co/negocios/comercio/de-competidores-a-aliados-asi-se-estan-reinventando-las-empresas-colombianas-ante-el-avance-comercial-de-china-508385",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "De competidores a aliados: así se están reinventando las empresas colombianas ante el avance comercial de China",
         "capturado": "2026-12-15T20:28:39-05:00"
       }
     ]
