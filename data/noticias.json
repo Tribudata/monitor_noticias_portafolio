@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-20T03:35:22-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-20T10:02:58-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Petro cuestiona al Emisor por subir al 12,50% los tipos de interés en el país",
+        "url": "https://www.portafolio.co/economia/crecimiento/petro-arremete-contra-el-banco-de-la-republica-por-decision-de-elevar-al-12-5-la-tasa-de-interes-en-colombia-508668",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "Petro arremete contra el Banco de la República por decisión de elevar al 12,50% la tasa de interés en Colombia",
+        "capturado": "2026-12-20T10:02:58-05:00"
+      },
+      {
+        "titulo": "ANT asigna $6.514 millones para restituir casas de 800 hogares damnificados por sismo en Chocó",
+        "url": "https://www.portafolio.co/economia/regiones/ant-destina-6-514-millones-para-recuperar-viviendas-de-800-familias-afectadas-por-terremoto-en-choco-508666",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "ANT destina $6.514 millones para recuperar viviendas de 800 familias afectadas por terremoto en Chocó",
+        "capturado": "2026-12-20T10:02:58-05:00"
+      },
       {
         "titulo": "Centro Democrático exige condiciones para apoyar la Ley de Rescate en el cierre del debate legislativo",
         "url": "https://www.portafolio.co/economia/reforma-tributaria/centro-democratico-pone-condiciones-para-respaldar-la-ley-de-rescate-en-la-recta-final-del-tramite-legislativo-508664",
@@ -583,29 +603,29 @@
         "publicacion": "2026-12-17",
         "titulo_fuente": "El salario mínimo subió 10,1%: contratar a un trabajador en Colombia podría costar más de $3 millones",
         "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Hacienda avisa de posibles modificaciones al presupuesto de 2027 en Colombia por Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/ley-de-rescate-hacienda-advierte-que-podria-necesitar-nuevos-ajustes-presupuestales-durante-2027-en-colombia-508547",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Ley de Rescate: Hacienda advierte que podría necesitar nuevos ajustes presupuestales durante 2027 en Colombia",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Fondo Milagro bajaría 75 % su personal, de 260 a 64 empleados, con ahorro de $57.000 millones",
-        "url": "https://www.portafolio.co/economia/gobierno/fondo-milagro-recortaria-el-75-de-su-planta-pasaria-de-260-a-64-funcionarios-y-ahorraria-57-000-millones-508543",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Fondo Milagro recortaría el 75 % de su planta: pasaría de 260 a 64 funcionarios y ahorraría $57.000 millones",
-        "capturado": "2026-12-17T15:18:13-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "MinTIC sancionó con $9.456 millones a operadores móviles tras multas de la SIC a Claro, Tigo y Movistar",
+        "url": "https://www.portafolio.co/negocios/empresas/mintic-multo-por-9-456-millones-a-operadores-moviles-dias-despues-de-sanciones-de-la-sic-a-claro-tigo-y-movistar-508669",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "MinTIC multó por $9.456 millones a operadores móviles días después de sanciones de la SIC a Claro, Tigo y Movistar",
+        "capturado": "2026-12-20T10:02:58-05:00"
+      },
+      {
+        "titulo": "Alternativas de pagos digitales para evitar filas decembrinas",
+        "url": "https://www.portafolio.co/negocios/comercio/sin-tiempo-para-hacer-filas-en-diciembre-estos-son-los-pagos-que-puede-hacer-por-internet-508667",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "¿Sin tiempo para hacer filas en diciembre? Estos son los pagos que puede hacer por internet",
+        "capturado": "2026-12-20T10:02:58-05:00"
+      },
       {
         "titulo": "A partir de enero de 2027 Trii elevará cerca de un 11 % las tarifas para operar acciones de Colombia",
         "url": "https://www.portafolio.co/negocios/inversion/trii-subira-casi-un-11-las-comisiones-para-comprar-y-vender-acciones-colombianas-a-partir-de-enero-de-508655",
@@ -1184,26 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-12-15",
         "titulo_fuente": "De competidores a aliados: así se están reinventando las empresas colombianas ante el avance comercial de China",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Estaría cerca la supresión del arancel estadounidense de 12,5% para mercancías nacionales",
-        "url": "https://www.portafolio.co/negocios/comercio/se-acerca-el-fin-del-arancel-del-12-5-de-estados-unidos-para-los-productos-colombianos-508382",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "¿Se acerca el fin del arancel del 12,5% de Estados Unidos para los productos colombianos?",
-        "capturado": "2026-12-15T20:28:39-05:00"
-      },
-      {
-        "titulo": "Lifemiles llega a más de 16 millones de usuarios y busca nuevas alianzas comerciales",
-        "url": "https://www.portafolio.co/negocios/comercio/lifemiles-alcanza-mas-de-16-millones-de-usuarios-y-apuesta-por-nuevas-alianzas-comerciales-508361",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Lifemiles alcanza más de 16 millones de usuarios y apuesta por nuevas alianzas comerciales",
         "capturado": "2026-12-15T20:28:39-05:00"
       }
     ]
