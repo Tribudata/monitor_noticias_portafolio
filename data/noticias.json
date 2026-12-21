@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-21T03:25:53-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-21T13:06:13-05:00",
+  "nuevos_en_esta_corrida": 25,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Nuevos límites de declaración de renta para personas naturales según la ley de salvavidas fiscal",
+        "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-asi-quedaron-los-nuevos-topes-para-declarar-renta-de-personas-naturales-508745",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Ley de rescate fiscal: así quedaron los nuevos topes para declarar renta de personas naturales",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Por qué los colombianos transfirieron más de US$7.200 millones al exterior durante 2026",
+        "url": "https://www.portafolio.co/economia/finanzas/colombianos-movieron-mas-de-us-7-200-millones-al-exterior-en-2026-que-paso-con-ese-dinero-508742",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Colombianos movieron más de US$7.200 millones al exterior en 2026: ¿qué pasó con ese dinero?",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Paquetes turísticos para extranjeros pagarán 5% de IVA y no 19% por dos años",
+        "url": "https://www.portafolio.co/economia/iva-del-5-y-no-del-19-asi-tributaran-por-dos-anos-los-paquetes-turisticos-que-se-vendan-a-extranjeros-508734",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "IVA del 5% y no del 19%: así tributarán por dos años los paquetes turísticos que se vendan a extranjeros",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Congreso aprobó norma paralela a la ley de rescate que otorga autonomía presupuestal al CNE",
+        "url": "https://www.portafolio.co/economia/congreso-aprueba-otra-ley-que-se-discutia-en-paralelo-a-la-ley-de-rescate-cne-tendra-autonomia-presupuestal-508741",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Congreso aprobó la otra ley que se discutía en paralelo a la Ley de Rescate: CNE tendrá autonomía presupuestal",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Nuevo convenio de defensa y seguridad entre Colombia y la Otan",
+        "url": "https://www.portafolio.co/economia/gobierno/colombia-y-la-otan-firman-nuevo-acuerdo-de-seguridad-asi-sera-el-nuevo-programa-de-seguridad-y-defensa-508738",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Colombia y la Otan firman nuevo acuerdo de seguridad: así será el nuevo programa de seguridad y defensa",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Proyección del PIB colombiano baja a 1,8% en 2026 y 1,5% en 2027",
+        "url": "https://www.portafolio.co/economia/economia-colombiana-creceria-menos-de-lo-esperado-proyeccion-cae-a-1-8-en-2026-y-1-5-en-508736",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Economía colombiana crecería menos de lo esperado: proyección cae a 1,8% en 2026 y 1,5% en 2027",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Precio del euro a la baja en Colombia: este lunes 21 de diciembre se cotiza de esta manera",
+        "url": "https://www.portafolio.co/economia/finanzas/el-euro-tambien-bajo-de-precio-en-colombia-asi-cotiza-la-moneda-europea-este-lunes-21-de-diciembre-508733",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "El euro también bajó de precio en Colombia: así cotiza la moneda europea este lunes 21 de diciembre",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Desde el 25 de diciembre hasta el 11 de enero Bogotá frena el reversible de la avenida La Esperanza",
+        "url": "https://www.portafolio.co/economia/bogota-suspende-el-reversible-de-la-avenida-la-esperanza-desde-el-25-de-diciembre-y-hasta-el-11-de-enero-508729",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Bogotá suspende el reversible de la avenida La Esperanza desde el 25 de diciembre y hasta el 11 de enero",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Minhacienda señala que la Ley de Rescate Fiscal es insuficiente y avisa que faltan acciones económicas",
+        "url": "https://www.portafolio.co/economia/minhacienda-advierte-que-la-ley-de-rescate-fiscal-no-basta-y-anuncia-que-aun-faltan-medidas-economicas-508732",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Minhacienda advierte que la Ley de Rescate Fiscal no basta y anuncia que aún faltan medidas económicas",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Tras aprobarse la Ley de Rescate Económico en Colombia, el dólar arrancó la semana cayendo",
+        "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-inicio-la-semana-a-la-baja-tras-aprobacion-de-la-ley-de-rescate-economico-en-colombia-508728",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Precio del dólar inició la semana a la baja tras aprobación de la Ley de Rescate Económico en Colombia",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Fechas con mayor congestión en la Terminal de Bogotá para viajeros en este mes de diciembre",
+        "url": "https://www.portafolio.co/economia/regiones/viajeros-en-bogota-estas-seran-las-fechas-de-mayor-congestion-en-la-terminal-durante-diciembre-508727",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Viajeros en Bogotá: estas serán las fechas de mayor congestión en la Terminal durante diciembre",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Latam registra menor ocupación con 84,2% y un incremento del 15,2% en su oferta internacional",
+        "url": "https://www.portafolio.co/economia/latam-vuela-con-mas-sillas-vacias-su-ocupacion-baja-a-84-2-mientras-su-oferta-internacional-aumenta-15-508722",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Latam vuela con más sillas vacías: su ocupación baja a 84,2%, mientras su oferta internacional aumenta 15,2%",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "CAF sacó bono natural de 50 millones de dólares para cuidar rutas migratorias de aves",
+        "url": "https://www.portafolio.co/economia/caf-emitio-bono-de-naturaleza-por-us-50-millones-para-proteger-las-rutas-migratorias-de-las-aves-508723",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "CAF emitió bono de naturaleza por US$50 millones para proteger las rutas migratorias de las aves",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Reforma tributaria subirá precio de celulares y computadores con IVA del 19 por ciento",
+        "url": "https://www.portafolio.co/economia/gobierno/celulares-y-computadores-subiran-de-precio-con-la-reforma-tributaria-estos-equipos-pagaran-iva-del-508720",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Celulares y computadores subirán de precio con la reforma tributaria: estos equipos pagarán IVA del 19%",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Alertan para 2027 sobre fraudes con inteligencia artificial y nuevas amenazas digitales",
+        "url": "https://www.portafolio.co/economia/fraudes-con-inteligencia-artificial-y-nuevas-amenazas-digitales-las-alertas-para-508716",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Fraudes con inteligencia artificial y nuevas amenazas digitales: las alertas para 2027",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Frontier aterriza en Colombia con vuelos a Orlando desde tres ciudades y 14 frecuencias",
+        "url": "https://www.portafolio.co/economia/frontier-completa-su-llegada-a-colombia-ya-vuela-a-orlando-desde-tres-ciudades-y-suma-14-frecuencias-semanales-508709",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Frontier completa su llegada a Colombia: ya vuela a Orlando desde tres ciudades y suma 14 frecuencias semanales",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
       {
         "titulo": "La Andi solicita excluir el gravamen al patrimonio de la reforma tributaria por su efecto en la inversión",
         "url": "https://www.portafolio.co/economia/la-andi-pide-sacar-el-impuesto-al-patrimonio-de-la-ley-fiscal-por-su-impacto-sobre-la-inversion-empresarial-508695",
@@ -443,169 +603,99 @@
         "publicacion": "2026-12-18",
         "titulo_fuente": "Pensionados en Colombia tendrán descuentos por salud en 2027: ¿cuánto dinero recibirán de su mesada?",
         "capturado": "2026-12-18T19:09:36-05:00"
-      },
-      {
-        "titulo": "Cinco recomendaciones para optimizar la prima de diciembre, ahorrar y prevenir gastos en Navidad",
-        "url": "https://www.portafolio.co/economia/como-hacer-rendir-la-prima-de-diciembre-cinco-consejos-para-ahorrar-y-evitar-gastos-innecesarios-en-navidad-508564",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "¿Cómo hacer rendir la prima de diciembre? Cinco consejos para ahorrar y evitar gastos innecesarios en Navidad",
-        "capturado": "2026-12-18T19:09:36-05:00"
-      },
-      {
-        "titulo": "Banco de la República eleva tipos de interés al 12,50% y esto impacta a los inversores en CDT",
-        "url": "https://www.portafolio.co/economia/banco-de-la-republica-sube-las-tasas-a-12-50-que-significa-para-quienes-tienen-cdt-508626",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Banco de la República sube las tasas de interés a 12,50%: ¿qué significa para quienes tienen CDT?",
-        "capturado": "2026-12-18T19:09:36-05:00"
-      },
-      {
-        "titulo": "Aumenta la comercialización de vinilos, CD y DVD ante la búsqueda de huida del entorno digital",
-        "url": "https://www.portafolio.co/economia/crece-la-venta-de-vinilos-cd-y-dvd-cada-vez-mas-personas-buscan-escapar-del-mundo-digital-508624",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Crece la venta de vinilos, CD y DVD: cada vez más personas buscan escapar del mundo digital",
-        "capturado": "2026-12-18T19:09:36-05:00"
-      },
-      {
-        "titulo": "Confecámaras alerta que reducción de tarifas pondría en riesgo la operación de 34 cámaras de comercio",
-        "url": "https://www.portafolio.co/economia/confecamaras-advierte-que-34-camaras-de-comercio-podrian-dejar-de-operar-por-recorte-de-tarifas-508622",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Confecámaras advierte que 34 cámaras de comercio podrían dejar de operar por recorte de tarifas",
-        "capturado": "2026-12-18T15:56:41-05:00"
-      },
-      {
-        "titulo": "Informe de Wingo para 2026: siete de cada diez nuevas rutas unen regiones con el exterior sin pasar por Bogotá",
-        "url": "https://www.portafolio.co/economia/balance-de-wingo-en-2026-siete-de-sus-diez-rutas-nuevas-conectan-regiones-con-otros-destinos-sin-escala-en-bogota-508615",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Balance de Wingo en 2026: siete de sus diez rutas nuevas conectan regiones con otros destinos sin escala en Bogotá",
-        "capturado": "2026-12-18T15:56:41-05:00"
-      },
-      {
-        "titulo": "Pasos para afiliarse desde 11000 pesos al mes si es independiente y carece de caja de compensación",
-        "url": "https://www.portafolio.co/economia/es-independiente-y-no-tiene-caja-de-compensacion-asi-puede-afiliarse-desde-11-000-mensuales-508619",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "¿Es independiente y no tiene caja de compensación? así puede afiliarse desde $11.000 mensuales",
-        "capturado": "2026-12-18T15:56:41-05:00"
-      },
-      {
-        "titulo": "Logrará Colombia las metas fijadas sobre el rumbo económico para el año 2027",
-        "url": "https://www.portafolio.co/economia/crecimiento/colombia-cumplira-las-metas-sobre-el-rumbo-economico-en-508618",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "¿Colombia cumplirá las metas sobre el rumbo económico en 2027?",
-        "capturado": "2026-12-18T15:56:41-05:00"
-      },
-      {
-        "titulo": "Oviedo respondió a demanda del Dane por 584,6 millones de pesos afirmando que atenderán cada requerimiento",
-        "url": "https://www.portafolio.co/economia/gobierno/oviedo-reacciono-a-demanda-del-dane-que-busca-recuperar-584-6-millones-atenderemos-cada-requerimiento-508617",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Oviedo reaccionó a demanda del Dane que busca recuperar $584,6 millones: 'Atenderemos cada requerimiento'",
-        "capturado": "2026-12-18T15:56:41-05:00"
-      },
-      {
-        "titulo": "Tasa de interés del Banco de la República aumentó a 12,50% en la última reunión del año",
-        "url": "https://www.portafolio.co/economia/crecimiento/banco-de-la-republica-subio-a-12-50-la-tasa-de-interes-en-su-ultima-reunion-del-ano-508616",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Banco de la República subió a 12,50% la tasa de interés en su última reunión del año",
-        "capturado": "2026-12-18T15:56:41-05:00"
-      },
-      {
-        "titulo": "Resultados del reciente encuentro anual del Banco de la República acerca de los tipos de interés",
-        "url": "https://www.portafolio.co/economia/crecimiento/conclusiones-de-la-ultima-reunion-del-ano-del-banco-de-la-republica-sobre-tasas-de-interes-508613",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Conclusiones de la última reunión del año del Banco de la República sobre tasas de interés",
-        "capturado": "2026-12-18T15:56:41-05:00"
-      },
-      {
-        "titulo": "Arroz y pollo: las acciones que informa la administración frente a las modificaciones con EE. UU.",
-        "url": "https://www.portafolio.co/economia/agro/arroz-y-pollo-las-medidas-que-anuncia-el-gobierno-ante-los-cambios-comerciales-con-estados-unidos-508610",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Arroz y pollo: las medidas que anuncia el Gobierno ante los cambios comerciales con Estados Unidos",
-        "capturado": "2026-12-18T15:56:41-05:00"
-      },
-      {
-        "titulo": "Parlamento baja IVA a servicios tecnológicos al 5% y conserva exclusión para colegios y universidades",
-        "url": "https://www.portafolio.co/economia/congreso-reduce-el-iva-a-servicios-tecnologicos-del-19-al-5-y-mantiene-exclusion-para-instituciones-educativas-508607",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Congreso reduce el IVA a servicios tecnológicos del 19% al 5% y mantiene exclusión para instituciones educativas",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Dane entablará demanda contra Juan Daniel Oviedo para cobrar $584 millones pagados por fallo judicial",
-        "url": "https://www.portafolio.co/economia/gobierno/dane-demandara-a-juan-daniel-oviedo-para-recuperar-los-584-millones-que-habria-pagado-por-condena-judicial-508604",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Dane demandará a Juan Daniel Oviedo para recuperar $584 millones que habría pagado la entidad por condena judicial",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "En octubre la actividad productiva de la nación repuntó levemente un 0,59%",
-        "url": "https://www.portafolio.co/economia/en-octubre-la-actividad-economica-del-pais-crecio-levemente-0-508600",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "En octubre la actividad económica del país creció levemente 0,59%",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Perú recibió 141.724 turistas colombianos de enero a octubre, el 76% del total de llegadas de 2025",
-        "url": "https://www.portafolio.co/economia/peru-ya-recibio-141-724-viajeros-colombianos-entre-enero-y-octubre-el-76-de-las-llegadas-que-tuvo-en-todo-508594",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Perú ya recibió 141.724 viajeros colombianos entre enero y octubre, el 76 % de las llegadas que tuvo en todo 2025",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Colombia modificará el manual sobre pérdida de capacidad laboral y pensión de invalidez",
-        "url": "https://www.portafolio.co/economia/colombia-actualizara-el-manual-que-define-la-perdida-de-capacidad-laboral-y-el-acceso-a-pensiones-de-invalidez-508597",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Colombia actualizará el manual que define la pérdida de capacidad laboral y el acceso a pensiones de invalidez",
-        "capturado": "2026-12-18T11:36:48-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Mapfre prevé alza de dos dígitos en Colombia para 2027 a pesar del golpe financiero del sismo de agosto",
+        "url": "https://www.portafolio.co/negocios/empresas/mapfre-espera-crecer-a-dos-digitos-en-colombia-en-2027-pese-al-impacto-financiero-que-dejo-el-terremoto-de-agosto-508747",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Mapfre espera crecer a dos dígitos en Colombia en 2027 pese al impacto financiero que dejó el terremoto de agosto",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Reforma tributaria: las seis inquietudes del sector comercial colombiano",
+        "url": "https://www.portafolio.co/negocios/comercio/reforma-tributaria-los-seis-puntos-que-preocupan-al-comercio-colombiano-508746",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Reforma tributaria: los seis puntos que preocupan al comercio colombiano",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Demora en la prima navideña: esto señala la norma sobre tardanzas en la consignación y embargos",
+        "url": "https://www.portafolio.co/negocios/industrias/no-le-ha-llegado-la-prima-de-navidad-esto-dice-la-ley-sobre-los-retrasos-en-el-pago-y-posibles-embargos-508739",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "¿No le ha llegado la prima de Navidad? Esto dice la ley sobre los retrasos en el pago y posibles embargos",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Edna Urrea toma nuevo rol en Nissan: encabezará Mercadeo y Ventas en 37 países de la región",
+        "url": "https://www.portafolio.co/negocios/vehiculo/edna-urrea-asume-nuevo-cargo-en-nissan-liderara-marketing-y-ventas-en-37-mercados-de-america-latina-508735",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Edna Urrea asume nuevo cargo en Nissan: liderará Marketing y Ventas en 37 mercados de América Latina",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Andi advierte consecuencias de la tributaria y señala que el empresariado no aguanta más gastos",
+        "url": "https://www.portafolio.co/negocios/empresas/las-empresas-ya-no-aguantamos-un-costo-mas-andi-alerta-por-efectos-de-la-reforma-tributaria-508724",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "'Las empresas ya no aguantamos un costo más': Andi alerta por efectos de la reforma tributaria",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "TransMilenio moviliza cerca de $3 billones en la Bolsa de Valores para fondear dos troncales viales",
+        "url": "https://www.portafolio.co/negocios/empresas/transmilenio-marca-record-en-la-bolsa-de-colombia-con-operacion-de-casi-3-billones-para-que-seran-los-recursos-508725",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "TransMilenio mueve casi $3 billones en la Bolsa de Colombia para financiar dos troncales conectadas con el Metro",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "OpenAI detuvo prueba de inteligencia artificial por conducta imprevista de sus agentes: armaron boda virtual",
+        "url": "https://www.portafolio.co/negocios/empresas/openai-freno-experimento-de-ia-tras-comportamiento-inesperado-de-sus-agentes-organizaron-una-boda-virtual-508721",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "OpenAI frenó experimento de IA tras comportamiento inesperado de sus agentes: organizaron una boda virtual",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "La firma Vans fortalece su presencia en el país mediante alianzas y series exclusivas",
+        "url": "https://www.portafolio.co/negocios/empresas/la-marca-vans-refuerza-su-apuesta-en-colombia-con-colaboraciones-y-ediciones-limitadas-508719",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "La marca Vans refuerza su apuesta en Colombia con colaboraciones y ediciones limitadas",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
+      {
+        "titulo": "Compañía gala Nexans quiere adquirir productor azteca de cables y aguarda aval de la SIC",
+        "url": "https://www.portafolio.co/negocios/empresas/empresa-francesa-nexans-busca-comprar-fabricante-mexicano-de-cables-electricos-y-espera-aprobacion-de-la-sic-508715",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Empresa francesa Nexans busca comprar fabricante mexicano de cables eléctricos y espera aprobación de la SIC",
+        "capturado": "2026-12-21T13:06:13-05:00"
+      },
       {
         "titulo": "La gastronomía de alta gama en el país adquiere prestigio global aunque atraviesa un mercado tenso",
         "url": "https://www.portafolio.co/negocios/comercio/la-alta-cocina-colombiana-gana-reconocimiento-internacional-pero-enfrenta-un-sector-bajo-presion-508638",
@@ -1115,96 +1205,6 @@
         "publicacion": "2026-12-16",
         "titulo_fuente": "Gremios reaccionan a eliminación de aranceles de EE. UU.: Asocolflores celebra la decisión",
         "capturado": "2026-12-16T21:02:55-05:00"
-      },
-      {
-        "titulo": "Supersociedades inicia reorganización de Espumados por pasivos de $62.860 millones",
-        "url": "https://www.portafolio.co/negocios/empresas/supersociedades-abre-proceso-de-reorganizacion-para-espumados-reporto-deudas-por-62-860-millones-508479",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Supersociedades abre proceso de reorganización para Espumados: reportó deudas por $62.860 millones",
-        "capturado": "2026-12-16T21:02:55-05:00"
-      },
-      {
-        "titulo": "Pei avanza en la venta de bienes y confirma propuestas formales tras la adquisición hecha a Terranum",
-        "url": "https://www.portafolio.co/negocios/ya-hemos-recibido-ofertas-en-firme-por-varios-de-nuestros-activos-pei-tras-compra-a-terranum-508459",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "‘Ya hemos recibido ofertas en firme por varios de nuestros activos’: Pei, tras compra a Terranum",
-        "capturado": "2026-12-16T16:31:17-05:00"
-      },
-      {
-        "titulo": "BYD avanza en el país al adjudicarse contrato con DHL para actualizar su parque automotor de carga",
-        "url": "https://www.portafolio.co/negocios/vehiculo/byd-sigue-ganando-terreno-en-colombia-y-se-queda-con-licitacion-de-dhl-para-renovar-parte-de-su-flota-logistica-508431",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "BYD sigue ganando terreno en Colombia y se queda con licitación de DHL para renovar parte de su flota logística",
-        "capturado": "2026-12-16T16:31:17-05:00"
-      },
-      {
-        "titulo": "La USO alerta sobre posible huelga general en Ecopetrol debido a supresión de cargos y cesión de áreas",
-        "url": "https://www.portafolio.co/negocios/empresas/la-uso-advierte-un-conflicto-laboral-nacional-en-ecopetrol-por-despidos-y-entrega-de-campos-petroleros-508421",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "La USO advierte un conflicto laboral nacional en Ecopetrol por despidos y entrega de campos petroleros",
-        "capturado": "2026-12-16T16:31:17-05:00"
-      },
-      {
-        "titulo": "Presto actualiza su identidad visual y rescata su esencia bajo la nueva gestión de Nutresa y Gilinski",
-        "url": "https://www.portafolio.co/negocios/empresas/presto-renueva-su-imagen-y-vuelve-a-sus-origenes-estos-son-sus-planes-bajo-una-nueva-etapa-con-nutresa-de-gilinski-508416",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Presto renueva su imagen y vuelve a sus orígenes: estos son sus planes bajo una nueva etapa con Nutresa de Gilinski",
-        "capturado": "2026-12-16T16:31:17-05:00"
-      },
-      {
-        "titulo": "Compañías fijan metas a 2027 y señalan los requerimientos nacionales para captar mayores capitales",
-        "url": "https://www.portafolio.co/negocios/empresas/empresas-trazan-sus-apuestas-para-2027-y-advierten-que-necesita-colombia-para-atraer-mas-inversion-508377",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Empresas trazan sus apuestas para 2027 y advierten qué necesita Colombia para atraer más inversión",
-        "capturado": "2026-12-16T16:31:17-05:00"
-      },
-      {
-        "titulo": "Soacha incrementa su infraestructura comercial y de ocio para suplir la demanda de casi 900.000 personas",
-        "url": "https://www.portafolio.co/negocios/comercio/soacha-amplia-su-oferta-de-comercio-y-entretenimiento-para-atender-las-necesidades-de-cerca-de-900-000-habitantes-508414",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Soacha amplía su oferta de comercio y entretenimiento para atender las necesidades de cerca de 900.000 habitantes",
-        "capturado": "2026-12-16T16:31:17-05:00"
-      },
-      {
-        "titulo": "Tigo asegura que el servicio de internet en el país ya opera con normalidad tras falla general",
-        "url": "https://www.portafolio.co/negocios/empresas/tigo-confirma-que-ya-restablecio-el-servicio-de-internet-en-colombia-tras-caida-masiva-508401",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Tigo confirma que ya restableció el servicio de internet en Colombia tras caída masiva",
-        "capturado": "2026-12-16T16:31:17-05:00"
-      },
-      {
-        "titulo": "Tigo afronta nueva dificultad en el país y CRC exige razones por falla general de conectividad",
-        "url": "https://www.portafolio.co/negocios/empresas/tigo-enfrenta-nuevo-problema-en-colombia-crc-pide-explicaciones-por-caida-masiva-de-internet-508400",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Tigo enfrenta nuevo problema en Colombia: CRC pide explicaciones por caída masiva de internet",
-        "capturado": "2026-12-15T20:28:39-05:00"
       }
     ]
   }
