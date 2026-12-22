@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-21T13:06:13-05:00",
-  "nuevos_en_esta_corrida": 25,
+  "actualizado": "2026-12-21T19:56:16-05:00",
+  "nuevos_en_esta_corrida": 23,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Nuevas normas europeas para el café colombiano: cifras del plan para salvaguardar las exportaciones",
+        "url": "https://www.portafolio.co/economia/agro/cafe-colombiano-enfrenta-nuevas-reglas-en-europa-estas-son-las-cifras-de-la-estrategia-para-proteger-sus-ventas-508776",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Café colombiano enfrenta nuevas reglas en Europa: estas son las cifras de la estrategia para proteger sus ventas",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "La inversión extranjera en el país repuntó un poco en noviembre y supera la cifra del año pasado",
+        "url": "https://www.portafolio.co/economia/finanzas/inversion-extranjera-en-colombia-comenzo-a-reaccionar-levemente-en-noviembre-y-ya-esta-por-encima-que-hace-un-ano-508775",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Inversión extranjera en Colombia comenzó a reaccionar levemente en noviembre y ya está por encima que hace un año",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Colombia Fintech avala la eliminación del gravamen entre cuentas propias y aplaude su aval legislativo",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/colombia-fintech-defendio-el-fin-del-4x1-000-entre-cuentas-propias-y-celebra-su-aprobacion-en-el-congreso-508774",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Colombia Fintech defendió el fin del 4x1.000 entre cuentas propias y celebra su aprobación en el Congreso",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Educación dual pretende impulsar el trabajo para jóvenes y ya cuenta con 20 compañías en el país",
+        "url": "https://www.portafolio.co/economia/empleo/formacion-dual-busca-abrir-mas-oportunidades-de-empleo-juvenil-20-empresas-ya-participan-en-colombia-508771",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Formación dual busca abrir más oportunidades de empleo juvenil: 20 empresas ya participan en Colombia",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Reforma de salvamento fiscal: estos son los tributos principales que pagarán los colombianos desde 2027",
+        "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-estos-son-los-principales-impuestos-que-tendran-los-colombianos-a-partir-de-508772",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Ley de rescate fiscal: estos son los principales impuestos que tendrán los colombianos a partir de 2027",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "El Fenómeno de El Niño altera la economía familiar: este es el rubro que más reducen los hogares",
+        "url": "https://www.portafolio.co/economia/el-nino-cambia-el-bolsillo-de-los-hogares-este-es-el-gasto-que-mas-recortan-las-familias-508770",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "El Niño cambia el bolsillo de los hogares: este es el gasto que más recortan las familias",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "El 2026 termina con aumento salarial del 10,1%, interés del Emisor al 12,5% y tributaria avalada",
+        "url": "https://www.portafolio.co/economia/gobierno/el-2026-cierra-con-alza-de-10-1-en-el-salario-tasa-al-12-5-del-banco-de-la-republica-y-tributaria-aprobada-508765",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "El 2026 cierra con alza de 10,1% en el salario, tasa al 12,5% del Banco de la República y tributaria aprobada",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Requisitos exigidos por el Ministerio de Transporte para el registro de una moto nueva en el país",
+        "url": "https://www.portafolio.co/economia/los-documentos-necesita-para-matricular-una-moto-nueva-en-colombia-segun-el-ministerio-de-transporte-508762",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Los documentos necesita para matricular una moto nueva en Colombia, según el Ministerio de Transporte",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Nuevos aportes parafiscales preocupan a las IPS: empezarían en abril de 2027 pidiendo más fondos",
+        "url": "https://www.portafolio.co/economia/gobierno/las-nuevas-cargas-parafiscales-inquietan-a-las-ips-entrarian-en-vigor-en-abril-de-2027-y-exigirian-mas-recursos-508760",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Las nuevas cargas parafiscales inquietan a las IPS: entrarían en vigor en abril de 2027 y exigirían más recursos",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Cuota mensual de ahorro para la universidad infantil: especialistas aconsejan empezar al nacer",
+        "url": "https://www.portafolio.co/economia/cuanto-debe-ahorrar-al-mes-para-la-universidad-de-sus-hijos-expertos-recomiendan-iniciar-desde-el-primer-ano-508755",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "¿Cuánto debe ahorrar al mes para la universidad de sus hijos? Expertos recomiendan iniciar desde el primer año",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Colombia sube 3,8% la elaboración de aceite de palma, a pesar del descenso visto en noviembre",
+        "url": "https://www.portafolio.co/economia/agro/colombia-aumenta-3-8-la-produccion-de-aceite-de-palma-pese-a-la-caida-registrada-durante-noviembre-508754",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Colombia aumenta 3,8% la producción de aceite de palma, pese a la caída registrada durante noviembre",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "AmCham solicita acciones para fomentar inversión y empleo formal tras sanción de la Ley de Rescate Fiscal",
+        "url": "https://www.portafolio.co/economia/gobierno/amcham-pide-medidas-para-impulsar-la-inversion-y-el-empleo-formal-tras-aprobacion-de-la-ley-de-rescate-fiscal-508751",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "AmCham pide medidas para impulsar la inversión y el empleo formal tras aprobación de la Ley de Rescate Fiscal",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Cadenalac surge como el único gremio integrador de la cadena láctea para fomentar su competitividad nacional",
+        "url": "https://www.portafolio.co/economia/agro/nace-cadenalac-el-unico-gremio-que-reune-a-toda-la-cadena-lactea-para-impulsar-su-competitividad-en-colombia-508612",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Nace Cadenalac, el único gremio que reúne a toda la cadena láctea para impulsar su competitividad en Colombia",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Basta o no la Ley de Rescate: el ajuste fiscal pendiente en Colombia para frenar el endeudamiento",
+        "url": "https://www.portafolio.co/economia/es-suficiente-la-ley-de-rescate-el-ajuste-fiscal-que-colombia-todavia-necesita-para-frenar-su-deuda-508750",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "¿Es suficiente la Ley de Rescate? El ajuste fiscal que Colombia todavía necesita para frenar su deuda",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Salario mínimo 2027: el 64 % de los que ganan más del mínimo cambiaría de empleo si no hay alza salarial",
+        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-64-de-quienes-ganan-mas-del-minimo-buscaria-otro-empleo-si-su-sueldo-no-sube-508740",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Salario mínimo 2027: 64 % de quienes ganan más del mínimo buscaría otro empleo si su sueldo no sube",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "JetSMART recibe US$ 88 millones de AIP Capital para cancelar anticipos de aeronaves Airbus A320neo y A321neo",
+        "url": "https://www.portafolio.co/economia/jetsmart-consigue-us-88-millones-de-aip-capital-para-pagar-anticipos-de-nuevos-aviones-airbus-a320neo-y-a321neo-508744",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "JetSMART consigue US$ 88 millones de AIP Capital para pagar anticipos de nuevos aviones Airbus A320neo y A321neo",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
       {
         "titulo": "Nuevos límites de declaración de renta para personas naturales según la ley de salvavidas fiscal",
         "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-asi-quedaron-los-nuevos-topes-para-declarar-renta-de-personas-naturales-508745",
@@ -443,169 +603,79 @@
         "publicacion": "2026-12-19",
         "titulo_fuente": "Colombia es el segundo productor de açaí del mundo: su participación en un mercado de US$1.900 millones",
         "capturado": "2026-12-19T15:01:49-05:00"
-      },
-      {
-        "titulo": "Postulan hasta julio de 2027 la vigencia del nuevo marco tarifario de aseo en Colombia",
-        "url": "https://www.portafolio.co/economia/regiones/aplazan-hasta-julio-de-2027-la-entrada-en-vigor-del-nuevo-marco-tarifario-del-servicio-publico-de-aseo-en-colombia-508653",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Aplazan hasta julio de 2027 la entrada en vigor del nuevo marco tarifario del servicio público de aseo en Colombia",
-        "capturado": "2026-12-19T15:01:49-05:00"
-      },
-      {
-        "titulo": "Ideam alerta por calor este fin de semana en Colombia y pronostica el tiempo en Bogotá",
-        "url": "https://www.portafolio.co/economia/regiones/ideam-advierte-por-altas-temperaturas-en-colombia-este-fin-de-semana-asi-estara-el-clima-en-bogota-508652",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Ideam advierte por altas temperaturas en Colombia este fin de semana: así estará el clima en Bogotá",
-        "capturado": "2026-12-19T11:34:05-05:00"
-      },
-      {
-        "titulo": "Cual fue el impacto del alza del salario minimo en el incremento de tasas del Banco de la Republica",
-        "url": "https://www.portafolio.co/economia/finanzas/que-tanto-influyo-el-aumento-del-salario-minimo-en-la-decision-del-banco-de-la-republica-de-subir-las-tasas-508649",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "¿Qué tanto influyó el aumento del salario mínimo en la decisión del Banco de la República de subir las tasas?",
-        "capturado": "2026-12-19T11:34:05-05:00"
-      },
-      {
-        "titulo": "Mipymes podrian ver caer hasta 49,5 % sus ganancias por el salario minimo de 2027 segun estudio",
-        "url": "https://www.portafolio.co/economia/empleo/con-alza-del-salario-minimo-para-2027-mipymes-podrian-perder-hasta-49-5-de-sus-utilidades-dice-nuevo-analisis-508646",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Con alza del salario mínimo para 2027, mipymes podrían perder hasta 49,5 % de sus utilidades, dice nuevo análisis",
-        "capturado": "2026-12-19T11:34:05-05:00"
-      },
-      {
-        "titulo": "Lider de la Andi admite que tratado con EE UU adelantaria el fin de aranceles al arroz",
-        "url": "https://www.portafolio.co/economia/agro/presidenta-de-la-andi-reconoce-que-acuerdo-comercial-con-ee-uu-anticiparia-eliminacion-de-los-aranceles-al-arroz-508647",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Presidenta de la Andi reconoce que acuerdo comercial con EE. UU. anticiparía eliminación de los aranceles al arroz",
-        "capturado": "2026-12-19T11:34:05-05:00"
-      },
-      {
-        "titulo": "CGT aplaude que quitaron articulo de Ley de Rescate que movia dineros de cajas a salud",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/cgt-celebra-retiro-de-articulo-de-la-ley-de-rescate-que-trasladaba-recursos-de-cajas-de-compensacion-a-la-salud-508645",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "CGT celebra retiro de artículo de la Ley de Rescate que trasladaba recursos de cajas de compensación a la salud",
-        "capturado": "2026-12-19T11:34:05-05:00"
-      },
-      {
-        "titulo": "Proyecto de Ley de Rescate Fiscal va a conciliacion tras mas de cuatro dias de discusion",
-        "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-pasa-a-conciliacion-tras-mas-de-cuatro-dias-de-debate-en-senado-y-camara-508644",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Ley de Rescate Fiscal pasa a conciliación tras más de cuatro días de debate en Senado y Cámara",
-        "capturado": "2026-12-19T11:34:05-05:00"
-      },
-      {
-        "titulo": "María Fernanda Cabal señaló cinco peligros económicos nacionales y sugirió disminuir el gasto estatal",
-        "url": "https://www.portafolio.co/economia/maria-fernanda-cabal-alerto-por-cinco-riesgos-para-la-economia-colombiana-y-propuso-recortar-el-gasto-publico-508637",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "María Fernanda Cabal alertó por cinco riesgos para la economía colombiana y propuso recortar el gasto público",
-        "capturado": "2026-12-19T00:35:32-05:00"
-      },
-      {
-        "titulo": "El gremio agrario advierte que un nuevo gravamen al carbono encarecería los insumos agrícolas",
-        "url": "https://www.portafolio.co/economia/gobierno/nuevo-impuesto-al-carbono-podria-encarecer-los-fertilizantes-alerta-del-sector-agropecuario-508636",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Nuevo impuesto al carbono podría encarecer los fertilizantes: alerta del sector agropecuario",
-        "capturado": "2026-12-19T00:35:32-05:00"
-      },
-      {
-        "titulo": "El Congreso avaló exención de renta por dieciséis años para reducir pagos de empresas colombianas",
-        "url": "https://www.portafolio.co/economia/empresas-en-colombia-podran-pagar-menos-renta-congreso-aprobo-beneficio-tributario-por-16-anos-508635",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Empresas en Colombia podrán pagar menos renta: Congreso aprobó beneficio tributario por 16 años",
-        "capturado": "2026-12-19T00:35:32-05:00"
-      },
-      {
-        "titulo": "Habi incursiona en el mercado bursátil con su oferta de préstamos para vivienda y así operará",
-        "url": "https://www.portafolio.co/economia/habi-lleva-su-negocio-de-creditos-de-vivienda-al-mercado-de-capitales-como-funcionara-508634",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Habi lleva su negocio de créditos de vivienda al mercado de capitales: ¿cómo funcionará?",
-        "capturado": "2026-12-19T00:35:32-05:00"
-      },
-      {
-        "titulo": "Descuentos vigentes hasta el 24 de diciembre para adquirir los obsequios de Navidad faltantes",
-        "url": "https://www.portafolio.co/economia/aun-no-compra-los-regalos-de-navidad-estas-son-las-ofertas-disponibles-hasta-el-24-de-diciembre-508633",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "¿Aún no compra los regalos de Navidad? Estas son las ofertas disponibles hasta el 24 de diciembre",
-        "capturado": "2026-12-19T00:35:32-05:00"
-      },
-      {
-        "titulo": "El gasto estatal en contratistas creció nueve veces desde 2012 y la Ley de Rescate no los bajaría todos",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/gasto-en-contratistas-del-estado-se-multiplico-por-nueve-desde-2012-la-ley-de-rescate-no-los-reduciria-todos-508629",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Gasto en contratistas del Estado se multiplicó por nueve desde 2012: la Ley de Rescate no los reduciría todos",
-        "capturado": "2026-12-18T19:09:36-05:00"
-      },
-      {
-        "titulo": "Ajustes al 4x1.000: avalan exención para transferir fondos entre cuentas propias en distintos bancos",
-        "url": "https://www.portafolio.co/economia/finanzas/cambios-en-el-4x1-000-aprueban-exencion-para-mover-dinero-entre-cuentas-del-mismo-titular-en-diferentes-bancos-508631",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Cambios en el 4x1.000: aprueban exención para mover dinero entre cuentas del mismo titular en diferentes bancos",
-        "capturado": "2026-12-18T19:09:36-05:00"
-      },
-      {
-        "titulo": "Razones de la caída del dólar en Colombia esta semana y su comportamiento en el debate de la Ley",
-        "url": "https://www.portafolio.co/economia/por-que-cayo-el-dolar-en-colombia-esta-semana-asi-se-comporto-la-divisa-durante-la-discusion-de-la-ley-de-rescate-508630",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "¿Por qué cayó el dólar en Colombia esta semana? así se comportó la divisa durante la discusión de la Ley de Rescate",
-        "capturado": "2026-12-18T19:09:36-05:00"
-      },
-      {
-        "titulo": "En 2027 habrá descuentos de salud a pensionados en Colombia y este será el monto de su mesada",
-        "url": "https://www.portafolio.co/economia/pensionados-en-colombia-tendran-descuentos-por-salud-en-2027-cuanto-dinero-recibiran-de-su-mesada-508565",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Pensionados en Colombia tendrán descuentos por salud en 2027: ¿cuánto dinero recibirán de su mesada?",
-        "capturado": "2026-12-18T19:09:36-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Proproductores y campesinos de EE. UU. aplauden el pacto arancelario estadounidense con Colombia",
+        "url": "https://www.portafolio.co/negocios/comercio/agricultores-y-manufactureros-estadounidenses-celebran-el-acuerdo-arancelario-de-estados-unidos-con-colombia-508778",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Agricultores y manufactureros estadounidenses celebran el acuerdo arancelario de Estados Unidos con Colombia",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Colombia agranda su tratado con El Salvador: dieciséis bienes ingresarán libres de tributo y habrá rebajas",
+        "url": "https://www.portafolio.co/negocios/comercio/colombia-amplia-su-tlc-con-el-salvador-16-productos-entraran-a-ese-pais-sin-arancel-y-otros-tendran-descuentos-508777",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Colombia amplía su TLC con El Salvador: 16 productos entrarán a ese país sin arancel y otros tendrán descuentos",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Assist Card subió en Colombia en 2026: Norteamérica encabezó los auxilios y el Mundial abarcó el 87 por ciento",
+        "url": "https://www.portafolio.co/negocios/empresas/assist-card-crecio-en-colombia-en-2026-ee-uu-lidero-las-atenciones-y-el-mundial-concentro-el-87-de-ellas-508773",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Assist Card creció en Colombia en 2026: EE. UU. lideró las atenciones y el Mundial concentró el 87 % de ellas",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "La Riviera recuperará transacciones monetarias tras salir del listado Ofac, apodado Lista Clinton",
+        "url": "https://www.portafolio.co/negocios/empresas/la-riviera-podra-recuperar-operaciones-financieras-e-importaciones-tras-decision-de-la-ofac-508768",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "La Riviera podrá recuperar operaciones financieras tras su salida de la lista Ofac, más conocida como Lista Clinton",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Título de Ecopetrol bajó más de 33 % desde su pico de septiembre: qué ocurre con su valor en Wall Street",
+        "url": "https://www.portafolio.co/negocios/empresas/accion-de-ecopetrol-cayo-mas-de-33-desde-su-maximo-de-septiembre-que-esta-pasando-con-su-precio-en-wall-street-508761",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Acción de Ecopetrol cayó más de 33 % desde su máximo de septiembre: qué está pasando con su precio en Wall Street",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Smurfit Westrock pretende comprar dos firmas de embalaje del conglomerado austral CMPC",
+        "url": "https://www.portafolio.co/negocios/industrias/smurfit-westrock-busca-adquirir-dos-empresas-de-empaques-del-grupo-chileno-cmpc-508757",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "Smurfit Westrock busca adquirir dos empresas de empaques del grupo chileno CMPC",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
+      {
+        "titulo": "Issa Vásquez pasó de estar al borde de la quiebra a comercializar un millón de unidades con Natif",
+        "url": "https://www.portafolio.co/negocios/empresas/de-casi-quebrar-a-vender-mas-de-un-millon-de-unidades-el-salto-empresarial-de-issa-vasquez-con-su-marca-natif-508753",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-21",
+        "titulo_fuente": "De casi quebrar a vender más de un millón de unidades: el salto empresarial de Issa Vásquez con su marca Natif",
+        "capturado": "2026-12-21T19:56:16-05:00"
+      },
       {
         "titulo": "Mapfre prevé alza de dos dígitos en Colombia para 2027 a pesar del golpe financiero del sismo de agosto",
         "url": "https://www.portafolio.co/negocios/empresas/mapfre-espera-crecer-a-dos-digitos-en-colombia-en-2027-pese-al-impacto-financiero-que-dejo-el-terremoto-de-agosto-508747",
@@ -1135,76 +1205,6 @@
         "publicacion": "2026-12-17",
         "titulo_fuente": "Arkitect fortalece su expansión en Colombia con nueva tienda en Barranquilla",
         "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Diciembre y enero: conozca los días de cierre de las oficinas físicas de Bancolombia",
-        "url": "https://www.portafolio.co/negocios/empresas/horarios-de-bancolombia-en-diciembre-y-enero-consulte-que-dias-cierran-sucursales-fisicas-por-temporada-decembrina-508505",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Horarios de Bancolombia en diciembre y enero: consulte qué días cierran sucursales físicas por temporada decembrina",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Ecopetrol prepara cambios administrativos con supresión de vicepresidencias y plan Renacer",
-        "url": "https://www.portafolio.co/negocios/empresas/ecopetrol-alista-remezon-administrativo-eliminara-vicepresidencias-y-reorganizara-su-estructura-bajo-plan-renacer-508484",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Ecopetrol alista remezón administrativo: eliminará vicepresidencias y reorganizará su estructura bajo plan Renacer",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Este año salieron del país 25.384 Renault Kwid con destino internacional",
-        "url": "https://www.portafolio.co/negocios/vehiculo/colombia-exporto-25-384-renault-kwid-este-ano-508500",
-        "resumen": "",
-        "autor": "Cesar giraldo",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Colombia exportó 25.384 Renault Kwid este año",
-        "capturado": "2026-12-17T03:43:18-05:00"
-      },
-      {
-        "titulo": "La vagoneta Mazda CX-5 representa el nuevo atractivo del fabricante japonés",
-        "url": "https://www.portafolio.co/negocios/vehiculo/suv-mazda-cx-5-la-nueva-seduccion-de-la-marca-nipona-508499",
-        "resumen": "",
-        "autor": "Cesar giraldo",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "SUV Mazda CX-5 la nueva seducción de la marca nipona",
-        "capturado": "2026-12-17T03:43:18-05:00"
-      },
-      {
-        "titulo": "Ecopetrol reduce un 33% sus vicepresidencias y modifica su esquema organizacional",
-        "url": "https://www.portafolio.co/negocios/empresas/ecopetrol-recorta-33-sus-vicepresidencias-y-anuncia-cambios-en-su-estructura-organizacional-508484",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Ecopetrol recorta 33% sus vicepresidencias y anuncia cambios en su estructura organizacional",
-        "capturado": "2026-12-16T21:02:55-05:00"
-      },
-      {
-        "titulo": "Ecopetrol apunta a Vaca Muerta: las estrategias para reactivar su expansión",
-        "url": "https://www.portafolio.co/negocios/inversion/ecopetrol-pone-la-mira-en-vaca-muerta-estas-son-las-apuestas-con-las-que-quiere-recuperar-su-crecimiento-508483",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Inversion",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Ecopetrol pone la mira en Vaca Muerta: estas son las apuestas con las que quiere recuperar su crecimiento",
-        "capturado": "2026-12-16T21:02:55-05:00"
-      },
-      {
-        "titulo": "Gremios opinan sobre el fin de aranceles estadounidenses: Asocolflores aplaude la medida",
-        "url": "https://www.portafolio.co/negocios/comercio/gremios-reaccionan-a-eliminacion-de-aranceles-de-ee-uu-asocolflores-celebra-la-decision-508482",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-16",
-        "titulo_fuente": "Gremios reaccionan a eliminación de aranceles de EE. UU.: Asocolflores celebra la decisión",
-        "capturado": "2026-12-16T21:02:55-05:00"
       }
     ]
   }
