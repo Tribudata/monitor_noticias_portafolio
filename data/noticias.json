@@ -1,9 +1,149 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-22T10:13:15-05:00",
-  "nuevos_en_esta_corrida": 18,
+  "actualizado": "2026-12-22T15:57:45-05:00",
+  "nuevos_en_esta_corrida": 19,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Impuesto predial en 2027: monto a cancelar tras las modificaciones avaladas en la Ley de Rescate",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/impuesto-predial-2027-cuanto-se-pagara-tras-los-cambios-aprobados-en-la-ley-de-rescate-508837",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Impuesto predial 2027: ¿cuánto se pagará tras los cambios aprobados en la Ley de Rescate?",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Supersalud sanciona a EPS con 6.945 millones de pesos: este es el listado de las principales",
+        "url": "https://www.portafolio.co/economia/gobierno/supersalud-multa-a-eps-por-6-945-millones-estas-son-las-que-encabezan-la-lista-508839",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Supersalud multa a EPS por $6.945 millones: estas son las que encabezan la lista",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Casi 30.000 ciudadanos no pagarán tributo al patrimonio en 2027, el cual recaudaba más de 1,2 billones anuales",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/casi-30-000-personas-dejaran-de-pagar-impuesto-al-patrimonio-en-2027-que-recaudaba-mas-de-1-2-billones-al-ano-508836",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Casi 30.000 personas dejarán de pagar impuesto al patrimonio en 2027, que recaudaba más de $1,2 billones al año",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Construcción subiría hasta 4,7% en 2027, superando el doble de la economía: factores observados",
+        "url": "https://www.portafolio.co/economia/infraestructura/construccion-creceria-hasta-4-7-en-2027-mas-del-doble-que-la-economia-los-motores-que-ven-los-analistas-508835",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Construcción crecería hasta 4,7% en 2027, más del doble que la economía: los motores que ven los analistas",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Situación minero-energética colombiana en 2027: entre peligro de racionamiento y expectativa de repunte",
+        "url": "https://www.portafolio.co/economia/gobierno/panorama-minero-energetico-en-colombia-2027-entre-el-riesgo-de-apagon-y-la-esperanza-de-la-reactivacion-508834",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Panorama minero-energético en Colombia 2027: entre el riesgo de apagón y la esperanza de la reactivación",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Tasa de cambio y pasivos estatales en Colombia para 2027: pronósticos expertos y peligros macroeconómicos",
+        "url": "https://www.portafolio.co/economia/crecimiento/dolar-y-deuda-publica-en-colombia-para-2027-las-proyecciones-de-los-analistas-y-los-riesgos-para-la-economia-508826",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Dólar y deuda pública en Colombia para 2027: las proyecciones de los analistas y los riesgos para la economía",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Inversión de más de US$605 millones y 3.200 empleos nuevos llegan a Barranquilla y Atlántico",
+        "url": "https://www.portafolio.co/economia/regiones/barranquilla-y-atlantico-atraen-mas-de-us-605-millones-en-inversion-y-generan-3-200-empleos-508833",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Barranquilla y Atlántico atraen más de US$605 millones en inversión y generan 3.200 empleos",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Rappi muestra los artículos más solicitados por los colombianos de última hora en Navidad",
+        "url": "https://www.portafolio.co/economia/que-compran-los-colombianos-a-ultima-hora-en-navidad-rappi-revela-los-productos-mas-pedidos-508831",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "¿Qué compran los colombianos a última hora en Navidad? Rappi revela los productos más pedidos",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Bogotá pondrá paneles solares en 2.000 casas vulnerables para reducir los cobros de luz",
+        "url": "https://www.portafolio.co/economia/regiones/bogota-instalara-paneles-solares-en-2-000-hogares-vulnerables-asi-bajaran-las-facturas-de-energia-508830",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Bogotá instalará paneles solares en 2.000 hogares vulnerables: así bajarán las facturas de energía",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Nuevas tarifas y valores del impuesto vehicular 2027 que pagarán los automóviles el próximo año",
+        "url": "https://www.portafolio.co/economia/impuesto-vehicular-2027-asi-quedaron-los-nuevos-valores-y-tarifas-que-deberan-pagar-los-carros-el-proximo-ano-508828",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Impuesto vehicular 2027: así quedaron los nuevos valores y tarifas que deberán pagar los carros el próximo año",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Esteban Botero, con más de 25 años en finanzas, asume la presidencia de la FDN en reemplazo de Rafael Herz",
+        "url": "https://www.portafolio.co/economia/con-mas-de-25-anos-en-finanzas-esteban-botero-es-nombrado-el-nuevo-presidente-de-la-fdn-relevara-a-rafael-herz-508822",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Con más de 25 años en finanzas, Esteban Botero es nombrado el nuevo presidente de la FDN, relevará a Rafael Herz",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Cabify proyecta un alza del 20% en pedidos de viaje en Bogotá en diciembre por fiestas y traslados",
+        "url": "https://www.portafolio.co/economia/solicitudes-de-viaje-en-bogota-subirian-20-en-diciembre-por-fiestas-empresariales-y-traslados-proyecta-cabify-508817",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Solicitudes de viaje en Bogotá subirían 20% en diciembre por fiestas empresariales y traslados, proyecta Cabify",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Esto dicen los expertos sobre los artículos que más adquieren los colombianos en época navideña",
+        "url": "https://www.portafolio.co/economia/finanzas/que-es-lo-que-mas-compran-los-colombianos-en-navidad-esto-revela-los-expertos-508816",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "¿Qué es lo que más compran los colombianos en Navidad? Esto revela los expertos",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "La nueva torre del Hospital San Vicente de Arauca cuenta con setenta y dos camas y ocho quirófanos",
+        "url": "https://www.portafolio.co/economia/regiones/ocho-quirofanos-y-72-camas-asi-es-la-nueva-torre-del-hospital-san-vicente-de-arauca-508820",
+        "resumen": "",
+        "autor": "Redaccion portafolio",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Ocho quirófanos y 72 camas: así es la nueva torre del Hospital San Vicente de Arauca",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
       {
         "titulo": "Euro en Colombia este 22 de diciembre: la divisa del Viejo Continente registra subida frente al peso",
         "url": "https://www.portafolio.co/economia/finanzas/euro-hoy-22-de-diciembre-la-moneda-europea-cotiza-al-alza-frente-al-peso-colombiano-508808",
@@ -463,149 +603,59 @@
         "publicacion": "2026-12-20",
         "titulo_fuente": "Chocolate Sol 'pide disculpas' por exceso de sol en Bogotá: así convirtió el clima en una estrategia de marketing",
         "capturado": "2026-12-20T17:41:09-05:00"
-      },
-      {
-        "titulo": "Abonos saldrían del tributo al carbono tras pacto entre Ministerio de Agricultura y legisladores",
-        "url": "https://www.portafolio.co/economia/agro/fertilizantes-quedarian-por-fuera-del-impuesto-al-carbono-minagricultura-anuncio-acuerdo-con-congresistas-508692",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Fertilizantes quedarían por fuera del impuesto al carbono: Minagricultura anunció acuerdo con congresistas",
-        "capturado": "2026-12-20T17:41:09-05:00"
-      },
-      {
-        "titulo": "Gobierno concluyó 2026 con emisión de TES por $82,1 billones y alista nuevas subastas para enero de 2027",
-        "url": "https://www.portafolio.co/economia/gobierno-cerro-2026-con-emisiones-de-tes-por-82-1-billones-y-prepara-nuevas-subastas-para-enero-de-508691",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Gobierno cerró 2026 con emisiones de TES por $82,1 billones y prepara nuevas subastas para enero de 2027",
-        "capturado": "2026-12-20T17:41:09-05:00"
-      },
-      {
-        "titulo": "Sectores de Bogotá sufrirán cortes de agua de hasta 24 horas este lunes 21 de diciembre por trabajos de la EAAB",
-        "url": "https://www.portafolio.co/economia/estos-barrios-de-bogota-tendran-cortes-de-agua-de-hasta-24-horas-este-lunes-21-de-diciembre-por-obras-de-la-eaab-508690",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Estos barrios de Bogotá tendrán cortes de agua de hasta 24 horas este lunes 21 de diciembre por obras de la EAAB",
-        "capturado": "2026-12-20T17:41:09-05:00"
-      },
-      {
-        "titulo": "Grupo Aval advierte estafas en época de prima y vacaciones y sugiere cuidar claves y datos financieros",
-        "url": "https://www.portafolio.co/economia/grupo-aval-alerta-por-fraudes-en-temporada-de-prima-y-vacaciones-y-recomienda-proteger-claves-y-datos-bancarios-508689",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Grupo Aval alerta por fraudes en temporada de prima y vacaciones y recomienda proteger claves y datos bancarios",
-        "capturado": "2026-12-20T17:41:09-05:00"
-      },
-      {
-        "titulo": "Cuando la infraestructura y el desarrollo inmobiliario se encuentran, la ciudad gana",
-        "url": "https://www.portafolio.co/economia/infraestructura/cuando-la-infraestructura-y-el-desarrollo-inmobiliario-se-encuentran-la-ciudad-gana-508688",
-        "resumen": "",
-        "autor": "Otros columnistas",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Cuando la infraestructura y el desarrollo inmobiliario se encuentran, la ciudad gana",
-        "capturado": "2026-12-20T17:41:09-05:00"
-      },
-      {
-        "titulo": "Minagricultura calcula que arroz de EE. UU. llegaría $13.000 más barato que el nacional por cambios al TLC",
-        "url": "https://www.portafolio.co/economia/agro/carga-de-arroz-de-ee-uu-llegaria-13-000-mas-barata-que-la-colombiana-calcula-minagricultura-ante-cambios-al-tlc-508682",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Carga de arroz de EE. UU. llegaría $13.000 más barata que la colombiana, calcula Minagricultura ante cambios al TLC",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Colombia hace giros instantáneos, pero enviar dinero al exterior resulta lento y costoso",
-        "url": "https://www.portafolio.co/economia/finanzas/colombia-mueve-dinero-en-segundos-pero-es-lento-y-caro-cuando-se-transfiere-hacia-el-exterior-508681",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Colombia mueve dinero en segundos, pero es lento y caro cuando se transfiere hacia el exterior",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Conciliación de la Ley de Rescate definiría sobretasa a empresas, renta y 4x1.000",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/sobretasa-a-empresas-renta-y-4x1-000-puntos-claves-que-estarian-en-juego-en-la-conciliacion-de-la-ley-de-rescate-508679",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Sobretasa a empresas, renta y 4x1.000: puntos claves que estarían en juego en la conciliación de la Ley de Rescate",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Contrabando de alcohol y cigarrillos pone en riesgo la salud pública y el recaudo nacional",
-        "url": "https://www.portafolio.co/economia/regiones/contrabando-de-cigarrillos-y-alcohol-el-negocio-ilegal-que-amenaza-el-recaudo-y-la-salud-de-los-colombianos-508620",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Contrabando de cigarrillos y alcohol: el negocio ilegal que amenaza el recaudo y la salud de los colombianos",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Hay dinero pero escasean iniciativas: Colombia sacaría dos o tres obras anuales y son casi todas viejas",
-        "url": "https://www.portafolio.co/economia/infraestructura/hay-capital-pero-faltan-proyectos-colombia-sacaria-dos-o-tres-obras-al-ano-y-la-mayoria-son-viejos-conocidos-508625",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Hay capital, pero faltan proyectos: Colombia sacaría dos o tres obras al año y la mayoría son 'viejos conocidos'",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Compromisos comerciales de Colombia con Estados Unidos ponen en alerta a arroz, leche y pollo",
-        "url": "https://www.portafolio.co/economia/agro/a-cambio-de-que-arroz-leche-y-pollo-en-alerta-por-los-compromisos-comerciales-de-colombia-con-estados-unidos-508623",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "¿A cambio de qué? Arroz, leche y pollo, en alerta por los compromisos comerciales de Colombia con Estados Unidos",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Puerto Nuevo prepara US$45 millones para expandir su labor y funcionar como terminal multipropósito",
-        "url": "https://www.portafolio.co/economia/infraestructura/puerto-nuevo-alista-inversion-de-us-45-millones-para-ampliar-operaciones-y-ser-una-terminal-multiproposito-508677",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Puerto Nuevo alista inversión de US$45 millones para ampliar operaciones y ser una terminal multipropósito",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "CDT, cheques y dividendos no cobrados irían al Fondo de Justicia con la Ley de Rescate: ¿tras qué lapso?",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/cdt-cheques-y-dividendos-sin-cobrar-pasarian-al-fondo-de-justicia-con-la-ley-de-rescate-despues-de-que-plazo-508675",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "CDT, cheques y dividendos sin cobrar pasarían al Fondo de Justicia con la Ley de Rescate: ¿después de qué plazo?",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Incremento salarial presiona precios y llevaría la tasa máxima sobre el 12,50% actual",
-        "url": "https://www.portafolio.co/economia/alza-salarial-presiona-la-inflacion-y-podria-elevar-el-techo-del-ciclo-de-tasas-por-encima-del-12-50-actual-508676",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Alza salarial presiona la inflación y podría elevar el techo del ciclo de tasas por encima del 12,50% actual",
-        "capturado": "2026-12-20T14:27:43-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Con la reforma tributaria vigente, prevén un repunte de la inversión empresarial tras años de debilidad",
+        "url": "https://www.portafolio.co/negocios/empresas/con-la-tributaria-a-cuestas-hay-expectativa-de-que-la-inversion-empresarial-pueda-repuntar-tras-anos-de-debilidad-508832",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Con la tributaria a cuestas, hay expectativa de que la inversión empresarial pueda repuntar tras años de debilidad",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Presto y Oma: dos marcas que evitaron la quiebra en 2026 y pasaron a manos de nuevos propietarios",
+        "url": "https://www.portafolio.co/negocios/empresas/presto-y-oma-dos-empresas-que-se-salvaron-de-la-quiebra-en-2026-y-cambiaron-de-dueno-508819",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Presto y Oma: dos empresas que se salvaron de la quiebra en 2026 y cambiaron de dueño",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Muebles de ultralujo: Schaller Design Group eleva 20% sus ventas y apunta a proyectos más costosos",
+        "url": "https://www.portafolio.co/negocios/industrias/schaller-design-group-crece-20-en-facturacion-y-apuesta-por-proyectos-de-mayor-valor-para-sus-muebles-de-ultralujo-508818",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Muebles de ultralujo: Schaller Design Group crece 20% en facturación y apuesta por proyectos de mayor valor",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Importaciones de Colombia suben 25,7% en octubre y el déficit comercial supera US$18.700 millones en 2026",
+        "url": "https://www.portafolio.co/negocios/comercio/colombia-aumenta-25-7-sus-importaciones-en-octubre-y-el-deficit-comercial-supera-los-us-18-700-millones-en-508815",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Colombia aumenta 25,7% sus importaciones en octubre y el déficit comercial supera los US$18.700 millones en 2026",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
+      {
+        "titulo": "Coomotor adquiere 12 buses de dos pisos por más de $20.000 millones mediante financiación de Scania",
+        "url": "https://www.portafolio.co/negocios/coomotor-recibe-12-buses-doble-piso-por-mas-de-20-000-millones-financiados-a-traves-de-scania-finance-508812",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Coomotor recibe 12 buses doble piso por más de $20.000 millones, financiados a través de Scania Finance",
+        "capturado": "2026-12-22T15:57:45-05:00"
+      },
       {
         "titulo": "Menor demanda y mayores gastos continúan afectando al comercio",
         "url": "https://www.portafolio.co/negocios/comercio/baja-demanda-y-mayores-costos-siguen-presionando-al-comercio-508810",
@@ -1155,56 +1205,6 @@
         "publicacion": "2026-12-17",
         "titulo_fuente": "Marcas propias y productos prémium ganan terreno en el consumo de los hogares colombianos",
         "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "KFC destina más de 4.500 millones a su primer restaurante Autopollo en Cali",
-        "url": "https://www.portafolio.co/negocios/comercio/kfc-invierte-mas-de-4-500-millones-en-cali-para-abrir-su-primer-restaurante-autopollo-en-colombia-508534",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "KFC invierte más de $4.500 millones en Cali para abrir su primer restaurante Autopollo en Colombia",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "El sector de videojuegos alcanza US$282.000 millones y enfrenta dificultades para monetizar",
-        "url": "https://www.portafolio.co/negocios/industrias/industria-de-los-videojuegos-mueve-us-282-000-millones-pero-crece-el-problema-para-convertir-el-juego-en-ingresos-508528",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Industria de los videojuegos mueve US$282.000 millones, pero crece el problema para convertir el juego en ingresos",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Escasa demanda, costos elevados y crédito costoso: los obstáculos para empresas colombianas en 2027",
-        "url": "https://www.portafolio.co/negocios/empresas/baja-demanda-altos-costos-y-credito-caro-las-barreras-que-enfrentaran-las-empresas-colombianas-durante-508533",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Baja demanda, altos costos y crédito caro: las barreras que enfrentarán las empresas colombianas durante 2027",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Consumo navideño en Colombia: sobre 120.000 pedidos de buñuelos en diciembre",
-        "url": "https://www.portafolio.co/negocios/comercio/mas-de-120-000-pedidos-de-bunuelos-en-diciembre-asi-se-mueve-el-consumo-navideno-en-colombia-508532",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Más de 120.000 pedidos de buñuelos en diciembre: así se mueve el consumo navideño en Colombia",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "James Rodríguez encabeza el estreno de una firma de moda colombiana fuera de las canchas",
-        "url": "https://www.portafolio.co/negocios/empresas/mas-alla-de-las-canchas-james-rodriguez-protagoniza-lanzamiento-de-marca-de-moda-colombiana-508530",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Más allá de las canchas: James Rodríguez protagoniza lanzamiento de marca de moda colombiana",
-        "capturado": "2026-12-17T10:38:03-05:00"
       }
     ]
   }
