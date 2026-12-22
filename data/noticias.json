@@ -1,9 +1,119 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-22T02:21:32-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-22T10:13:15-05:00",
+  "nuevos_en_esta_corrida": 18,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Euro en Colombia este 22 de diciembre: la divisa del Viejo Continente registra subida frente al peso",
+        "url": "https://www.portafolio.co/economia/finanzas/euro-hoy-22-de-diciembre-la-moneda-europea-cotiza-al-alza-frente-al-peso-colombiano-508808",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Euro hoy 22 de diciembre: la moneda europea cotiza al alza frente al peso colombiano",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Cotización del dólar en Colombia abre al alza: así se mueve la moneda norteamericana este 22 de diciembre",
+        "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-en-colombia-inicia-al-alza-asi-cotiza-la-divisa-estadounidense-este-22-de-diciembre-508807",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Precio del dólar en Colombia inicia al alza: así cotiza la divisa estadounidense este 22 de diciembre",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Presidente Abelardo De La Espriella y primera dama se harán chequeos médicos: esto se conoce",
+        "url": "https://www.portafolio.co/economia/gobierno/presidente-abelardo-de-la-espriella-y-primera-dama-se-realizaran-examenes-medicos-esto-se-sabe-508805",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Presidente Abelardo De La Espriella y primera dama se realizarán exámenes médicos: esto se sabe",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Mayor cantidad de proyectos y escasas normas: balance del primer periodo del Congreso 2026-2030",
+        "url": "https://www.portafolio.co/economia/mas-iniciativas-y-pocas-leyes-el-balance-de-productividad-que-deja-el-primer-periodo-del-congreso-2026-508802",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Más iniciativas y pocas leyes: el balance de productividad que deja el primer periodo del Congreso 2026-2030",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Corabastos informa aumentos en comestibles para cena navideña: artículos con mayores incrementos",
+        "url": "https://www.portafolio.co/economia/corabastos-reporta-alzas-en-alimentos-para-la-cena-de-navidad-estos-son-los-productos-que-mas-subieron-de-precio-508801",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Corabastos reporta alzas en alimentos para la cena de Navidad: estos son los productos que más subieron de precio",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Va a salir del país: aprenda a ahorrar hasta $313.000 en adquisiciones y evite cargos bancarios",
+        "url": "https://www.portafolio.co/economia/viajara-al-exterior-asi-puede-ahorrar-hasta-313-000-en-sus-compras-y-evitar-comisiones-bancarias-508800",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "¿Viajará al exterior? Así puede ahorrar hasta $313.000 en sus compras y evitar comisiones bancarias",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Cinco cuentas empresariales para prevenir líos financieros al finalizar el año",
+        "url": "https://www.portafolio.co/economia/finanzas/como-evitar-problemas-de-dinero-al-cerrar-el-ano-cinco-calculos-que-deberian-hacer-las-empresas-508794",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "¿Cómo evitar problemas de dinero al cerrar el año? Cinco cálculos que deberían hacer las empresas",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Plan de De La Espriella prevé recursos por $5,3 billones para transformar La Mojana",
+        "url": "https://www.portafolio.co/economia/regiones/la-mojana-tendria-inversiones-por-5-3-billones-asi-es-el-plan-de-de-la-espriella-para-transformar-la-region-508790",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "La Mojana tendría inversiones por $5,3 billones: así es el plan de De La Espriella para transformar la región",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Lafaurie critica el tratado comercial colombo-estadounidense por favorecerlos más a ellos",
+        "url": "https://www.portafolio.co/economia/gobierno/lafaurie-cuestiona-el-acuerdo-comercial-entre-colombia-y-estados-unidos-beneficia-mas-a-ellos-que-a-nosotros-508789",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Lafaurie cuestiona el acuerdo comercial entre Colombia y Estados Unidos: 'Beneficia más a ellos que a nosotros'",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Colombia avala su mayor reforma fiscal en 35 años sin alcanzar la mitad de lo pedido",
+        "url": "https://www.portafolio.co/economia/gobierno/colombia-aprueba-su-mayor-ajuste-fiscal-en-35-anos-pero-no-llega-ni-a-la-mitad-de-lo-que-se-requiere-508788",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Colombia aprueba su mayor ajuste fiscal en 35 años, pero no llega ni a la mitad de lo que se requiere",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Finiquito del Ministerio de Igualdad rescata $695.682 millones y cuesta $3.900 millones",
+        "url": "https://www.portafolio.co/economia/gobierno/liquidacion-del-ministerio-de-igualdad-reportan-695-682-millones-en-recursos-salvados-y-3-900-millones-de-costos-508787",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Liquidación del Ministerio de Igualdad: reportan $695.682 millones en recursos salvados y $3.900 millones de costos",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
       {
         "titulo": "Nuevas normas europeas para el café colombiano: cifras del plan para salvaguardar las exportaciones",
         "url": "https://www.portafolio.co/economia/agro/cafe-colombiano-enfrenta-nuevas-reglas-en-europa-estas-son-las-cifras-de-la-estrategia-para-proteger-sus-ventas-508776",
@@ -493,119 +603,79 @@
         "publicacion": "2026-12-20",
         "titulo_fuente": "Alza salarial presiona la inflación y podría elevar el techo del ciclo de tasas por encima del 12,50% actual",
         "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "La obra por impuestos mayor de Colombia inicia en el Urabá: destinan $112.743 millones a alcantarillado",
-        "url": "https://www.portafolio.co/economia/infraestructura/la-obra-por-impuestos-mas-grande-de-colombia-ya-arranco-tendra-una-inversion-de-112-743-millones-508673",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "La obra por impuestos más grande de Colombia ya arrancó en el Urabá: invierten $112.743 millones en alcantarillado",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Tributo a plásticos de un solo uso vale $2,62 por gramo: Congreso avaló su retiro en la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/impuesto-a-plasticos-de-un-solo-uso-cuesta-2-62-por-gramo-congreso-aprobo-eliminarlo-en-la-ley-de-rescate-508671",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Impuesto a plásticos de un solo uso cuesta $2,62 por gramo: Congreso aprobó eliminarlo en la Ley de Rescate",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Subida del salario mínimo y gravamen al patrimonio: Uribe avisa peligros para la inversión y el trabajo",
-        "url": "https://www.portafolio.co/economia/empleo/aumento-del-salario-minimo-e-impuesto-al-patrimonio-uribe-advierte-sobre-los-riesgos-para-la-inversion-y-el-empleo-508670",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Aumento del salario mínimo e impuesto al patrimonio: Uribe advierte sobre los riesgos para la inversión y el empleo",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Petro cuestiona al Emisor por subir al 12,50% los tipos de interés en el país",
-        "url": "https://www.portafolio.co/economia/crecimiento/petro-arremete-contra-el-banco-de-la-republica-por-decision-de-elevar-al-12-5-la-tasa-de-interes-en-colombia-508668",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Petro arremete contra el Banco de la República por decisión de elevar al 12,50% la tasa de interés en Colombia",
-        "capturado": "2026-12-20T10:02:58-05:00"
-      },
-      {
-        "titulo": "ANT asigna $6.514 millones para restituir casas de 800 hogares damnificados por sismo en Chocó",
-        "url": "https://www.portafolio.co/economia/regiones/ant-destina-6-514-millones-para-recuperar-viviendas-de-800-familias-afectadas-por-terremoto-en-choco-508666",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "ANT destina $6.514 millones para recuperar viviendas de 800 familias afectadas por terremoto en Chocó",
-        "capturado": "2026-12-20T10:02:58-05:00"
-      },
-      {
-        "titulo": "Centro Democrático exige condiciones para apoyar la Ley de Rescate en el cierre del debate legislativo",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/centro-democratico-pone-condiciones-para-respaldar-la-ley-de-rescate-en-la-recta-final-del-tramite-legislativo-508664",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Centro Democrático pone condiciones para respaldar la Ley de Rescate en la recta final del trámite legislativo",
-        "capturado": "2026-12-19T18:17:07-05:00"
-      },
-      {
-        "titulo": "Confecámaras solicita conservar la iniciativa de tarifas mercantiles en la conciliación tributaria",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/confecamaras-pide-mantener-la-propuesta-sobre-tarifas-mercantiles-en-la-conciliacion-de-la-reforma-tributaria-508662",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Confecámaras pide mantener la propuesta sobre tarifas mercantiles en la conciliación de la reforma tributaria",
-        "capturado": "2026-12-19T18:17:07-05:00"
-      },
-      {
-        "titulo": "Reportan 28 convenios de Foncolombia por 84000 millones de pesos sin licitación previa",
-        "url": "https://www.portafolio.co/economia/gobierno/denuncian-contratos-por-84-000-millones-con-foncolombia-son-28-convenios-y-ninguno-tuvo-licitacion-508660",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Denuncian contratos por $84.000 millones con Foncolombia: son 28 convenios y ninguno tuvo licitación",
-        "capturado": "2026-12-19T18:17:07-05:00"
-      },
-      {
-        "titulo": "Inician operación buses de TransMilenio en tres tramos de la carrera 68 con estaciones habilitadas",
-        "url": "https://www.portafolio.co/economia/infraestructura/por-primera-vez-ruedan-buses-de-transmilenio-en-tres-tramos-de-la-carrera-68-estas-son-las-estaciones-habilitadas-508658",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Por primera vez ruedan buses de TransMilenio en tres tramos de la carrera 68: estas son las estaciones habilitadas",
-        "capturado": "2026-12-19T15:01:49-05:00"
-      },
-      {
-        "titulo": "Ley de salvamento fiscal daría al Presidente 6 meses para fusionar ministerios y reorganizar el Estado",
-        "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-presidente-tendria-6-meses-para-fusionar-ministerios-entidades-y-reorganizar-el-estado-508659",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Ley de rescate fiscal: Presidente tendría 6 meses para fusionar ministerios, entidades y reorganizar el Estado",
-        "capturado": "2026-12-19T15:01:49-05:00"
-      },
-      {
-        "titulo": "Colombia es el segundo productor mundial de açaí y participa en un mercado de US$1.900 millones",
-        "url": "https://www.portafolio.co/economia/agro/colombia-es-el-segundo-productor-de-acai-del-mundo-su-participacion-en-un-mercado-de-us-1-900-millones-508656",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Colombia es el segundo productor de açaí del mundo: su participación en un mercado de US$1.900 millones",
-        "capturado": "2026-12-19T15:01:49-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Menor demanda y mayores gastos continúan afectando al comercio",
+        "url": "https://www.portafolio.co/negocios/comercio/baja-demanda-y-mayores-costos-siguen-presionando-al-comercio-508810",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Baja demanda y mayores costos siguen presionando al comercio",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Tiendas de descuento como D1 expanden su presencia: familias en Colombia adquieren 64 categorías allí",
+        "url": "https://www.portafolio.co/negocios/empresas/discounters-ganan-mas-terreno-hogares-colombianos-ya-compran-64-categorias-en-estos-establecimientos-508803",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Discounters como D1 ganan más terreno: hogares colombianos ya compran 64 categorías en estos establecimientos",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Segway alista el arribo de recientes modelos de bicicletas y patinetas eléctricas al país",
+        "url": "https://www.portafolio.co/negocios/empresas/segway-prepara-la-llegada-de-nuevas-bicicletas-y-patinetas-electricas-a-colombia-508804",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Segway prepara la llegada de nuevas bicicletas y patinetas eléctricas a Colombia",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "El 48 por ciento de las compañías nacionales prevé incorporar colaboradores al iniciar 2027",
+        "url": "https://www.portafolio.co/negocios/empresas/el-48-de-las-empresas-en-colombia-planea-contratar-personal-a-comienzos-de-508797",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "El 48 % de las empresas en Colombia planea contratar personal a comienzos de 2027",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Adquiere en plataformas como Shein o Temu: restan 9 días sin este tributo y así subirán en enero",
+        "url": "https://www.portafolio.co/negocios/empresas/compra-en-plataformas-como-shein-o-temu-le-quedan-9-dias-sin-este-impuesto-asi-se-encarecerian-desde-enero-508799",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "¿Compra en plataformas como Shein o Temu? Le quedan 9 días sin este impuesto: así se encarecerían desde enero",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Sector de aseo personal femenino aumentaría 5,89 por ciento en el país impulsado por la demanda",
+        "url": "https://www.portafolio.co/negocios/industrias/mercado-de-cuidado-intimo-femenino-creceria-5-89-en-colombia-que-esta-impulsando-la-demanda-508793",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Mercado de cuidado íntimo femenino crecería 5,89% en Colombia: ¿qué está impulsando la demanda?",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
+      {
+        "titulo": "Contraloría auditará contrato de salud para presos luego de recibir quejas",
+        "url": "https://www.portafolio.co/negocios/contraloria-revisara-contrato-de-atencion-en-salud-para-personas-privadas-de-la-libertad-tras-recibir-denuncias-508791",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Contraloría revisará contrato de atención en salud para personas privadas de la libertad tras recibir denuncias",
+        "capturado": "2026-12-22T10:13:15-05:00"
+      },
       {
         "titulo": "Proproductores y campesinos de EE. UU. aplauden el pacto arancelario estadounidense con Colombia",
         "url": "https://www.portafolio.co/negocios/comercio/agricultores-y-manufactureros-estadounidenses-celebran-el-acuerdo-arancelario-de-estados-unidos-con-colombia-508778",
@@ -1134,76 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-17",
         "titulo_fuente": "Más allá de las canchas: James Rodríguez protagoniza lanzamiento de marca de moda colombiana",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Biz Nation designa nueva gerente en Colombia para impulsar empleo y emprendimiento juvenil",
-        "url": "https://www.portafolio.co/negocios/biz-nation-anuncia-nueva-gerente-en-colombia-buscara-ampliar-oportunidades-de-empleo-y-emprendimiento-para-jovenes-508526",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Biz Nation anuncia nueva gerente en Colombia: buscará ampliar oportunidades de empleo y emprendimiento para jóvenes",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Guía del tratado comercial colombo-estadounidense: artículos favorecidos, plazos y metas",
-        "url": "https://www.portafolio.co/negocios/comercio/abc-del-acuerdo-comercial-entre-colombia-y-estados-unidos-productos-beneficiados-compromisos-y-fechas-clave-508525",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "ABC del acuerdo comercial entre Colombia y Estados Unidos: productos beneficiados, compromisos y fechas clave",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Competencia del acero chino reta a la industria nacional, que proyecta desafíos para 2027",
-        "url": "https://www.portafolio.co/negocios/industrias/acero-chino-presiona-a-la-industria-colombiana-el-sector-podria-producir-mas-pero-enfrenta-retos-en-508516",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Acero chino presiona a la industria colombiana: el sector podría producir más, pero enfrenta retos en 2027",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Rectores de Los Andes, Icesi, La Sabana, Uniminuto y Areandina lideran el top 25 en LinkedIn",
-        "url": "https://www.portafolio.co/negocios/los-andes-icesi-la-sabana-uniminuto-y-areandina-en-el-top-25-de-rectores-con-mayor-actividad-en-linkedin-508509",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Los Andes, Icesi, La Sabana, Uniminuto y Areandina, en el top 25 de rectores con mayor actividad en LinkedIn",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Ecopetrol destinará hasta US$7.400 millones al 2027 enfocados en petróleo, gas y transmisión",
-        "url": "https://www.portafolio.co/negocios/empresas/fracking-ecopetrol-invertira-hasta-us-7-400-millones-en-2027-petroleo-gas-y-transmision-concentran-los-recursos-508515",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "¿Fracking? Ecopetrol invertirá hasta US$7.400 millones en 2027: petróleo, gas y transmisión concentran los recursos",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Escasez de gas afecta a una compañía en Colombia y genera pérdidas por $230.000 millones",
-        "url": "https://www.portafolio.co/negocios/empresas/falta-de-gas-pone-en-riesgo-la-operacion-de-una-empresa-en-colombia-y-ya-le-cuesta-230-000-millones-al-pais-508513",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Falta de gas pone en riesgo la operación de una empresa en Colombia y ya le cuesta $230.000 millones al país",
-        "capturado": "2026-12-17T10:38:03-05:00"
-      },
-      {
-        "titulo": "Arkitect expande su presencia en Colombia mediante un nuevo establecimiento en Barranquilla",
-        "url": "https://www.portafolio.co/negocios/empresas/arkitect-fortalece-su-expansion-en-colombia-con-nueva-tienda-en-barranquilla-508511",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Arkitect fortalece su expansión en Colombia con nueva tienda en Barranquilla",
         "capturado": "2026-12-17T10:38:03-05:00"
       }
     ]
