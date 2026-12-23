@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-23T10:30:46-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-23T16:04:49-05:00",
+  "nuevos_en_esta_corrida": 22,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Disponen clausura temporal de Clínica Juan N. Corpas en Bogotá y reubicación de 56 enfermos",
+        "url": "https://www.portafolio.co/economia/regiones/ordenan-el-cierre-temporal-de-la-clinica-juan-n-corpas-en-bogota-y-el-trasladan-a-56-pacientes-508922",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Ordenan el cierre temporal de la Clínica Juan N. Corpas en Bogotá y el trasladan a 56 pacientes",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "IPS enfrentan difícil situación por mayores parafiscales, deudas pendientes y exigencia asistencial",
+        "url": "https://www.portafolio.co/economia/gobierno/ips-quedan-entre-la-espada-y-la-pared-mas-parafiscales-cuentas-sin-pagar-y-presion-sobre-los-servicios-de-salud-508920",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "IPS quedan entre la espada y la pared: más parafiscales, cuentas sin pagar y presión sobre los servicios de salud",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Congreso redujo impacto fiscal de la reforma: recorte de 2028 pasó de $82,7 a $43,4 billones",
+        "url": "https://www.portafolio.co/economia/congreso-recorto-el-alcance-fiscal-de-la-reforma-el-ajuste-de-2028-bajo-de-82-7-a-43-4-billones-en-la-ley-508918",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Congreso recortó el alcance fiscal de la reforma: el ajuste de 2028 bajó de $82,7 a $43,4 billones en la ley",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Analistas detallan por qué menores podrían dar menos valor a los obsequios si son excesivos",
+        "url": "https://www.portafolio.co/economia/demasiados-regalos-en-navidad-expertos-explican-por-que-los-ninos-podrian-valorarlos-cada-vez-menos-508916",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "¿Demasiados regalos en Navidad? Expertos explican por qué los niños podrían valorarlos cada vez menos",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Siete citas económicas definirán a Colombia en 2027: precios, intereses y empleo vigilados",
+        "url": "https://www.portafolio.co/economia/gobierno/los-7-eventos-economicos-que-marcaran-a-colombia-en-2027-inflacion-tasas-y-empleo-bajo-presion-508912",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Los 7 eventos económicos que marcarán a Colombia en 2027: inflación, tasas y empleo bajo presión",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Estudio advierte que Colombia precisaría modificar su método de expansión ante menor empleo",
+        "url": "https://www.portafolio.co/economia/gobierno/colombia-tendria-que-cambiar-su-formula-de-crecimiento-economico-ante-la-desaceleracion-laboral-advierte-estudio-508911",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Colombia tendría que cambiar su fórmula de crecimiento económico ante la desaceleración laboral, advierte estudio",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Alza en la cena de Navidad: papa, frutas y huevos figuran entre los productos más costosos",
+        "url": "https://www.portafolio.co/economia/agro/la-mesa-navidena-llega-con-aumentos-papa-frutas-y-huevos-entre-los-alimentos-que-mas-se-encarecieron-508908",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "La mesa navideña llega con aumentos: papa, frutas y huevos entre los alimentos que más se encarecieron",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "OCAD Paz dio luz verde a 103 de 124 iniciativas por 702.598 millones de pesos en regalías",
+        "url": "https://www.portafolio.co/economia/ocad-paz-aprobo-103-de-los-124-proyectos-evaluados-por-un-monto-total-de-702-598-millones-en-regalias-508906",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "OCAD Paz aprobó 103 de los 124 proyectos evaluados, por un monto total de $702.598 millones en regalías",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Prosperidad Social y Findeter intensifican vigilancia en 102 obras para salvaguardar los recursos",
+        "url": "https://www.portafolio.co/economia/findeter-y-prosperidad-social-refuerzan-controles-sobre-102-proyectos-para-proteger-la-inversion-publica-508903",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Findeter y Prosperidad Social refuerzan controles sobre 102 proyectos para proteger la inversión pública",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Hueco fiscal del Fepc tocaría 13,1 billones en 2026 y continuaría afectando las finanzas nacionales",
+        "url": "https://www.portafolio.co/economia/deficit-del-fepc-llegaria-a-13-1-billones-en-2026-y-seguiria-presionando-las-cuentas-fiscales-del-pais-508900",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Déficit del Fepc llegaría a $13,1 billones en 2026 y seguiría presionando las cuentas fiscales del país",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Gobierno proyecta fondear con 12,6 billones la salud en 2027: orígenes de los recursos y aportantes",
+        "url": "https://www.portafolio.co/economia/gobierno/gobierno-busca-inyectar-12-6-billones-al-sistema-de-salud-en-2027-de-donde-saldria-la-plata-y-quienes-aportan-508898",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Gobierno busca inyectar $12,6 billones al sistema de salud en 2027: ¿de dónde saldría la plata y quiénes aportan?",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Sanciones por ruido decembrino: límites de 16 salarios mínimos diarios y cobros en copropiedades",
+        "url": "https://www.portafolio.co/economia/finanzas/multas-por-ruido-en-fin-de-ano-topes-de-16-salarios-minimos-diarios-y-cobros-en-propiedad-horizontal-segun-la-ley-508897",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Multas por ruido en fin de año: topes de 16 salarios mínimos diarios y cobros en propiedad horizontal según la ley",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Pagos de diciembre por prima y bonos: cuáles son obligatorios y cuáles voluntarias",
+        "url": "https://www.portafolio.co/economia/prima-y-bonificaciones-de-diciembre-que-pagos-son-obligatorios-y-cuales-dependen-de-la-empresa-508896",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Prima y bonificaciones de diciembre: ¿qué pagos son obligatorios y cuáles dependen de la empresa?",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "UPC 2027 reduciría hasta 24,2% fondos para salud de mujeres según expertos",
+        "url": "https://www.portafolio.co/economia/gobierno/la-upc-de-2027-recortaria-hasta-24-2-los-recursos-para-atender-a-mujeres-expertos-cuestionan-el-calculo-508893",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "La UPC de 2027 recortaría hasta 24,2% los recursos para atender a mujeres: expertos cuestionan el cálculo",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Transferencias bancarias más sencillas y económicas gracias al ajuste en el 4x1.000",
+        "url": "https://www.portafolio.co/economia/finanzas/mover-plata-entre-bancos-seria-mas-facil-el-cambio-en-el-4x1-000-que-podria-aliviar-el-bolsillo-508894",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Mover plata entre bancos será más fácil y más barato: el cambio en el 4x1.000 que aliviará su bolsillo",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Mujeres representan 53 % de motociclistas en Colombia, dato de Andi para moto eléctrica",
+        "url": "https://www.portafolio.co/economia/el-53-de-quienes-usan-moto-en-colombia-son-mujeres-el-dato-de-la-andi-con-el-que-revoo-lanza-un-modelo-electrico-508884",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "El 53 % de quienes usan moto en Colombia son mujeres: el dato de la Andi con el que Revoo lanza un modelo eléctrico",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
       {
         "titulo": "Exclusivo: Cincuenta por ciento de datos del censo económico del gobierno Petro carecen de requisitos técnicos",
         "url": "https://www.portafolio.co/economia/exclusivo-mitad-de-registros-del-censo-economico-que-hizo-el-gobierno-petro-aun-no-cumplen-condiciones-tecnicas-508851",
@@ -443,169 +603,69 @@
         "publicacion": "2026-12-21",
         "titulo_fuente": "AmCham pide medidas para impulsar la inversión y el empleo formal tras aprobación de la Ley de Rescate Fiscal",
         "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Cadenalac surge como el único gremio integrador de la cadena láctea para fomentar su competitividad nacional",
-        "url": "https://www.portafolio.co/economia/agro/nace-cadenalac-el-unico-gremio-que-reune-a-toda-la-cadena-lactea-para-impulsar-su-competitividad-en-colombia-508612",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Nace Cadenalac, el único gremio que reúne a toda la cadena láctea para impulsar su competitividad en Colombia",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Basta o no la Ley de Rescate: el ajuste fiscal pendiente en Colombia para frenar el endeudamiento",
-        "url": "https://www.portafolio.co/economia/es-suficiente-la-ley-de-rescate-el-ajuste-fiscal-que-colombia-todavia-necesita-para-frenar-su-deuda-508750",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "¿Es suficiente la Ley de Rescate? El ajuste fiscal que Colombia todavía necesita para frenar su deuda",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Salario mínimo 2027: el 64 % de los que ganan más del mínimo cambiaría de empleo si no hay alza salarial",
-        "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-64-de-quienes-ganan-mas-del-minimo-buscaria-otro-empleo-si-su-sueldo-no-sube-508740",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Salario mínimo 2027: 64 % de quienes ganan más del mínimo buscaría otro empleo si su sueldo no sube",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "JetSMART recibe US$ 88 millones de AIP Capital para cancelar anticipos de aeronaves Airbus A320neo y A321neo",
-        "url": "https://www.portafolio.co/economia/jetsmart-consigue-us-88-millones-de-aip-capital-para-pagar-anticipos-de-nuevos-aviones-airbus-a320neo-y-a321neo-508744",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "JetSMART consigue US$ 88 millones de AIP Capital para pagar anticipos de nuevos aviones Airbus A320neo y A321neo",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Nuevos límites de declaración de renta para personas naturales según la ley de salvavidas fiscal",
-        "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-asi-quedaron-los-nuevos-topes-para-declarar-renta-de-personas-naturales-508745",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Ley de rescate fiscal: así quedaron los nuevos topes para declarar renta de personas naturales",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Por qué los colombianos transfirieron más de US$7.200 millones al exterior durante 2026",
-        "url": "https://www.portafolio.co/economia/finanzas/colombianos-movieron-mas-de-us-7-200-millones-al-exterior-en-2026-que-paso-con-ese-dinero-508742",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Colombianos movieron más de US$7.200 millones al exterior en 2026: ¿qué pasó con ese dinero?",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Paquetes turísticos para extranjeros pagarán 5% de IVA y no 19% por dos años",
-        "url": "https://www.portafolio.co/economia/iva-del-5-y-no-del-19-asi-tributaran-por-dos-anos-los-paquetes-turisticos-que-se-vendan-a-extranjeros-508734",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "IVA del 5% y no del 19%: así tributarán por dos años los paquetes turísticos que se vendan a extranjeros",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Congreso aprobó norma paralela a la ley de rescate que otorga autonomía presupuestal al CNE",
-        "url": "https://www.portafolio.co/economia/congreso-aprueba-otra-ley-que-se-discutia-en-paralelo-a-la-ley-de-rescate-cne-tendra-autonomia-presupuestal-508741",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Congreso aprobó la otra ley que se discutía en paralelo a la Ley de Rescate: CNE tendrá autonomía presupuestal",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Nuevo convenio de defensa y seguridad entre Colombia y la Otan",
-        "url": "https://www.portafolio.co/economia/gobierno/colombia-y-la-otan-firman-nuevo-acuerdo-de-seguridad-asi-sera-el-nuevo-programa-de-seguridad-y-defensa-508738",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Colombia y la Otan firman nuevo acuerdo de seguridad: así será el nuevo programa de seguridad y defensa",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Proyección del PIB colombiano baja a 1,8% en 2026 y 1,5% en 2027",
-        "url": "https://www.portafolio.co/economia/economia-colombiana-creceria-menos-de-lo-esperado-proyeccion-cae-a-1-8-en-2026-y-1-5-en-508736",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Economía colombiana crecería menos de lo esperado: proyección cae a 1,8% en 2026 y 1,5% en 2027",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Precio del euro a la baja en Colombia: este lunes 21 de diciembre se cotiza de esta manera",
-        "url": "https://www.portafolio.co/economia/finanzas/el-euro-tambien-bajo-de-precio-en-colombia-asi-cotiza-la-moneda-europea-este-lunes-21-de-diciembre-508733",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "El euro también bajó de precio en Colombia: así cotiza la moneda europea este lunes 21 de diciembre",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Desde el 25 de diciembre hasta el 11 de enero Bogotá frena el reversible de la avenida La Esperanza",
-        "url": "https://www.portafolio.co/economia/bogota-suspende-el-reversible-de-la-avenida-la-esperanza-desde-el-25-de-diciembre-y-hasta-el-11-de-enero-508729",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Bogotá suspende el reversible de la avenida La Esperanza desde el 25 de diciembre y hasta el 11 de enero",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Minhacienda señala que la Ley de Rescate Fiscal es insuficiente y avisa que faltan acciones económicas",
-        "url": "https://www.portafolio.co/economia/minhacienda-advierte-que-la-ley-de-rescate-fiscal-no-basta-y-anuncia-que-aun-faltan-medidas-economicas-508732",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Minhacienda advierte que la Ley de Rescate Fiscal no basta y anuncia que aún faltan medidas económicas",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Tras aprobarse la Ley de Rescate Económico en Colombia, el dólar arrancó la semana cayendo",
-        "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-inicio-la-semana-a-la-baja-tras-aprobacion-de-la-ley-de-rescate-economico-en-colombia-508728",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Precio del dólar inició la semana a la baja tras aprobación de la Ley de Rescate Económico en Colombia",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Fechas con mayor congestión en la Terminal de Bogotá para viajeros en este mes de diciembre",
-        "url": "https://www.portafolio.co/economia/regiones/viajeros-en-bogota-estas-seran-las-fechas-de-mayor-congestion-en-la-terminal-durante-diciembre-508727",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Viajeros en Bogotá: estas serán las fechas de mayor congestión en la Terminal durante diciembre",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Latam registra menor ocupación con 84,2% y un incremento del 15,2% en su oferta internacional",
-        "url": "https://www.portafolio.co/economia/latam-vuela-con-mas-sillas-vacias-su-ocupacion-baja-a-84-2-mientras-su-oferta-internacional-aumenta-15-508722",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Latam vuela con más sillas vacías: su ocupación baja a 84,2%, mientras su oferta internacional aumenta 15,2%",
-        "capturado": "2026-12-21T13:06:13-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Satena proyecta operar hidroaviones en la Amazonía colombiana y así avanza la iniciativa",
+        "url": "https://www.portafolio.co/negocios/inversion/satena-busca-llevar-aviones-que-aterricen-en-el-agua-al-amazonas-asi-avanza-el-proyecto-508924",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Inversion",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Satena busca llevar aviones que aterricen en el agua al Amazonas: así avanza el proyecto",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Nuevas tarifas del SOAT para vehículos y motocicletas en Colombia regirían desde enero de 2027",
+        "url": "https://www.portafolio.co/negocios/vehiculo/soat-2027-en-colombia-estos-serian-los-nuevos-precios-para-motos-y-carros-desde-enero-508921",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "SOAT 2027 en Colombia: estos serían los nuevos precios para motos y carros desde enero",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Exministro Sanguino demandó al presidente De La Espriella ante la SIC por post con Presto",
+        "url": "https://www.portafolio.co/negocios/empresas/exministro-sanguino-denuncio-al-presidente-de-la-espriella-ante-la-sic-por-publicacion-con-productos-de-presto-508919",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Exministro Sanguino denunció al presidente De La Espriella ante la SIC por publicación con productos de Presto",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Centros de contacto cierran el año con menor empleo y alertan que la caída seguiría en 2027",
+        "url": "https://www.portafolio.co/negocios/empresas/sector-de-call-centers-despide-el-ano-con-menos-empleos-y-advierte-que-la-reduccion-podria-continuar-en-508914",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Sector de call centers despide el año con menos empleos y advierte que la reducción podría continuar en 2027",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Gobierno dará casas y obsequios a hogares damnificados por el sismo en Caldas y Risaralda",
+        "url": "https://www.portafolio.co/negocios/inversion/gobierno-entregara-viviendas-y-regalos-a-familias-afectadas-por-el-terremoto-en-caldas-y-risaralda-508917",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Inversion",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Gobierno entregará viviendas y regalos a familias afectadas por el terremoto en Caldas y Risaralda",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
+      {
+        "titulo": "Entidades financieras modifican atención por festividades navideñas y de fin de año en el país",
+        "url": "https://www.portafolio.co/negocios/industrias/bancos-en-colombia-cambian-sus-horarios-por-navidad-y-ano-nuevo-conozca-cuales-abriran-y-hasta-que-hora-508899",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Bancos en Colombia cambian sus horarios por Navidad y Año Nuevo: conozca cuáles abrirán y hasta qué hora",
+        "capturado": "2026-12-23T16:04:49-05:00"
+      },
       {
         "titulo": "Sindicato de trabajadores señala que Ecopetrol alista despido de casi 900 vigilantes",
         "url": "https://www.portafolio.co/negocios/empresas/sindicato-de-trabajadores-denuncia-que-ecopetrol-prepara-recorte-de-cerca-de-900-trabajadores-de-seguridad-508895",
@@ -1144,66 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-18",
         "titulo_fuente": "Colombia, un país marítimo: seguridad, competitividad y desarrollo",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Congreso estadounidense avalaría el pacto comercial si modifica términos del TLC",
-        "url": "https://www.portafolio.co/negocios/comercio/acuerdo-comercial-entre-ee-uu-y-colombia-tendria-que-ser-aprobado-por-el-congreso-si-cambia-condiciones-del-tlc-508593",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "'Acuerdo comercial entre EE.UU. y Colombia tendría que ser aprobado por el Congreso si cambia condiciones del TLC'",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Más de 15,5 millones de fármacos entregados reporta Nueva EPS por Plan de Choque",
-        "url": "https://www.portafolio.co/negocios/empresas/nueva-eps-reporta-mas-de-15-5-millones-de-unidades-de-medicamentos-entregadas-mediante-el-plan-de-choque-nacional-508590",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Nueva EPS reporta más de 15,5 millones de unidades de medicamentos entregadas mediante el Plan de Choque nacional",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Canacol aplaza audiencia tras pactar con casi todos sus proveedores de gas y modifica el proceso",
-        "url": "https://www.portafolio.co/negocios/empresas/primicia-canacol-logra-aplazar-audiencia-acuerdos-con-casi-todos-sus-proveedores-de-gas-cambian-el-caso-508588",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Primicia. Canacol logra aplazar audiencia: acuerdos con casi todos sus proveedores de gas cambian el caso",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Labores en alturas prevén repuntar gracias a los proyectos de infraestructura",
-        "url": "https://www.portafolio.co/negocios/industrias/trabajo-en-alturas-un-negocio-que-espera-volver-a-crecer-con-las-obras-de-infraestructura-507897",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Trabajo en alturas: un negocio que espera volver a crecer con las obras de infraestructura",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Feria EVA finaliza su temporada navideña este fin de semana en Bogotá con 520 marcas",
-        "url": "https://www.portafolio.co/negocios/comercio/feria-eva-cierra-su-edicion-navidena-este-fin-de-semana-con-520-marcas-en-bogota-508583",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Feria EVA cierra su edición navideña este fin de semana con 520 marcas en Bogotá",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Dian inicia su postrer remate virtual de 2026 con alhajas, motocicletas, tecnología y activos industriales",
-        "url": "https://www.portafolio.co/negocios/empresas/dian-abre-su-ultima-subasta-virtual-de-2026-con-joyas-motos-tecnologia-y-bienes-industriales-508584",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Dian abre su última subasta virtual de 2026 con joyas, motos, tecnología y bienes industriales",
         "capturado": "2026-12-18T11:36:48-05:00"
       }
     ]
