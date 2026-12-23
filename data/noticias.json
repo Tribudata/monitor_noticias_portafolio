@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-23T02:38:42-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-23T10:30:46-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Economía": [
       {
@@ -607,6 +607,86 @@
     ],
     "Negocios": [
       {
+        "titulo": "Sindicato de trabajadores señala que Ecopetrol alista despido de casi 900 vigilantes",
+        "url": "https://www.portafolio.co/negocios/empresas/sindicato-de-trabajadores-denuncia-que-ecopetrol-prepara-recorte-de-cerca-de-900-trabajadores-de-seguridad-508895",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Sindicato de trabajadores denuncia que Ecopetrol prepara recorte de cerca de 900 trabajadores de seguridad",
+        "capturado": "2026-12-23T10:30:46-05:00"
+      },
+      {
+        "titulo": "AngloGold Ashanti afirma que iniciativa Quebradona en Colombia omitirá métodos de mina chilena",
+        "url": "https://www.portafolio.co/negocios/empresas/anglogold-ashanti-aclara-que-proyecto-quebradona-en-colombia-no-tendra-procesos-utilizados-en-mina-de-chile-508891",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "AngloGold Ashanti aclara que proyecto Quebradona en Colombia no tendrá procesos utilizados en mina de Chile",
+        "capturado": "2026-12-23T10:30:46-05:00"
+      },
+      {
+        "titulo": "Hilton renovará su hospedaje bogotano e inaugurará otro predio en 2027: así son sus proyectos",
+        "url": "https://www.portafolio.co/negocios/empresas/hilton-remodelara-su-hotel-en-bogota-y-abrira-un-nuevo-establecimiento-en-2027-estos-son-sus-planes-508889",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Hilton remodelará su hotel en Bogotá y abrirá un nuevo establecimiento en 2027: estos son sus planes",
+        "capturado": "2026-12-23T10:30:46-05:00"
+      },
+      {
+        "titulo": "Mandatario Carlos Fernando Galán suspende medida de pico y placa en Bogotá para el 31 de diciembre",
+        "url": "https://www.portafolio.co/negocios/vehiculo/se-levanta-el-pico-y-placa-en-bogota-para-fin-de-ano-alcalde-galan-confirma-que-dia-no-habra-restriccion-508881",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Alcalde Carlos Fernando Galán levanta restricción del pico y placa en Bogotá el 31 de diciembre",
+        "capturado": "2026-12-23T10:30:46-05:00"
+      },
+      {
+        "titulo": "Acerías Paz del Río emitirá 5.000 millones de acciones con el fin de captar hasta $50.000 millones",
+        "url": "https://www.portafolio.co/negocios/empresas/acerias-paz-del-rio-podra-emitir-5-000-millones-de-acciones-para-buscar-hasta-50-000-millones-508879",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Acerías Paz del Río podrá emitir 5.000 millones de acciones para buscar hasta $50.000 millones",
+        "capturado": "2026-12-23T10:30:46-05:00"
+      },
+      {
+        "titulo": "Cinemark habilita de nuevo sus cines en Cali y Pereira luego de cuatro meses cerrados por sismo",
+        "url": "https://www.portafolio.co/negocios/comercio/cinemark-reabre-sus-salas-en-cali-y-pereira-tras-cuatro-meses-de-cierre-por-el-terremoto-508874",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Cinemark reabre sus salas en Cali y Pereira tras cuatro meses de cierre por el terremoto",
+        "capturado": "2026-12-23T10:30:46-05:00"
+      },
+      {
+        "titulo": "Alianza de Hilton y Latam permite cambiar puntos por millas para adquirir tiquetes de vuelo",
+        "url": "https://www.portafolio.co/negocios/empresas/hilton-y-latam-se-unen-viajeros-podran-convertir-puntos-de-hoteles-en-millas-para-comprar-tiquetes-508876",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Hilton y Latam se unen: viajeros podrán convertir puntos de hoteles en millas para comprar tiquetes",
+        "capturado": "2026-12-23T10:30:46-05:00"
+      },
+      {
+        "titulo": "La Dian informa modificaciones para quienes planeen pedir un reembolso tributario",
+        "url": "https://www.portafolio.co/negocios/va-a-solicitar-una-devolucion-de-impuestos-dian-anuncia-cambios-que-debe-conocer-508871",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "¿Va a solicitar una devolución de impuestos? Dian anuncia cambios que debe conocer",
+        "capturado": "2026-12-23T10:30:46-05:00"
+      },
+      {
         "titulo": "Fundación Andi reportó que corporaciones destinaron unos $223.000 millones para la reconstrucción del sismo",
         "url": "https://www.portafolio.co/negocios/empresas/empresas-movilizaron-cerca-de-223-000-millones-para-reconstruir-tras-el-terremoto-las-cifras-de-la-fundacion-andi-508847",
         "resumen": "",
@@ -1125,86 +1205,6 @@
         "publicacion": "2026-12-18",
         "titulo_fuente": "Dian abre su última subasta virtual de 2026 con joyas, motos, tecnología y bienes industriales",
         "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Amazon asegura haber aplicado acciones ante sus retrasos logísticos en Colombia",
-        "url": "https://www.portafolio.co/negocios/empresas/amazon-afirma-que-ya-tomo-medidas-frente-a-sus-demoras-en-colombia-508569",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Amazon afirma que ya tomó medidas frente a sus demoras en Colombia",
-        "capturado": "2026-12-17T18:46:20-05:00"
-      },
-      {
-        "titulo": "Midea proyecta en Colombia una expansión superior al 50% para 2027 y el arribo de Teka",
-        "url": "https://www.portafolio.co/negocios/comercio/en-2027-midea-planea-en-colombia-crecer-mas-del-50-y-traer-su-marca-premium-teka-de-electrodomesticos-508278",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "En 2027, Midea planea en Colombia crecer más del 50% y traer su marca premium Teka de electrodomésticos",
-        "capturado": "2026-12-17T18:46:20-05:00"
-      },
-      {
-        "titulo": "El 30,4 % de los puestos en juntas directivas de Cámaras de Comercio serán de mujeres",
-        "url": "https://www.portafolio.co/negocios/empresas/mujeres-ocuparan-el-30-4-de-los-cargos-en-juntas-directivas-de-las-camaras-de-comercio-508524",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Mujeres ocuparán el 30,4 % de los cargos en juntas directivas de las Cámaras de Comercio",
-        "capturado": "2026-12-17T18:46:20-05:00"
-      },
-      {
-        "titulo": "Moderna salta en bolsa por positivos datos de su vacuna contra el cáncer junto a Merck",
-        "url": "https://www.portafolio.co/negocios/empresas/accion-de-moderna-se-dispara-en-la-bolsa-tras-resultados-alentadores-de-su-vacuna-contra-el-cancer-con-merck-508562",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Acción de Moderna se dispara en la bolsa, tras resultados alentadores de su vacuna contra el cáncer, con Merck",
-        "capturado": "2026-12-17T18:46:20-05:00"
-      },
-      {
-        "titulo": "Nvidia asciende 10% en Wall Street en medio de controversia por sus procesadores de IA",
-        "url": "https://www.portafolio.co/negocios/empresas/nvidia-sube-10-en-wall-street-en-medio-de-polemica-por-sus-chips-de-inteligencia-artificial-508560",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Nvidia sube 10% en Wall Street en medio de polémica por sus chips de inteligencia artificial",
-        "capturado": "2026-12-17T18:46:20-05:00"
-      },
-      {
-        "titulo": "La CRC indicó que clientes de Tigo perjudicados por la falla de red recibirán compensación",
-        "url": "https://www.portafolio.co/negocios/empresas/usuarios-de-tigo-afectados-por-la-caida-de-la-senal-seran-recompensados-por-la-compania-explico-la-crc-508559",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Usuarios de Tigo afectados por la caída de la señal serán recompensados por la compañía, explicó la CRC",
-        "capturado": "2026-12-17T18:46:20-05:00"
-      },
-      {
-        "titulo": "Parmalat entregará mil obsequios navideños a menores de sectores vulnerables colombianos",
-        "url": "https://www.portafolio.co/negocios/empresas/parmalat-llevara-1-000-regalos-de-navidad-a-ninos-de-comunidades-vulnerables-en-colombia-508556",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Parmalat llevará 1.000 regalos de Navidad a niños de comunidades vulnerables en Colombia",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "El campo teme excesivas concesiones de Colombia a EE. UU. en el reciente tratado comercial",
-        "url": "https://www.portafolio.co/negocios/comercio/colombia-esta-cediendo-demasiado-a-ee-uu-lo-que-preocupa-al-campo-por-el-nuevo-acuerdo-comercial-508550",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "¿Colombia está cediendo demasiado a EE. UU.? Lo que preocupa al campo por el nuevo acuerdo comercial",
-        "capturado": "2026-12-17T15:18:13-05:00"
       }
     ]
   }
