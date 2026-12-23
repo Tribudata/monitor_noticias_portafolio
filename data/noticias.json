@@ -1,9 +1,59 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-22T15:57:45-05:00",
-  "nuevos_en_esta_corrida": 19,
+  "actualizado": "2026-12-22T20:10:25-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "A partir de 2027 las empresas gravarán con el 23 % el excedente de todo sueldo superior a $5,78 millones",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/de-cada-salario-que-supere-5-78-millones-las-empresas-pagaran-una-tarifa-del-23-sobre-ese-exceso-desde-508850",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "De cada salario que supere $5,78 millones, las empresas pagarán una tarifa del 23 % sobre ese exceso desde 2027",
+        "capturado": "2026-12-22T20:10:25-05:00"
+      },
+      {
+        "titulo": "En 2027 el comercio desacelerará su marcha y el agro tendrá una lenta recuperación",
+        "url": "https://www.portafolio.co/economia/agro/el-comercio-perdera-ritmo-y-el-agro-se-recuperara-lento-en-508849",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "El comercio perderá ritmo y el agro se recuperará lento en 2027",
+        "capturado": "2026-12-22T20:10:25-05:00"
+      },
+      {
+        "titulo": "Pronósticos 2027: expertos estiman alza menor a 2,5%, menor interés y baja inflación",
+        "url": "https://www.portafolio.co/economia/proyecciones-2027-analistas-preven-un-crecimiento-inferior-al-2-5-reduccion-de-tasas-de-interes-y-de-inflacion-508827",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de interés y de inflación",
+        "capturado": "2026-12-22T20:10:25-05:00"
+      },
+      {
+        "titulo": "Daabon afianza su movida en Brasil tras la restitución del aval internacional a Agropalma",
+        "url": "https://www.portafolio.co/economia/agro/agropalma-recupera-sello-internacional-y-fortalece-la-apuesta-de-daabon-en-brasil-508843",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Agropalma recupera sello internacional y fortalece la apuesta de Daabon en Brasil",
+        "capturado": "2026-12-22T20:10:25-05:00"
+      },
+      {
+        "titulo": "Riesgo país colombiano cayó 16 puntos básicos durante la semana de aprobación de la Ley de Rescate",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/riesgo-pais-de-colombia-bajo-16-puntos-basicos-en-la-semana-en-que-el-congreso-aprobo-la-ley-de-rescate-508842",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Riesgo país de Colombia bajó 16 puntos básicos en la semana en que el Congreso aprobó la Ley de Rescate",
+        "capturado": "2026-12-22T20:10:25-05:00"
+      },
       {
         "titulo": "Impuesto predial en 2027: monto a cancelar tras las modificaciones avaladas en la Ley de Rescate",
         "url": "https://www.portafolio.co/economia/reforma-tributaria/impuesto-predial-2027-cuanto-se-pagara-tras-los-cambios-aprobados-en-la-ley-de-rescate-508837",
@@ -553,59 +603,39 @@
         "publicacion": "2026-12-21",
         "titulo_fuente": "Celulares y computadores subirán de precio con la reforma tributaria: estos equipos pagarán IVA del 19%",
         "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Alertan para 2027 sobre fraudes con inteligencia artificial y nuevas amenazas digitales",
-        "url": "https://www.portafolio.co/economia/fraudes-con-inteligencia-artificial-y-nuevas-amenazas-digitales-las-alertas-para-508716",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Fraudes con inteligencia artificial y nuevas amenazas digitales: las alertas para 2027",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Frontier aterriza en Colombia con vuelos a Orlando desde tres ciudades y 14 frecuencias",
-        "url": "https://www.portafolio.co/economia/frontier-completa-su-llegada-a-colombia-ya-vuela-a-orlando-desde-tres-ciudades-y-suma-14-frecuencias-semanales-508709",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Frontier completa su llegada a Colombia: ya vuela a Orlando desde tres ciudades y suma 14 frecuencias semanales",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "La Andi solicita excluir el gravamen al patrimonio de la reforma tributaria por su efecto en la inversión",
-        "url": "https://www.portafolio.co/economia/la-andi-pide-sacar-el-impuesto-al-patrimonio-de-la-ley-fiscal-por-su-impacto-sobre-la-inversion-empresarial-508695",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "La Andi pide sacar el impuesto al patrimonio de la ley fiscal por su impacto sobre la inversión empresarial",
-        "capturado": "2026-12-20T17:41:09-05:00"
-      },
-      {
-        "titulo": "Programa habitacional de Bogotá alcanza 42.000 subsidios y el Distrito proyecta ampliar cobertura en 2027",
-        "url": "https://www.portafolio.co/economia/plan-de-vivienda-de-bogota-suma-42-000-subsidios-y-la-alcaldia-busca-ampliar-la-cobertura-el-proximo-ano-508694",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Plan de vivienda de Bogotá suma 42.000 subsidios y la Alcaldía busca ampliar la cobertura el próximo año",
-        "capturado": "2026-12-20T17:41:09-05:00"
-      },
-      {
-        "titulo": "Chocolate Sol ofrece excusas por exceso de calor en Bogotá y transforma el clima en estrategia comercial",
-        "url": "https://www.portafolio.co/economia/chocolate-sol-pide-disculpas-por-exceso-de-sol-en-bogota-asi-convirto-el-clima-en-una-estrategia-de-marketing-508693",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Chocolate Sol 'pide disculpas' por exceso de sol en Bogotá: así convirtió el clima en una estrategia de marketing",
-        "capturado": "2026-12-20T17:41:09-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Fundación Andi reportó que corporaciones destinaron unos $223.000 millones para la reconstrucción del sismo",
+        "url": "https://www.portafolio.co/negocios/empresas/empresas-movilizaron-cerca-de-223-000-millones-para-reconstruir-tras-el-terremoto-las-cifras-de-la-fundacion-andi-508847",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Empresas movilizaron cerca de $223.000 millones para reconstruir tras el terremoto: las cifras de la Fundación Andi",
+        "capturado": "2026-12-22T20:10:25-05:00"
+      },
+      {
+        "titulo": "Natif y su fundadora Issa Vásquez superan un millón de artículos vendidos tras superar la quiebra",
+        "url": "https://www.portafolio.co/negocios/empresas/issa-vasquez-de-casi-quebrar-a-vender-mas-de-un-millon-de-unidades-con-natif-508848",
+        "resumen": "",
+        "autor": "Johana lorduy",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "Issa Vásquez: de casi quebrar a vender más de un millón de unidades con Natif",
+        "capturado": "2026-12-22T20:10:25-05:00"
+      },
+      {
+        "titulo": "Detalles, artículos favorecidos y fecha de vigencia del tratado de libre comercio colombo-salvadoreño",
+        "url": "https://www.portafolio.co/negocios/comercio/tlc-entre-colombia-y-el-salvador-abc-de-los-cambios-productos-beneficiados-y-cuando-entraran-en-vigor-508845",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-22",
+        "titulo_fuente": "TLC entre Colombia y El Salvador: ABC de los cambios, productos beneficiados y cuándo entrarán en vigor",
+        "capturado": "2026-12-22T20:10:25-05:00"
+      },
       {
         "titulo": "Con la reforma tributaria vigente, prevén un repunte de la inversión empresarial tras años de debilidad",
         "url": "https://www.portafolio.co/negocios/empresas/con-la-tributaria-a-cuestas-hay-expectativa-de-que-la-inversion-empresarial-pueda-repuntar-tras-anos-de-debilidad-508832",
@@ -1174,36 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-12-17",
         "titulo_fuente": "¿Colombia está cediendo demasiado a EE. UU.? Lo que preocupa al campo por el nuevo acuerdo comercial",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Wärtsilä avisa que plantas térmicas no operarían en 2030 y solicita extender los plazos",
-        "url": "https://www.portafolio.co/negocios/empresas/waertsilae-advierte-que-las-nuevas-termicas-no-alcanzarian-a-entrar-en-operacion-en-2030-y-pide-ampliar-los-plazos-508541",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Wärtsilä advierte que las nuevas térmicas no alcanzarían a entrar en operación en 2030 y pide ampliar los plazos",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Seis revistas científicas colombianas logran mejor desempeño global: antes eran tres",
-        "url": "https://www.portafolio.co/negocios/estas-son-las-6-revistas-cientificas-de-colombia-con-el-mejor-desempeno-internacional-eran-3-hace-un-ano-508518",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Estas son las 6 revistas científicas de Colombia con el mejor desempeño internacional: eran 3 hace un año",
-        "capturado": "2026-12-17T15:18:13-05:00"
-      },
-      {
-        "titulo": "Hogares de Colombia aumentan su consumo de marcas propias y artículos prémium",
-        "url": "https://www.portafolio.co/negocios/empresas/marcas-propias-y-productos-premium-ganan-terreno-en-el-consumo-de-los-hogares-colombianos-508359",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-17",
-        "titulo_fuente": "Marcas propias y productos prémium ganan terreno en el consumo de los hogares colombianos",
         "capturado": "2026-12-17T15:18:13-05:00"
       }
     ]
