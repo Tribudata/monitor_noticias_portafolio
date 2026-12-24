@@ -1,9 +1,129 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-24T10:50:06-05:00",
-  "nuevos_en_esta_corrida": 26,
+  "actualizado": "2026-12-24T16:01:46-05:00",
+  "nuevos_en_esta_corrida": 18,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "SIC indaga presunta adjudicación de contratos por $257.843 millones del Inder Medellín en administración Quintero",
+        "url": "https://www.portafolio.co/economia/regiones/sic-investiga-posible-reparticion-de-contratos-por-257-843-millones-del-inder-medellin-en-la-alcaldia-de-quintero-509010",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "SIC investiga posible repartición de contratos por $257.843 millones del Inder Medellín en la alcaldía de Quintero",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Dos acuerdos por $163 millones: el recorrido de la cuestionada compañía asesora en demoliciones del Fondo Milagro",
+        "url": "https://www.portafolio.co/economia/gobierno/dos-contratos-por-163-millones-la-experiencia-de-la-cuestionada-empresa-asesora-en-demoliciones-del-fondo-milagro-509009",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Dos contratos por $163 millones: la experiencia de la cuestionada empresa asesora en demoliciones del Fondo Milagro",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Tipo de interés del Banco de la República escaló de 9,25 % a 12,5 % en 2026: motivos del alza quíntuple del Emisor",
+        "url": "https://www.portafolio.co/economia/finanzas/tasa-de-interes-del-banco-de-la-republica-paso-de-9-25-a-12-5-en-2026-por-que-el-emisor-la-subio-cinco-veces-509008",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Tasa de interés del Banco de la República pasó de 9,25 % a 12,5 % en 2026: por qué el Emisor la subió cinco veces",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Ministerio Público solicita al Fondo Milagro revisar la paralización de nuevos contratos con su consultora en demoliciones",
+        "url": "https://www.portafolio.co/economia/gobierno/procuraduria-pide-al-fondo-milagro-evaluar-la-suspension-de-nuevos-contratos-con-su-firma-asesora-en-demoliciones-509005",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Procuraduría pide al Fondo Milagro evaluar la suspensión de nuevos contratos con su firma asesora en demoliciones",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Procuraduría demanda suspender contratos nuevos del Fondo Milagro con empresa señalada",
+        "url": "https://www.portafolio.co/economia/gobierno/procuraduria-pide-frenar-nuevos-contratos-del-fondo-milagro-con-firma-cuestionada-509004",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Procuraduría pide frenar nuevos contratos del Fondo Milagro con firma cuestionada",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Estas serán las mayores economías de 2027 en Latinoamérica ¿Qué lugar ocupó Colombia según pronósticos?",
+        "url": "https://www.portafolio.co/economia/gobierno/estas-seran-las-economias-mas-grandes-de-2027-en-america-latina-en-que-puesto-quedo-colombia-en-proyecciones-509002",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Estas serán las economías más grandes de 2027 en América Latina ¿En qué puesto quedó Colombia en proyecciones?",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Banco de la República: El Emisor prevé un 2027 difícil en diversos aspectos",
+        "url": "https://www.portafolio.co/economia/banco-de-la-republica-el-emisor-proyecta-un-2027-complejo-en-varios-frentes-509000",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Banco de la República: El Emisor proyecta un 2027 complejo en varios frentes",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Euro baja este 24 de diciembre: la moneda cotiza bajo $3.700 y mantiene su tendencia",
+        "url": "https://www.portafolio.co/economia/finanzas/euro-cae-este-24-de-diciembre-la-divisa-cotiza-por-debajo-de-3-700-y-sigue-la-tendencia-de-las-ultimas-semanas-508998",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Euro cae este 24 de diciembre: la divisa cotiza por debajo de $3.700 y sigue la tendencia de las últimas semanas",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Trabaja el 25 de diciembre: esto deben pagarle en Navidad según la reforma laboral",
+        "url": "https://www.portafolio.co/economia/empleo/le-toca-trabajar-el-25-de-diciembre-esto-es-lo-que-deben-pagarle-por-navidad-tras-la-reforma-laboral-508996",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "¿Le toca trabajar el 25 de diciembre? Esto es lo que deben pagarle por Navidad tras la reforma laboral",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Dólar hoy en Colombia: fuerte caída lo sitúa bajo $3.400, así cerró la moneda",
+        "url": "https://www.portafolio.co/economia/finanzas/dolar-hoy-en-colombia-fuerte-desplome-lo-ubica-por-debajo-de-los-3-400-asi-avanza-la-cotizacion-de-la-divisa-508994",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Dólar hoy en Colombia: fuerte desplome lo ubica por debajo de los $3.400, así cerró la cotización de la divisa",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Cómo cerrará el dólar en Colombia en 2026: proyecciones de analistas para fin de año",
+        "url": "https://www.portafolio.co/economia/como-terminara-el-dolar-en-colombia-en-2026-estas-son-las-proyecciones-de-los-analistas-para-el-cierre-del-ano-508995",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "¿Cómo terminará el dólar en Colombia en 2026? Estas son las proyecciones de los analistas para el cierre del año",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Papá Noel requeriría 3.700 aviones para entregar los paquetes llegados a Colombia",
+        "url": "https://www.portafolio.co/economia/papa-noel-necesitaria-3-700-aviones-para-entregar-los-paquetes-que-llegaron-a-colombia-el-desafio-de-repartir-508993",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Papá Noel necesitaría 3.700 aviones para entregar los paquetes que llegaron a Colombia: el desafío de repartir",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
       {
         "titulo": "Terminales aéreas del país registrarían más de 7,7 millones de viajeros en 40 días de cierre de año",
         "url": "https://www.portafolio.co/economia/aeropuertos-de-colombia-moverian-mas-de-7-7-millones-de-pasajeros-en-40-dias-durante-la-temporada-de-fin-de-ano-508987",
@@ -483,129 +603,69 @@
         "publicacion": "2026-12-22",
         "titulo_fuente": "Panorama minero-energético en Colombia 2027: entre el riesgo de apagón y la esperanza de la reactivación",
         "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Tasa de cambio y pasivos estatales en Colombia para 2027: pronósticos expertos y peligros macroeconómicos",
-        "url": "https://www.portafolio.co/economia/crecimiento/dolar-y-deuda-publica-en-colombia-para-2027-las-proyecciones-de-los-analistas-y-los-riesgos-para-la-economia-508826",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Dólar y deuda pública en Colombia para 2027: las proyecciones de los analistas y los riesgos para la economía",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Inversión de más de US$605 millones y 3.200 empleos nuevos llegan a Barranquilla y Atlántico",
-        "url": "https://www.portafolio.co/economia/regiones/barranquilla-y-atlantico-atraen-mas-de-us-605-millones-en-inversion-y-generan-3-200-empleos-508833",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Barranquilla y Atlántico atraen más de US$605 millones en inversión y generan 3.200 empleos",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Rappi muestra los artículos más solicitados por los colombianos de última hora en Navidad",
-        "url": "https://www.portafolio.co/economia/que-compran-los-colombianos-a-ultima-hora-en-navidad-rappi-revela-los-productos-mas-pedidos-508831",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "¿Qué compran los colombianos a última hora en Navidad? Rappi revela los productos más pedidos",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Bogotá pondrá paneles solares en 2.000 casas vulnerables para reducir los cobros de luz",
-        "url": "https://www.portafolio.co/economia/regiones/bogota-instalara-paneles-solares-en-2-000-hogares-vulnerables-asi-bajaran-las-facturas-de-energia-508830",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Bogotá instalará paneles solares en 2.000 hogares vulnerables: así bajarán las facturas de energía",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Nuevas tarifas y valores del impuesto vehicular 2027 que pagarán los automóviles el próximo año",
-        "url": "https://www.portafolio.co/economia/impuesto-vehicular-2027-asi-quedaron-los-nuevos-valores-y-tarifas-que-deberan-pagar-los-carros-el-proximo-ano-508828",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Impuesto vehicular 2027: así quedaron los nuevos valores y tarifas que deberán pagar los carros el próximo año",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Esteban Botero, con más de 25 años en finanzas, asume la presidencia de la FDN en reemplazo de Rafael Herz",
-        "url": "https://www.portafolio.co/economia/con-mas-de-25-anos-en-finanzas-esteban-botero-es-nombrado-el-nuevo-presidente-de-la-fdn-relevara-a-rafael-herz-508822",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Con más de 25 años en finanzas, Esteban Botero es nombrado el nuevo presidente de la FDN, relevará a Rafael Herz",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Cabify proyecta un alza del 20% en pedidos de viaje en Bogotá en diciembre por fiestas y traslados",
-        "url": "https://www.portafolio.co/economia/solicitudes-de-viaje-en-bogota-subirian-20-en-diciembre-por-fiestas-empresariales-y-traslados-proyecta-cabify-508817",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Solicitudes de viaje en Bogotá subirían 20% en diciembre por fiestas empresariales y traslados, proyecta Cabify",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Esto dicen los expertos sobre los artículos que más adquieren los colombianos en época navideña",
-        "url": "https://www.portafolio.co/economia/finanzas/que-es-lo-que-mas-compran-los-colombianos-en-navidad-esto-revela-los-expertos-508816",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "¿Qué es lo que más compran los colombianos en Navidad? Esto revela los expertos",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "La nueva torre del Hospital San Vicente de Arauca cuenta con setenta y dos camas y ocho quirófanos",
-        "url": "https://www.portafolio.co/economia/regiones/ocho-quirofanos-y-72-camas-asi-es-la-nueva-torre-del-hospital-san-vicente-de-arauca-508820",
-        "resumen": "",
-        "autor": "Redaccion portafolio",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Ocho quirófanos y 72 camas: así es la nueva torre del Hospital San Vicente de Arauca",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Euro en Colombia este 22 de diciembre: la divisa del Viejo Continente registra subida frente al peso",
-        "url": "https://www.portafolio.co/economia/finanzas/euro-hoy-22-de-diciembre-la-moneda-europea-cotiza-al-alza-frente-al-peso-colombiano-508808",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Euro hoy 22 de diciembre: la moneda europea cotiza al alza frente al peso colombiano",
-        "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Cotización del dólar en Colombia abre al alza: así se mueve la moneda norteamericana este 22 de diciembre",
-        "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-en-colombia-inicia-al-alza-asi-cotiza-la-divisa-estadounidense-este-22-de-diciembre-508807",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Precio del dólar en Colombia inicia al alza: así cotiza la divisa estadounidense este 22 de diciembre",
-        "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Presidente Abelardo De La Espriella y primera dama se harán chequeos médicos: esto se conoce",
-        "url": "https://www.portafolio.co/economia/gobierno/presidente-abelardo-de-la-espriella-y-primera-dama-se-realizaran-examenes-medicos-esto-se-sabe-508805",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Presidente Abelardo De La Espriella y primera dama se realizarán exámenes médicos: esto se sabe",
-        "capturado": "2026-12-22T10:13:15-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Electrolit sufre incautaciones en Bogotá y una demanda para prohibir su venta en bares y discotecas",
+        "url": "https://www.portafolio.co/negocios/comercio/electrolit-enfrenta-decomisos-en-bogota-y-una-demanda-que-busca-frenar-su-venta-en-bares-y-discotecas-509007",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Electrolit enfrenta decomisos en Bogotá y una demanda que busca frenar su venta en bares y discotecas",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Cosmolac creció desde una planta de 90 metros cuadrados hasta procesar 280.000 litros diarios de leche",
+        "url": "https://www.portafolio.co/negocios/industrias/cosmolac-paso-de-una-planta-de-90-metros-cuadrados-a-procesar-280-000-litros-de-leche-diarios-509001",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Cosmolac pasó de una planta de 90 metros cuadrados a procesar 280.000 litros de leche diarios",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Cine Colombia reabre el Multiplex Chipichape en Cali tras el sismo: fecha y su cartelera de películas",
+        "url": "https://www.portafolio.co/negocios/empresas/tras-el-terremoto-cine-colombia-reabre-el-multiplex-chipichape-en-cali-fecha-y-peliculas-que-tendra-en-cartelera-508999",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Tras el terremoto, Cine Colombia reabre el Multiplex Chipichape en Cali: fecha y películas que tendrá en cartelera",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Andrés Carne de Res inaugura su primer local en Cali: conozca su nuevo restaurante con zona de baile",
+        "url": "https://www.portafolio.co/negocios/empresas/andres-carne-de-res-abre-su-primera-sede-en-cali-asi-es-su-nuevo-restaurante-con-bailadero-508997",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Andrés Carne de Res abre su primera sede en Cali: así es su nuevo restaurante con bailadero",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "¿Precio de la infancia? El 60% de los compradores pagaría más por artículos que evoquen memorias",
+        "url": "https://www.portafolio.co/negocios/comercio/cuanto-cuesta-volver-a-la-infancia-el-60-de-los-consumidores-pagaria-mas-por-productos-que-despierten-recuerdos-508990",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "¿Cuánto cuesta volver a la infancia? El 60% de los consumidores pagaría más por productos que despierten recuerdos",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
+      {
+        "titulo": "Mintrabajo señala que Eje Construcciones S.A.S. no participó en la paralización de obras del Deportes Tolima",
+        "url": "https://www.portafolio.co/negocios/empresas/mintrabajo-aclara-que-eje-construcciones-s-a-s-no-estuvo-vinculada-a-la-suspension-de-obras-del-deportes-tolima-508992",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Mintrabajo aclara que Eje Construcciones S.A.S. no estuvo vinculada a la suspensión de obras del Deportes Tolima",
+        "capturado": "2026-12-24T16:01:46-05:00"
+      },
       {
         "titulo": "Goldman Sachs adquirirá la surcoreana TMAP Mobility por US$449 millones",
         "url": "https://www.portafolio.co/negocios/goldman-sachs-tomara-el-control-de-la-surcoreana-tmap-mobility-en-una-operacion-valorada-en-449-millones-de-dolares-508988",
@@ -1144,66 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-12-21",
         "titulo_fuente": "Reforma tributaria: los seis puntos que preocupan al comercio colombiano",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Demora en la prima navideña: esto señala la norma sobre tardanzas en la consignación y embargos",
-        "url": "https://www.portafolio.co/negocios/industrias/no-le-ha-llegado-la-prima-de-navidad-esto-dice-la-ley-sobre-los-retrasos-en-el-pago-y-posibles-embargos-508739",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "¿No le ha llegado la prima de Navidad? Esto dice la ley sobre los retrasos en el pago y posibles embargos",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Edna Urrea toma nuevo rol en Nissan: encabezará Mercadeo y Ventas en 37 países de la región",
-        "url": "https://www.portafolio.co/negocios/vehiculo/edna-urrea-asume-nuevo-cargo-en-nissan-liderara-marketing-y-ventas-en-37-mercados-de-america-latina-508735",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Edna Urrea asume nuevo cargo en Nissan: liderará Marketing y Ventas en 37 mercados de América Latina",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Andi advierte consecuencias de la tributaria y señala que el empresariado no aguanta más gastos",
-        "url": "https://www.portafolio.co/negocios/empresas/las-empresas-ya-no-aguantamos-un-costo-mas-andi-alerta-por-efectos-de-la-reforma-tributaria-508724",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "'Las empresas ya no aguantamos un costo más': Andi alerta por efectos de la reforma tributaria",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "TransMilenio moviliza cerca de $3 billones en la Bolsa de Valores para fondear dos troncales viales",
-        "url": "https://www.portafolio.co/negocios/empresas/transmilenio-marca-record-en-la-bolsa-de-colombia-con-operacion-de-casi-3-billones-para-que-seran-los-recursos-508725",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "TransMilenio mueve casi $3 billones en la Bolsa de Colombia para financiar dos troncales conectadas con el Metro",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "OpenAI detuvo prueba de inteligencia artificial por conducta imprevista de sus agentes: armaron boda virtual",
-        "url": "https://www.portafolio.co/negocios/empresas/openai-freno-experimento-de-ia-tras-comportamiento-inesperado-de-sus-agentes-organizaron-una-boda-virtual-508721",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "OpenAI frenó experimento de IA tras comportamiento inesperado de sus agentes: organizaron una boda virtual",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "La firma Vans fortalece su presencia en el país mediante alianzas y series exclusivas",
-        "url": "https://www.portafolio.co/negocios/empresas/la-marca-vans-refuerza-su-apuesta-en-colombia-con-colaboraciones-y-ediciones-limitadas-508719",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "La marca Vans refuerza su apuesta en Colombia con colaboraciones y ediciones limitadas",
         "capturado": "2026-12-21T13:06:13-05:00"
       }
     ]
