@@ -1,9 +1,149 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-24T03:19:39-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-24T10:50:06-05:00",
+  "nuevos_en_esta_corrida": 26,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Terminales aéreas del país registrarían más de 7,7 millones de viajeros en 40 días de cierre de año",
+        "url": "https://www.portafolio.co/economia/aeropuertos-de-colombia-moverian-mas-de-7-7-millones-de-pasajeros-en-40-dias-durante-la-temporada-de-fin-de-ano-508987",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Aeropuertos de Colombia moverían más de 7,7 millones de pasajeros en 40 días durante la temporada de fin de año",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Dudas fiscales y peligro soberano afectaron el comportamiento de los títulos públicos locales en diciembre",
+        "url": "https://www.portafolio.co/economia/incertidumbre-fiscal-y-riesgo-soberano-presionaron-el-desempeno-de-la-deuda-publica-colombiana-en-diciembre-508980",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Incertidumbre fiscal y riesgo soberano presionaron el desempeño de la deuda pública colombiana en diciembre",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Ley de rescate: gravamen plásticos tendrá modificaciones fiscales según el origen de los insumos",
+        "url": "https://www.portafolio.co/economia/ley-de-rescate-impuesto-a-los-plasticos-tendra-cambios-tributarios-segun-el-origen-de-las-materias-primas-508971",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Ley de rescate: impuesto a los plásticos tendrá cambios tributarios según el origen de las materias primas",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Busca obsequios infantiles en Navidad: conozca cuáles artículos no conviene ubicar en el hogar",
+        "url": "https://www.portafolio.co/economia/va-a-comprar-regalos-para-ninos-esta-navidad-estos-son-los-que-juguetes-que-no-deberia-poner-bajo-el-arbol-508968",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "¿Va a comprar regalos para niños esta Navidad? Estos son los que juguetes que no debería poner bajo el árbol",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Habrá precipitaciones en Navidad: Ideam indica las regiones con aguaceros y temperaturas de 40 °C",
+        "url": "https://www.portafolio.co/economia/regiones/llovera-en-navidad-ideam-revela-las-zonas-de-colombia-con-fuertes-lluvias-y-calor-de-hasta-40-c-508965",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "¿Lloverá en Navidad? Ideam revela las zonas de Colombia con fuertes lluvias y calor de hasta 40 °C",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Tipo de interés del Emisor pudo ser mayor: dos directivos sugirieron elevarlo en 50 puntos",
+        "url": "https://www.portafolio.co/economia/gobierno/la-tasa-del-banco-de-la-republica-pudo-tener-un-alza-mayor-dos-codirectores-propusieron-subirla-en-50-puntos-508966",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "La tasa del Banco de la República pudo tener un alza mayor: dos codirectores propusieron subirla en 50 puntos",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "De La Espriella divulga los datos de su revisión médica anual e informa que se hizo una prueba toxicológica",
+        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-publica-los-resultados-de-su-chequeo-medico-anual-y-revela-que-se-sometio-a-un-examen-toxicologico-508962",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "De La Espriella publica los resultados de su chequeo médico anual y revela que se sometió a un examen toxicológico",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Plan Nacional de Desarrollo: Javeriana sugiere un mayor avance económico y robustecer los fondos monetarios",
+        "url": "https://www.portafolio.co/economia/plan-nacional-de-desarrollo-javeriana-propone-mayor-crecimiento-economico-y-fortalecer-las-capacidades-financieras-508960",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Plan Nacional de Desarrollo: Javeriana propone mayor crecimiento económico y fortalecer las capacidades financieras",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Dólar barato encarece a Colombia como destino y el turismo dejaría US$ 12.000 millones al país en 2026",
+        "url": "https://www.portafolio.co/economia/peso-fuerte-encarece-a-colombia-como-destino-turismo-le-dejaria-a-colombia-us-12-000-millones-en-508955",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Peso fuerte encarece a Colombia como destino, turismo le dejaría a Colombia US$ 12.000 millones en 2026",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Gobierno dicta nuevas acciones por El Niño en 2027: enero registraría menos precipitaciones y más calor",
+        "url": "https://www.portafolio.co/economia/gobierno/gobierno-anuncia-nuevas-medidas-por-el-nino-en-2027-enero-tendria-menos-lluvias-y-temperaturas-mas-altas-508959",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Gobierno anuncia nuevas medidas por El Niño en 2027: enero tendría menos lluvias y temperaturas más altas",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Colpensiones registra 7,3 millones de adscritos al régimen de prima media con corte al mes de noviembre",
+        "url": "https://www.portafolio.co/economia/colpensiones-ya-cuenta-con-7-3-millones-de-afiliados-al-regimen-de-prima-media-con-corte-a-noviembre-508958",
+        "resumen": "",
+        "autor": "Cesar giraldo",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Colpensiones ya cuenta con 7,3 millones de afiliados al régimen de prima media con corte a noviembre",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "¿Cuánto costará el tiquete del Metro de Bogotá? Juan Daniel Oviedo solicitó más precisión al distrito",
+        "url": "https://www.portafolio.co/economia/regiones/cuanto-costara-el-pasaje-del-metro-de-bogota-juan-daniel-oviedo-pidio-mayor-claridad-a-la-alcaldia-508957",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "¿Cuánto costará el pasaje del Metro de Bogotá? Juan Daniel Oviedo pidió mayor claridad a la alcaldía",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "El recorrido del tren 26 del metro de Bogotá desde China hasta Bosa en barco por el puerto de Cartagena",
+        "url": "https://www.portafolio.co/economia/infraestructura/de-china-a-a-bosa-asi-fue-la-ruta-del-tren-26-del-metro-de-bogota-que-viajo-en-barco-hasta-el-puerto-de-cartagena-508946",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "De China a a Bosa: así fue la ruta del tren 26 del metro de Bogotá, que viajó en barco hasta el puerto de Cartagena",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Decretos del Gobierno De La Espriella sobre salario mínimo y auxilio de transporte para 2027",
+        "url": "https://www.portafolio.co/economia/gobierno/gobierno-de-la-espriella-expidio-los-decretos-que-fijan-el-salario-minimo-y-el-auxilio-de-transporte-para-508943",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Gobierno De La Espriella expidió los decretos que fijan el salario mínimo y el auxilio de transporte para 2027",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
       {
         "titulo": "Cuatro billones de pesos adicionales para el Presupuesto por salvavidas a la gasolina",
         "url": "https://www.portafolio.co/economia/reforma-tributaria/por-cuenta-del-rescate-4-billones-mas-de-la-gasolina-al-presupuesto-508935",
@@ -463,149 +603,129 @@
         "publicacion": "2026-12-22",
         "titulo_fuente": "Presidente Abelardo De La Espriella y primera dama se realizarán exámenes médicos: esto se sabe",
         "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Mayor cantidad de proyectos y escasas normas: balance del primer periodo del Congreso 2026-2030",
-        "url": "https://www.portafolio.co/economia/mas-iniciativas-y-pocas-leyes-el-balance-de-productividad-que-deja-el-primer-periodo-del-congreso-2026-508802",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Más iniciativas y pocas leyes: el balance de productividad que deja el primer periodo del Congreso 2026-2030",
-        "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Corabastos informa aumentos en comestibles para cena navideña: artículos con mayores incrementos",
-        "url": "https://www.portafolio.co/economia/corabastos-reporta-alzas-en-alimentos-para-la-cena-de-navidad-estos-son-los-productos-que-mas-subieron-de-precio-508801",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Corabastos reporta alzas en alimentos para la cena de Navidad: estos son los productos que más subieron de precio",
-        "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Va a salir del país: aprenda a ahorrar hasta $313.000 en adquisiciones y evite cargos bancarios",
-        "url": "https://www.portafolio.co/economia/viajara-al-exterior-asi-puede-ahorrar-hasta-313-000-en-sus-compras-y-evitar-comisiones-bancarias-508800",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "¿Viajará al exterior? Así puede ahorrar hasta $313.000 en sus compras y evitar comisiones bancarias",
-        "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Cinco cuentas empresariales para prevenir líos financieros al finalizar el año",
-        "url": "https://www.portafolio.co/economia/finanzas/como-evitar-problemas-de-dinero-al-cerrar-el-ano-cinco-calculos-que-deberian-hacer-las-empresas-508794",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "¿Cómo evitar problemas de dinero al cerrar el año? Cinco cálculos que deberían hacer las empresas",
-        "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Plan de De La Espriella prevé recursos por $5,3 billones para transformar La Mojana",
-        "url": "https://www.portafolio.co/economia/regiones/la-mojana-tendria-inversiones-por-5-3-billones-asi-es-el-plan-de-de-la-espriella-para-transformar-la-region-508790",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "La Mojana tendría inversiones por $5,3 billones: así es el plan de De La Espriella para transformar la región",
-        "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Lafaurie critica el tratado comercial colombo-estadounidense por favorecerlos más a ellos",
-        "url": "https://www.portafolio.co/economia/gobierno/lafaurie-cuestiona-el-acuerdo-comercial-entre-colombia-y-estados-unidos-beneficia-mas-a-ellos-que-a-nosotros-508789",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Lafaurie cuestiona el acuerdo comercial entre Colombia y Estados Unidos: 'Beneficia más a ellos que a nosotros'",
-        "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Colombia avala su mayor reforma fiscal en 35 años sin alcanzar la mitad de lo pedido",
-        "url": "https://www.portafolio.co/economia/gobierno/colombia-aprueba-su-mayor-ajuste-fiscal-en-35-anos-pero-no-llega-ni-a-la-mitad-de-lo-que-se-requiere-508788",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Colombia aprueba su mayor ajuste fiscal en 35 años, pero no llega ni a la mitad de lo que se requiere",
-        "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Finiquito del Ministerio de Igualdad rescata $695.682 millones y cuesta $3.900 millones",
-        "url": "https://www.portafolio.co/economia/gobierno/liquidacion-del-ministerio-de-igualdad-reportan-695-682-millones-en-recursos-salvados-y-3-900-millones-de-costos-508787",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Liquidación del Ministerio de Igualdad: reportan $695.682 millones en recursos salvados y $3.900 millones de costos",
-        "capturado": "2026-12-22T10:13:15-05:00"
-      },
-      {
-        "titulo": "Nuevas normas europeas para el café colombiano: cifras del plan para salvaguardar las exportaciones",
-        "url": "https://www.portafolio.co/economia/agro/cafe-colombiano-enfrenta-nuevas-reglas-en-europa-estas-son-las-cifras-de-la-estrategia-para-proteger-sus-ventas-508776",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Café colombiano enfrenta nuevas reglas en Europa: estas son las cifras de la estrategia para proteger sus ventas",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "La inversión extranjera en el país repuntó un poco en noviembre y supera la cifra del año pasado",
-        "url": "https://www.portafolio.co/economia/finanzas/inversion-extranjera-en-colombia-comenzo-a-reaccionar-levemente-en-noviembre-y-ya-esta-por-encima-que-hace-un-ano-508775",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Inversión extranjera en Colombia comenzó a reaccionar levemente en noviembre y ya está por encima que hace un año",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Colombia Fintech avala la eliminación del gravamen entre cuentas propias y aplaude su aval legislativo",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/colombia-fintech-defendio-el-fin-del-4x1-000-entre-cuentas-propias-y-celebra-su-aprobacion-en-el-congreso-508774",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Colombia Fintech defendió el fin del 4x1.000 entre cuentas propias y celebra su aprobación en el Congreso",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Educación dual pretende impulsar el trabajo para jóvenes y ya cuenta con 20 compañías en el país",
-        "url": "https://www.portafolio.co/economia/empleo/formacion-dual-busca-abrir-mas-oportunidades-de-empleo-juvenil-20-empresas-ya-participan-en-colombia-508771",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Formación dual busca abrir más oportunidades de empleo juvenil: 20 empresas ya participan en Colombia",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Reforma de salvamento fiscal: estos son los tributos principales que pagarán los colombianos desde 2027",
-        "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-estos-son-los-principales-impuestos-que-tendran-los-colombianos-a-partir-de-508772",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Ley de rescate fiscal: estos son los principales impuestos que tendrán los colombianos a partir de 2027",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "El Fenómeno de El Niño altera la economía familiar: este es el rubro que más reducen los hogares",
-        "url": "https://www.portafolio.co/economia/el-nino-cambia-el-bolsillo-de-los-hogares-este-es-el-gasto-que-mas-recortan-las-familias-508770",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "El Niño cambia el bolsillo de los hogares: este es el gasto que más recortan las familias",
-        "capturado": "2026-12-21T19:56:16-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Goldman Sachs adquirirá la surcoreana TMAP Mobility por US$449 millones",
+        "url": "https://www.portafolio.co/negocios/goldman-sachs-tomara-el-control-de-la-surcoreana-tmap-mobility-en-una-operacion-valorada-en-449-millones-de-dolares-508988",
+        "resumen": "",
+        "autor": "Cesar giraldo",
+        "subseccion": "",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Goldman Sachs tomará el control de la surcoreana TMAP Mobility en una operación valorada en 449 millones de dólares",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Madecentro prepara apertura de locales y planta en Cartagena al 2027",
+        "url": "https://www.portafolio.co/negocios/industrias/madecentro-alista-expansion-de-tiendas-y-nueva-planta-en-cartagena-para-508983",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Madecentro alista expansión de tiendas y nueva planta en Cartagena para 2027",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "El Cóndor reestructura pasivos por $352.480 millones con plazo a diciembre de 2029",
+        "url": "https://www.portafolio.co/negocios/empresas/el-condor-cierra-el-reperfilamiento-de-su-deuda-por-352-480-millones-y-fija-el-vencimiento-en-diciembre-del-508964",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "El Cóndor cierra el reperfilamiento de su deuda por $352.480 millones y fija el vencimiento en diciembre del 2029",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "GEB pierde pleito arbitral en Guatemala por US$422 millones y pagará gastos legales",
+        "url": "https://www.portafolio.co/negocios/empresas/geb-pierde-arbitraje-internacional-en-guatemala-por-us-422-millones-y-debera-pagar-costos-legales-508970",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "GEB pierde arbitraje internacional en Guatemala por US$422 millones y deberá pagar costos legales",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Sectores del acero piden ayuda por impacto de costos energéticos y acero asiático",
+        "url": "https://www.portafolio.co/negocios/empresas/siderurgicas-colombianas-piden-apoyo-ante-la-creciente-entrada-de-acero-asiatico-al-pais-508967",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Entrada de acero asiático y altos costos de energía golpean al sector siderúrgico, reclama apoyo",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Jumbo alcanza 50 almacenes en el país al convertir tres Metro y detalla ciudades",
+        "url": "https://www.portafolio.co/negocios/empresas/jumbo-llega-a-50-supermercados-en-colombia-tras-transformar-tres-tiendas-metro-estas-son-las-ciudades-508952",
+        "resumen": "",
+        "autor": "Constanza gomez guasca",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Jumbo llega a 50 supermercados en Colombia tras transformar tres tiendas Metro: estas son las ciudades",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Continúa el pleito: SIC exige al importador de Ferrari en Colombia entregar los autos atrasados",
+        "url": "https://www.portafolio.co/negocios/vehiculo/sigue-el-lio-sic-ordena-a-distribuidor-de-ferrari-en-colombia-responder-por-los-vehiculos-pendientes-de-entrega-508956",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Sigue el lío: SIC ordena a distribuidor de Ferrari en Colombia responder por los vehículos pendientes de entrega",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Dian aplicó medidas cautelares a bienes por más de $159.444 millones en el Plan Navidad 2026",
+        "url": "https://www.portafolio.co/negocios/comercio/dian-puso-bajo-medidas-cautelares-mercancias-por-mas-de-159-444-millones-durante-el-plan-navidad-2026-en-el-pais-508954",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Dian puso bajo medidas cautelares mercancías por más de $159.444 millones durante el Plan Navidad 2026 en el país",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Sencia contesta a sanciones del IDRD por El Campín y avisa que interpondrá recursos legales",
+        "url": "https://www.portafolio.co/negocios/empresas/sencia-responde-a-las-sanciones-del-idrd-por-el-campin-y-anuncia-que-acudira-a-recursos-legales-508953",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Sencia responde a las sanciones del IDRD por El Campín y anuncia que acudirá a recursos legales",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Clínica Juan N. Corpas procura revocar sanción sanitaria y revela las modificaciones previstas",
+        "url": "https://www.portafolio.co/negocios/empresas/clinica-juan-n-corpas-busca-levantar-medida-sanitaria-estos-son-los-cambios-que-anuncio-la-institucion-508951",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Clínica Juan N. Corpas busca levantar medida sanitaria: estos son los cambios que anunció la institución",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "Liga contra el Cáncer enfocará su expansión en 2027 hacia urología, mastología y ginecología",
+        "url": "https://www.portafolio.co/negocios/empresas/ginecologia-mastologia-y-urologia-la-apuesta-de-la-liga-contra-el-cancer-para-ampliar-su-atencion-en-508944",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Ginecología, mastología y urología: la apuesta de la Liga contra el Cáncer para ampliar su atención en 2027",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
+      {
+        "titulo": "SIC exige a Tesla modificar su política de garantías en el país y probar acatamiento de órdenes",
+        "url": "https://www.portafolio.co/negocios/comercio/sic-ordena-a-tesla-cambiar-politica-de-garantias-en-colombia-y-demostrar-que-cumplio-con-las-medidas-impuestas-508945",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "SIC ordena a Tesla cambiar política de garantías en Colombia y demostrar que cumplió con las medidas impuestas",
+        "capturado": "2026-12-24T10:50:06-05:00"
+      },
       {
         "titulo": "Aumenta la tarifa de los vehículos nuevos en Estados Unidos",
         "url": "https://www.portafolio.co/negocios/vehiculo/sube-el-precio-de-los-autos-nuevos-en-ee-uu-508936",
@@ -1085,126 +1205,6 @@
         "publicacion": "2026-12-21",
         "titulo_fuente": "La marca Vans refuerza su apuesta en Colombia con colaboraciones y ediciones limitadas",
         "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Compañía gala Nexans quiere adquirir productor azteca de cables y aguarda aval de la SIC",
-        "url": "https://www.portafolio.co/negocios/empresas/empresa-francesa-nexans-busca-comprar-fabricante-mexicano-de-cables-electricos-y-espera-aprobacion-de-la-sic-508715",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Empresa francesa Nexans busca comprar fabricante mexicano de cables eléctricos y espera aprobación de la SIC",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "La gastronomía de alta gama en el país adquiere prestigio global aunque atraviesa un mercado tenso",
-        "url": "https://www.portafolio.co/negocios/comercio/la-alta-cocina-colombiana-gana-reconocimiento-internacional-pero-enfrenta-un-sector-bajo-presion-508638",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "La alta cocina colombiana gana reconocimiento internacional, pero enfrenta un sector bajo presión",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "El bienio 2026 y 2027 concentra los desembolsos más complejos según Brinsa, fabricante de Refisal y Blancox",
-        "url": "https://www.portafolio.co/negocios/industrias/los-anos-mas-exigentes-en-inversiones-son-2026-y-2027-brinsa-duenos-de-refisal-y-blancox-508627",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "‘Los años más exigentes en inversiones son 2026 y 2027’: Brinsa, dueños de Refisal y Blancox",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "Firma norteamericanas califican el Plan Destrabe como vía para avivar los capitales extranjeros en suelo nacional",
-        "url": "https://www.portafolio.co/negocios/empresas/empresas-estadounidenses-ven-en-el-plan-destrabe-una-oportunidad-para-reactivar-la-inversion-extranjera-en-colombia-508674",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Empresas estadounidenses ven en el Plan Destrabe una oportunidad para reactivar la inversión extranjera en Colombia",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "La capital instruirá sin costo a noventa micro y pequeñas empresas para potenciar sus ventas externas y mercados",
-        "url": "https://www.portafolio.co/negocios/empresas/bogota-capacitara-gratuitamente-a-90-mipymes-para-fortalecer-su-potencial-exportador-y-acceder-a-nuevos-mercados-508672",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "Bogotá capacitará gratuitamente a 90 mipymes para fortalecer su potencial exportador y acceder a nuevos mercados",
-        "capturado": "2026-12-20T14:27:43-05:00"
-      },
-      {
-        "titulo": "MinTIC sancionó con $9.456 millones a operadores móviles tras multas de la SIC a Claro, Tigo y Movistar",
-        "url": "https://www.portafolio.co/negocios/empresas/mintic-multo-por-9-456-millones-a-operadores-moviles-dias-despues-de-sanciones-de-la-sic-a-claro-tigo-y-movistar-508669",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "MinTIC multó por $9.456 millones a operadores móviles días después de sanciones de la SIC a Claro, Tigo y Movistar",
-        "capturado": "2026-12-20T10:02:58-05:00"
-      },
-      {
-        "titulo": "Alternativas de pagos digitales para evitar filas decembrinas",
-        "url": "https://www.portafolio.co/negocios/comercio/sin-tiempo-para-hacer-filas-en-diciembre-estos-son-los-pagos-que-puede-hacer-por-internet-508667",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "¿Sin tiempo para hacer filas en diciembre? Estos son los pagos que puede hacer por internet",
-        "capturado": "2026-12-20T10:02:58-05:00"
-      },
-      {
-        "titulo": "A partir de enero de 2027 Trii elevará cerca de un 11 % las tarifas para operar acciones de Colombia",
-        "url": "https://www.portafolio.co/negocios/inversion/trii-subira-casi-un-11-las-comisiones-para-comprar-y-vender-acciones-colombianas-a-partir-de-enero-de-508655",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Inversion",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Trii subirá casi un 11 % las comisiones para comprar y vender acciones colombianas a partir de enero de 2027",
-        "capturado": "2026-12-19T15:01:49-05:00"
-      },
-      {
-        "titulo": "El mercado de pick-ups en Colombia sube 11,2 % y estas camionetas lideran las matrículas en 2026",
-        "url": "https://www.portafolio.co/negocios/vehiculo/mercado-de-pick-ups-en-colombia-crece-11-2-estas-son-las-camionetas-que-lideran-las-matriculas-en-508654",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Mercado de pick-ups en Colombia crece 11,2 %: estas son las camionetas que lideran las matrículas en 2026",
-        "capturado": "2026-12-19T15:01:49-05:00"
-      },
-      {
-        "titulo": "Bavaria suma una cerveza libre de gluten a su oferta local para atender las nuevas tendencias de compra",
-        "url": "https://www.portafolio.co/negocios/empresas/bavaria-incorpora-una-cerveza-sin-gluten-a-su-portafolio-colombiano-para-responder-a-nuevas-preferencias-de-consumo-508650",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Bavaria incorpora una cerveza sin gluten a su portafolio colombiano para responder a nuevas preferencias de consumo",
-        "capturado": "2026-12-19T11:34:05-05:00"
-      },
-      {
-        "titulo": "Moody's conserva la calificación de Ecopetrol con perspectiva desfavorable a pesar de sus mejores finanzas",
-        "url": "https://www.portafolio.co/negocios/empresas/ecopetrol-mejora-sus-indicadores-financieros-pero-moody-s-mantiene-su-nota-crediticia-con-perspectiva-negativa-508643",
-        "resumen": "",
-        "autor": "Javier acosta",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-19",
-        "titulo_fuente": "Ecopetrol mejora sus indicadores financieros, pero Moody's mantiene su nota crediticia con perspectiva negativa",
-        "capturado": "2026-12-19T11:34:05-05:00"
-      },
-      {
-        "titulo": "El comercio se la juega toda en Navidad y los compradores muestran disposición para el gasto",
-        "url": "https://www.portafolio.co/negocios/comercio/el-comercio-se-juega-sus-ultimas-cartas-en-navidad-los-consumidores-se-muestran-dispuestos-a-gastar-508614",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "El comercio se juega sus últimas cartas en Navidad: los consumidores se muestran dispuestos a gastar",
-        "capturado": "2026-12-18T15:56:41-05:00"
       }
     ]
   }
