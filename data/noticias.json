@@ -1,9 +1,69 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-23T16:04:49-05:00",
-  "nuevos_en_esta_corrida": 22,
+  "actualizado": "2026-12-23T20:40:26-05:00",
+  "nuevos_en_esta_corrida": 10,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Cuatro billones de pesos adicionales para el Presupuesto por salvavidas a la gasolina",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/por-cuenta-del-rescate-4-billones-mas-de-la-gasolina-al-presupuesto-508935",
+        "resumen": "",
+        "autor": "Cesar giraldo",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Por cuenta del ‘rescate’, $4 billones más de la gasolina al Presupuesto",
+        "capturado": "2026-12-23T20:40:26-05:00"
+      },
+      {
+        "titulo": "Alejandro Char solicita manejo del aeropuerto Cortissoz por una década con inversión de $400.000 millones",
+        "url": "https://www.portafolio.co/economia/infraestructura/alejandro-char-pide-administrar-el-aeropuerto-cortissoz-por-10-anos-invertiria-400-000-millones-en-ampliarlo-508932",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Alejandro Char pide administrar el aeropuerto Cortissoz por 10 años: invertiría $400.000 millones en ampliarlo",
+        "capturado": "2026-12-23T20:40:26-05:00"
+      },
+      {
+        "titulo": "FMI cataloga aprobación de la Ley de Rescate como un importante paso adelante para Colombia",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria/fmi-califica-aprobacion-de-la-ley-de-rescate-como-un-importante-paso-adelante-este-es-el-mensaje-para-colombia-508931",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Reforma tributaria",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "FMI califica aprobación de la Ley de Rescate como 'un importante paso adelante': este es el mensaje para Colombia",
+        "capturado": "2026-12-23T20:40:26-05:00"
+      },
+      {
+        "titulo": "Próximamente se firmará acta para iniciar construcción de 49 meses del tren La Dorada-Chiriguaná",
+        "url": "https://www.portafolio.co/economia/infraestructura/tren-la-dorada-chiriguana-firmara-en-los-proximos-dias-el-acta-que-da-via-libre-a-49-meses-de-construccion-508930",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Tren La Dorada-Chiriguaná firmará en los próximos días el acta que da vía libre a 49 meses de construcción",
+        "capturado": "2026-12-23T20:40:26-05:00"
+      },
+      {
+        "titulo": "Ecopetrol suspende despido de dos mil empleados tras presión sindical tras iniciar con 497 vigilantes",
+        "url": "https://www.portafolio.co/economia/empleo/ecopetrol-frena-recorte-de-mas-de-2-000-trabajadores-tras-presion-de-la-uso-el-plan-comenzaba-con-497-vigilantes-508929",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Ecopetrol frena recorte de más de 2.000 trabajadores tras presión de la USO: el plan comenzaba con 497 vigilantes",
+        "capturado": "2026-12-23T20:40:26-05:00"
+      },
+      {
+        "titulo": "Dian abre espacios para pedir devolución del IVA en autos híbridos y eléctricos con plazos establecidos",
+        "url": "https://www.portafolio.co/economia/impuestos/dian-habilita-turnos-para-solicitar-devolucion-del-iva-de-vehiculos-electricos-e-hibridos-estos-son-los-plazos-508928",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Dian habilita turnos para solicitar devolución del IVA de vehículos eléctricos e híbridos: estos son los plazos",
+        "capturado": "2026-12-23T20:40:26-05:00"
+      },
       {
         "titulo": "Disponen clausura temporal de Clínica Juan N. Corpas en Bogotá y reubicación de 56 enfermos",
         "url": "https://www.portafolio.co/economia/regiones/ordenan-el-cierre-temporal-de-la-clinica-juan-n-corpas-en-bogota-y-el-trasladan-a-56-pacientes-508922",
@@ -543,69 +603,49 @@
         "publicacion": "2026-12-21",
         "titulo_fuente": "El Niño cambia el bolsillo de los hogares: este es el gasto que más recortan las familias",
         "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "El 2026 termina con aumento salarial del 10,1%, interés del Emisor al 12,5% y tributaria avalada",
-        "url": "https://www.portafolio.co/economia/gobierno/el-2026-cierra-con-alza-de-10-1-en-el-salario-tasa-al-12-5-del-banco-de-la-republica-y-tributaria-aprobada-508765",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "El 2026 cierra con alza de 10,1% en el salario, tasa al 12,5% del Banco de la República y tributaria aprobada",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Requisitos exigidos por el Ministerio de Transporte para el registro de una moto nueva en el país",
-        "url": "https://www.portafolio.co/economia/los-documentos-necesita-para-matricular-una-moto-nueva-en-colombia-segun-el-ministerio-de-transporte-508762",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Los documentos necesita para matricular una moto nueva en Colombia, según el Ministerio de Transporte",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Nuevos aportes parafiscales preocupan a las IPS: empezarían en abril de 2027 pidiendo más fondos",
-        "url": "https://www.portafolio.co/economia/gobierno/las-nuevas-cargas-parafiscales-inquietan-a-las-ips-entrarian-en-vigor-en-abril-de-2027-y-exigirian-mas-recursos-508760",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Las nuevas cargas parafiscales inquietan a las IPS: entrarían en vigor en abril de 2027 y exigirían más recursos",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Cuota mensual de ahorro para la universidad infantil: especialistas aconsejan empezar al nacer",
-        "url": "https://www.portafolio.co/economia/cuanto-debe-ahorrar-al-mes-para-la-universidad-de-sus-hijos-expertos-recomiendan-iniciar-desde-el-primer-ano-508755",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "¿Cuánto debe ahorrar al mes para la universidad de sus hijos? Expertos recomiendan iniciar desde el primer año",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Colombia sube 3,8% la elaboración de aceite de palma, a pesar del descenso visto en noviembre",
-        "url": "https://www.portafolio.co/economia/agro/colombia-aumenta-3-8-la-produccion-de-aceite-de-palma-pese-a-la-caida-registrada-durante-noviembre-508754",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Colombia aumenta 3,8% la producción de aceite de palma, pese a la caída registrada durante noviembre",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "AmCham solicita acciones para fomentar inversión y empleo formal tras sanción de la Ley de Rescate Fiscal",
-        "url": "https://www.portafolio.co/economia/gobierno/amcham-pide-medidas-para-impulsar-la-inversion-y-el-empleo-formal-tras-aprobacion-de-la-ley-de-rescate-fiscal-508751",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "AmCham pide medidas para impulsar la inversión y el empleo formal tras aprobación de la Ley de Rescate Fiscal",
-        "capturado": "2026-12-21T19:56:16-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Aumenta la tarifa de los vehículos nuevos en Estados Unidos",
+        "url": "https://www.portafolio.co/negocios/vehiculo/sube-el-precio-de-los-autos-nuevos-en-ee-uu-508936",
+        "resumen": "",
+        "autor": "Redaccion portafolio",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Sube el precio de los autos nuevos en EE. UU.",
+        "capturado": "2026-12-23T20:40:26-05:00"
+      },
+      {
+        "titulo": "Intercambio comercial entre Colombia y Rusia alcanzaría los US$ 500 millones",
+        "url": "https://www.portafolio.co/negocios/comercio/comercio-entre-colombia-y-rusia-llegaria-a-los-us-500-millones-508934",
+        "resumen": "",
+        "autor": "Cesar giraldo",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Comercio entre Colombia y Rusia llegaría a los US$ 500 millones",
+        "capturado": "2026-12-23T20:40:26-05:00"
+      },
+      {
+        "titulo": "Burger King implementa porciones pequeñas para atraer clientes en Colombia",
+        "url": "https://www.portafolio.co/negocios/empresas/burger-king-apuesta-por-las-porciones-pequenas-para-conquistar-a-los-consumidores-en-colombia-508927",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Burger King apuesta por las porciones pequeñas para conquistar a los consumidores en Colombia",
+        "capturado": "2026-12-23T20:40:26-05:00"
+      },
+      {
+        "titulo": "Pasajeros disruptivos crecieron 711 % en Avianca con agresiones e intentos de abrir puertas",
+        "url": "https://www.portafolio.co/negocios/empresas/pasajeros-disruptivos-se-dispararon-711-en-avianca-agresiones-y-hasta-intentos-de-abrir-puertas-de-aviones-508926",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-23",
+        "titulo_fuente": "Pasajeros disruptivos se dispararon 711 % en Avianca: agresiones y hasta intentos de abrir puertas de aviones",
+        "capturado": "2026-12-23T20:40:26-05:00"
+      },
       {
         "titulo": "Satena proyecta operar hidroaviones en la Amazonía colombiana y así avanza la iniciativa",
         "url": "https://www.portafolio.co/negocios/inversion/satena-busca-llevar-aviones-que-aterricen-en-el-agua-al-amazonas-asi-avanza-el-proyecto-508924",
@@ -1165,46 +1205,6 @@
         "publicacion": "2026-12-18",
         "titulo_fuente": "El comercio se juega sus últimas cartas en Navidad: los consumidores se muestran dispuestos a gastar",
         "capturado": "2026-12-18T15:56:41-05:00"
-      },
-      {
-        "titulo": "Cinco pautas para seleccionar una ancheta navideña adecuada sin excesos de presupuesto",
-        "url": "https://www.portafolio.co/negocios/comercio/cinco-claves-para-elegir-una-buena-ancheta-de-navidad-sin-gastar-de-mas-508606",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Cinco claves para elegir una buena ancheta de Navidad sin gastar de más",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Campetrol califica la estrategia de Ecopetrol como chance para dinamizar empleo y sector",
-        "url": "https://www.portafolio.co/negocios/empresas/campetrol-ve-en-el-plan-de-ecopetrol-una-oportunidad-para-reactivar-los-servicios-petroleros-y-el-empleo-508602",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Campetrol ve en el plan de Ecopetrol una oportunidad para reactivar los servicios petroleros y el empleo",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "El 62% de colombianos dará regalos por más de 600.000 pesos en esta Navidad",
-        "url": "https://www.portafolio.co/negocios/comercio/colombianos-seran-generosos-esta-navidad-62-gastara-mas-de-600-000-en-regalos-508595",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Colombianos serán generosos esta Navidad: 62% gastará más de $600.000 en regalos",
-        "capturado": "2026-12-18T11:36:48-05:00"
-      },
-      {
-        "titulo": "Seguridad, competitividad y progreso para una nación con mares como Colombia",
-        "url": "https://www.portafolio.co/negocios/empresas/colombia-un-pais-maritimo-seguridad-competitividad-y-desarrollo-508599",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Colombia, un país marítimo: seguridad, competitividad y desarrollo",
-        "capturado": "2026-12-18T11:36:48-05:00"
       }
     ]
   }
