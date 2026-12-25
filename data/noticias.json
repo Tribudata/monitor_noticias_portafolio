@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-25T03:36:47-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-25T11:15:00-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Aprobada la reforma tributaria de De La Espriella con modificaciones en tributos, sanidad y gasto estatal",
+        "url": "https://www.portafolio.co/economia/reforma-tributaria-sancionada-por-de-la-espriella-estos-son-los-cambios-en-impuestos-salud-y-gasto-publico-509012",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-25",
+        "titulo_fuente": "Reforma tributaria sancionada por De La Espriella: estos son los cambios en impuestos, salud y gasto público",
+        "capturado": "2026-12-25T11:15:00-05:00"
+      },
       {
         "titulo": "La Dian reportó un recaudo de $275,5 billones en 2026 junto a sus resultados contra evasión y contrabando",
         "url": "https://www.portafolio.co/economia/gobierno/275-5-billones-el-recaudo-que-reporto-la-dian-en-2026-y-sus-resultados-contra-la-evasion-y-el-contrabando-509011",
@@ -592,16 +602,6 @@
         "subseccion": "Reforma tributaria",
         "publicacion": "2026-12-22",
         "titulo_fuente": "Casi 30.000 personas dejarán de pagar impuesto al patrimonio en 2027, que recaudaba más de $1,2 billones al año",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Construcción subiría hasta 4,7% en 2027, superando el doble de la economía: factores observados",
-        "url": "https://www.portafolio.co/economia/infraestructura/construccion-creceria-hasta-4-7-en-2027-mas-del-doble-que-la-economia-los-motores-que-ven-los-analistas-508835",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Construcción crecería hasta 4,7% en 2027, más del doble que la economía: los motores que ven los analistas",
         "capturado": "2026-12-22T15:57:45-05:00"
       }
     ],
