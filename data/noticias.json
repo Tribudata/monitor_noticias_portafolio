@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-24T16:01:46-05:00",
-  "nuevos_en_esta_corrida": 18,
+  "actualizado": "2026-12-24T20:31:51-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "La Dian reportó un recaudo de $275,5 billones en 2026 junto a sus resultados contra evasión y contrabando",
+        "url": "https://www.portafolio.co/economia/gobierno/275-5-billones-el-recaudo-que-reporto-la-dian-en-2026-y-sus-resultados-contra-la-evasion-y-el-contrabando-509011",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "$275,5 billones: el recaudo que reportó la Dian en 2026 y sus resultados contra la evasión y el contrabando",
+        "capturado": "2026-12-24T20:31:51-05:00"
+      },
       {
         "titulo": "SIC indaga presunta adjudicación de contratos por $257.843 millones del Inder Medellín en administración Quintero",
         "url": "https://www.portafolio.co/economia/regiones/sic-investiga-posible-reparticion-de-contratos-por-257-843-millones-del-inder-medellin-en-la-alcaldia-de-quintero-509010",
@@ -593,19 +603,19 @@
         "publicacion": "2026-12-22",
         "titulo_fuente": "Construcción crecería hasta 4,7% en 2027, más del doble que la economía: los motores que ven los analistas",
         "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Situación minero-energética colombiana en 2027: entre peligro de racionamiento y expectativa de repunte",
-        "url": "https://www.portafolio.co/economia/gobierno/panorama-minero-energetico-en-colombia-2027-entre-el-riesgo-de-apagon-y-la-esperanza-de-la-reactivacion-508834",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Panorama minero-energético en Colombia 2027: entre el riesgo de apagón y la esperanza de la reactivación",
-        "capturado": "2026-12-22T15:57:45-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Aldemar Rodríguez, CEO de Reizen, anuncia la apertura en El Salvador y Venezuela para 2027",
+        "url": "https://www.portafolio.co/negocios/empresas/en-2027-esperamos-abrir-el-salvador-y-venezuela-aldemar-rodriguez-ceo-de-la-app-de-alquiler-de-carros-reizen-508981",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "'En 2027 esperamos abrir El Salvador y Venezuela': Aldemar Rodríguez, CEO de la app de alquiler de carros Reizen",
+        "capturado": "2026-12-24T20:31:51-05:00"
+      },
       {
         "titulo": "Electrolit sufre incautaciones en Bogotá y una demanda para prohibir su venta en bares y discotecas",
         "url": "https://www.portafolio.co/negocios/comercio/electrolit-enfrenta-decomisos-en-bogota-y-una-demanda-que-busca-frenar-su-venta-en-bares-y-discotecas-509007",
@@ -1194,16 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-21",
         "titulo_fuente": "Mapfre espera crecer a dos dígitos en Colombia en 2027 pese al impacto financiero que dejó el terremoto de agosto",
-        "capturado": "2026-12-21T13:06:13-05:00"
-      },
-      {
-        "titulo": "Reforma tributaria: las seis inquietudes del sector comercial colombiano",
-        "url": "https://www.portafolio.co/negocios/comercio/reforma-tributaria-los-seis-puntos-que-preocupan-al-comercio-colombiano-508746",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Reforma tributaria: los seis puntos que preocupan al comercio colombiano",
         "capturado": "2026-12-21T13:06:13-05:00"
       }
     ]
