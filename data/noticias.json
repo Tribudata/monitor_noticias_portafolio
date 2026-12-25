@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-25T11:15:00-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-25T16:26:30-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Abelardo de la Espriella dispondrá de seis meses para reestructurar el Estado y estas son sus modificaciones",
+        "url": "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-tendra-seis-meses-para-reorganizar-el-estado-estos-son-los-cambios-que-podra-realizar-509025",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-25",
+        "titulo_fuente": "Abelardo de la Espriella tendrá seis meses para reorganizar el Estado: estos son los cambios que podrá realizar",
+        "capturado": "2026-12-25T16:26:30-05:00"
+      },
+      {
+        "titulo": "Policía Nacional reporta una reducción del 22 por ciento en homicidios en el país en la Nochebuena",
+        "url": "https://www.portafolio.co/economia/regiones/homicidios-en-colombia-disminuyeron-22-durante-nochebuena-segun-el-balance-de-seguridad-de-la-policia-nacional-509024",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-25",
+        "titulo_fuente": "Homicidios en Colombia disminuyeron 22% durante Nochebuena, según el balance de seguridad de la Policía Nacional",
+        "capturado": "2026-12-25T16:26:30-05:00"
+      },
       {
         "titulo": "Aprobada la reforma tributaria de De La Espriella con modificaciones en tributos, sanidad y gasto estatal",
         "url": "https://www.portafolio.co/economia/reforma-tributaria-sancionada-por-de-la-espriella-estos-son-los-cambios-en-impuestos-salud-y-gasto-publico-509012",
@@ -582,26 +602,6 @@
         "subseccion": "Reforma tributaria",
         "publicacion": "2026-12-22",
         "titulo_fuente": "Impuesto predial 2027: ¿cuánto se pagará tras los cambios aprobados en la Ley de Rescate?",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Supersalud sanciona a EPS con 6.945 millones de pesos: este es el listado de las principales",
-        "url": "https://www.portafolio.co/economia/gobierno/supersalud-multa-a-eps-por-6-945-millones-estas-son-las-que-encabezan-la-lista-508839",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Supersalud multa a EPS por $6.945 millones: estas son las que encabezan la lista",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Casi 30.000 ciudadanos no pagarán tributo al patrimonio en 2027, el cual recaudaba más de 1,2 billones anuales",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/casi-30-000-personas-dejaran-de-pagar-impuesto-al-patrimonio-en-2027-que-recaudaba-mas-de-1-2-billones-al-ano-508836",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Casi 30.000 personas dejarán de pagar impuesto al patrimonio en 2027, que recaudaba más de $1,2 billones al año",
         "capturado": "2026-12-22T15:57:45-05:00"
       }
     ],
