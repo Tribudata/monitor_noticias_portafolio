@@ -1,9 +1,59 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-26T14:16:59-05:00",
-  "nuevos_en_esta_corrida": 11,
+  "actualizado": "2026-12-26T17:56:02-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Vicepresidencia reporta recortes por cerca de $7.700 millones al auditar gastos de personal y contratos",
+        "url": "https://www.portafolio.co/economia/gobierno/vicepresidencia-anuncia-ahorros-cercanos-a-7-700-millones-tras-revisar-su-contratacion-y-sus-gastos-de-personal-509057",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Vicepresidencia anuncia ahorros cercanos a $7.700 millones tras revisar su contratación y sus gastos de personal",
+        "capturado": "2026-12-26T17:56:02-05:00"
+      },
+      {
+        "titulo": "Administración De La Espriella prevé recortar el aparato estatal en un 40 % con las reformas previstas",
+        "url": "https://www.portafolio.co/economia/gobierno/gobierno-de-la-espriella-busca-reducir-el-estado-en-un-40-estos-son-los-cambios-que-prepara-509056",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Gobierno De La Espriella busca reducir el Estado en un 40 %: estos son los cambios que prepara",
+        "capturado": "2026-12-26T17:56:02-05:00"
+      },
+      {
+        "titulo": "TransMilenio habilita la estación Teusaquillo y modifica los accesos para pasajeros en la Avenida 39",
+        "url": "https://www.portafolio.co/economia/regiones/transmilenio-pone-en-operacion-la-estacion-teusaquillo-y-cambia-los-puntos-de-abordaje-de-usuarios-de-la-avenida-509055",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "TransMilenio pone en operación la estación Teusaquillo y cambia los puntos de abordaje de usuarios de la Avenida 39",
+        "capturado": "2026-12-26T17:56:02-05:00"
+      },
+      {
+        "titulo": "Ejecutivo niega afirmación de Petro sobre incremento del 250 % en decesos infantiles por desnutrición en La Guajira",
+        "url": "https://www.portafolio.co/economia/gobierno/gobierno-desmiente-a-petro-por-aumento-del-250-en-muertes-de-ninos-por-desnutricion-en-la-guajira-509054",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Gobierno desmiente a Petro por aumento del 250 % en muertes de niños por desnutrición en La Guajira",
+        "capturado": "2026-12-26T17:56:02-05:00"
+      },
+      {
+        "titulo": "MrBeast abre cerca de 90 ofertas de empleo con remuneraciones que podrían rebasar los US$200.000",
+        "url": "https://www.portafolio.co/economia/empleo/mrbeast-busca-empleados-para-sus-empresas-cerca-de-90-vacantes-y-salarios-que-pueden-superar-los-us-200-509052",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empleo",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "MrBeast busca empleados para sus empresas: cerca de 90 vacantes y salarios que pueden superar los US$200.000",
+        "capturado": "2026-12-26T17:56:02-05:00"
+      },
       {
         "titulo": "Tigo adquiere tres préstamos por casi $470.000 millones para reestructurar sus pasivos",
         "url": "https://www.portafolio.co/economia/tigo-firma-tres-creditos-por-cerca-de-470-000-millones-para-reorganizar-su-deuda-509051",
@@ -552,56 +602,6 @@
         "subseccion": "",
         "publicacion": "2026-12-23",
         "titulo_fuente": "Déficit del Fepc llegaría a $13,1 billones en 2026 y seguiría presionando las cuentas fiscales del país",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Gobierno proyecta fondear con 12,6 billones la salud en 2027: orígenes de los recursos y aportantes",
-        "url": "https://www.portafolio.co/economia/gobierno/gobierno-busca-inyectar-12-6-billones-al-sistema-de-salud-en-2027-de-donde-saldria-la-plata-y-quienes-aportan-508898",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Gobierno busca inyectar $12,6 billones al sistema de salud en 2027: ¿de dónde saldría la plata y quiénes aportan?",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Sanciones por ruido decembrino: límites de 16 salarios mínimos diarios y cobros en copropiedades",
-        "url": "https://www.portafolio.co/economia/finanzas/multas-por-ruido-en-fin-de-ano-topes-de-16-salarios-minimos-diarios-y-cobros-en-propiedad-horizontal-segun-la-ley-508897",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Multas por ruido en fin de año: topes de 16 salarios mínimos diarios y cobros en propiedad horizontal según la ley",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Pagos de diciembre por prima y bonos: cuáles son obligatorios y cuáles voluntarias",
-        "url": "https://www.portafolio.co/economia/prima-y-bonificaciones-de-diciembre-que-pagos-son-obligatorios-y-cuales-dependen-de-la-empresa-508896",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Prima y bonificaciones de diciembre: ¿qué pagos son obligatorios y cuáles dependen de la empresa?",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "UPC 2027 reduciría hasta 24,2% fondos para salud de mujeres según expertos",
-        "url": "https://www.portafolio.co/economia/gobierno/la-upc-de-2027-recortaria-hasta-24-2-los-recursos-para-atender-a-mujeres-expertos-cuestionan-el-calculo-508893",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "La UPC de 2027 recortaría hasta 24,2% los recursos para atender a mujeres: expertos cuestionan el cálculo",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Transferencias bancarias más sencillas y económicas gracias al ajuste en el 4x1.000",
-        "url": "https://www.portafolio.co/economia/finanzas/mover-plata-entre-bancos-seria-mas-facil-el-cambio-en-el-4x1-000-que-podria-aliviar-el-bolsillo-508894",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Mover plata entre bancos será más fácil y más barato: el cambio en el 4x1.000 que aliviará su bolsillo",
         "capturado": "2026-12-23T16:04:49-05:00"
       }
     ],
