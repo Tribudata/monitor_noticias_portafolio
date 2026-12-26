@@ -1,9 +1,89 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-26T09:41:32-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-26T14:16:59-05:00",
+  "nuevos_en_esta_corrida": 11,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Tigo adquiere tres préstamos por casi $470.000 millones para reestructurar sus pasivos",
+        "url": "https://www.portafolio.co/economia/tigo-firma-tres-creditos-por-cerca-de-470-000-millones-para-reorganizar-su-deuda-509051",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Tigo firma tres créditos por cerca de $470.000 millones para reorganizar su deuda",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
+      {
+        "titulo": "Feria de Cali 2026: prevén efecto financiero de $450.000 millones y arribo de 110.000 viajeros",
+        "url": "https://www.portafolio.co/economia/regiones/feria-de-cali-2026-esperan-impacto-economico-de-450-000-millones-y-la-llegada-de-110-000-turistas-509050",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Feria de Cali 2026: esperan impacto económico de $450.000 millones y la llegada de 110.000 turistas",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
+      {
+        "titulo": "Gobierno De la Espriella expone informe sobre hipopótamos de Pablo Escobar: rebasarían los 1.200",
+        "url": "https://www.portafolio.co/economia/regiones/gobierno-de-la-espriella-presenta-balance-de-hipopotamos-de-pablo-escobar-podrian-superar-los-1-200-ejemplares-509048",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Gobierno De la Espriella presenta balance de hipopótamos de Pablo Escobar: podrían superar los 1.200 ejemplares",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
+      {
+        "titulo": "De La Espriella y Trump dialogaron por vía telefónica acerca de la agenda comercial binacional",
+        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-y-trump-sostuvieron-una-conversacion-telefonica-sobre-la-agenda-comercial-entre-colombia-y-ee-uu-509047",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "De La Espriella y Trump sostuvieron una conversación telefónica sobre la agenda comercial entre Colombia y EE. UU.",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
+      {
+        "titulo": "Retorna el beneficio de IVA para transportadores: así modernizarán automotores y bajarán gastos",
+        "url": "https://www.portafolio.co/economia/impuestos/vuelve-la-exencion-del-iva-para-transportadores-asi-podran-renovar-sus-vehiculos-y-reducir-costos-de-operacion-509032",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Vuelve la exención del IVA para transportadores: así podrán renovar sus vehículos y reducir costos de operación",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
+      {
+        "titulo": "Diciembre y enero, ocasión para proteger la visión: estos chequeos son los que no hay que aplazar",
+        "url": "https://www.portafolio.co/economia/regiones/diciembre-y-enero-una-oportunidad-para-cuidar-los-ojos-estos-son-los-controles-que-no-deberia-postergar-509030",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Diciembre y enero, una oportunidad para cuidar los ojos: estos son los controles que no debería postergar",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
+      {
+        "titulo": "Alertas para prevenir fraudes ante ofertas económicas de terrenos en Bogotá",
+        "url": "https://www.portafolio.co/economia/infraestructura/le-ofrecen-un-lote-barato-en-bogota-estas-son-las-senales-de-alerta-para-evitar-una-estafa-509029",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "¿Le ofrecen un lote barato en Bogotá? Estas son las señales de alerta para evitar una estafa",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
+      {
+        "titulo": "Lugares en el extranjero más buscados por colombianos para sus viajes de 2027",
+        "url": "https://www.portafolio.co/economia/los-destinos-internacionales-que-disparan-las-busquedas-de-los-colombianos-para-viajar-en-2027-cuales-son-509028",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Los destinos internacionales que disparan las búsquedas de los colombianos para viajar en 2027: ¿cuáles son?",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
       {
         "titulo": "El costo de vida en 2027 subiría entre 0,65 y 0,70 puntos por los tributos de la Ley de Rescate",
         "url": "https://www.portafolio.co/economia/impuestos/los-nuevos-impuestos-de-la-ley-de-rescate-podrian-elevar-la-inflacion-de-2027-entre-0-65-y-0-70-puntos-porcentuales-509027",
@@ -523,89 +603,39 @@
         "publicacion": "2026-12-23",
         "titulo_fuente": "Mover plata entre bancos será más fácil y más barato: el cambio en el 4x1.000 que aliviará su bolsillo",
         "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Mujeres representan 53 % de motociclistas en Colombia, dato de Andi para moto eléctrica",
-        "url": "https://www.portafolio.co/economia/el-53-de-quienes-usan-moto-en-colombia-son-mujeres-el-dato-de-la-andi-con-el-que-revoo-lanza-un-modelo-electrico-508884",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "El 53 % de quienes usan moto en Colombia son mujeres: el dato de la Andi con el que Revoo lanza un modelo eléctrico",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Exclusivo: Cincuenta por ciento de datos del censo económico del gobierno Petro carecen de requisitos técnicos",
-        "url": "https://www.portafolio.co/economia/exclusivo-mitad-de-registros-del-censo-economico-que-hizo-el-gobierno-petro-aun-no-cumplen-condiciones-tecnicas-508851",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Exclusivo: Mitad de registros del censo económico que hizo el gobierno Petro aún no cumplen condiciones técnicas",
-        "capturado": "2026-12-23T02:38:42-05:00"
-      },
-      {
-        "titulo": "Ranas, búhos, serpientes y más: fauna silvestre rescatada durante la construcción del Metro de Bogotá",
-        "url": "https://www.portafolio.co/economia/infraestructura/ranas-buhos-serpientes-y-mas-los-animales-silvestres-que-han-sido-rescatados-en-las-obras-del-metro-de-bogota-508853",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Ranas, búhos, serpientes y más: los animales silvestres que han sido rescatados en las obras del Metro de Bogotá",
-        "capturado": "2026-12-23T02:38:42-05:00"
-      },
-      {
-        "titulo": "A partir de 2027 las empresas gravarán con el 23 % el excedente de todo sueldo superior a $5,78 millones",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/de-cada-salario-que-supere-5-78-millones-las-empresas-pagaran-una-tarifa-del-23-sobre-ese-exceso-desde-508850",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "De cada salario que supere $5,78 millones, las empresas pagarán una tarifa del 23 % sobre ese exceso desde 2027",
-        "capturado": "2026-12-22T20:10:25-05:00"
-      },
-      {
-        "titulo": "En 2027 el comercio desacelerará su marcha y el agro tendrá una lenta recuperación",
-        "url": "https://www.portafolio.co/economia/agro/el-comercio-perdera-ritmo-y-el-agro-se-recuperara-lento-en-508849",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "El comercio perderá ritmo y el agro se recuperará lento en 2027",
-        "capturado": "2026-12-22T20:10:25-05:00"
-      },
-      {
-        "titulo": "Pronósticos 2027: expertos estiman alza menor a 2,5%, menor interés y baja inflación",
-        "url": "https://www.portafolio.co/economia/proyecciones-2027-analistas-preven-un-crecimiento-inferior-al-2-5-reduccion-de-tasas-de-interes-y-de-inflacion-508827",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de interés y de inflación",
-        "capturado": "2026-12-22T20:10:25-05:00"
-      },
-      {
-        "titulo": "Daabon afianza su movida en Brasil tras la restitución del aval internacional a Agropalma",
-        "url": "https://www.portafolio.co/economia/agro/agropalma-recupera-sello-internacional-y-fortalece-la-apuesta-de-daabon-en-brasil-508843",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Agropalma recupera sello internacional y fortalece la apuesta de Daabon en Brasil",
-        "capturado": "2026-12-22T20:10:25-05:00"
-      },
-      {
-        "titulo": "Riesgo país colombiano cayó 16 puntos básicos durante la semana de aprobación de la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/riesgo-pais-de-colombia-bajo-16-puntos-basicos-en-la-semana-en-que-el-congreso-aprobo-la-ley-de-rescate-508842",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Riesgo país de Colombia bajó 16 puntos básicos en la semana en que el Congreso aprobó la Ley de Rescate",
-        "capturado": "2026-12-22T20:10:25-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Hoteles de Santa Marta continúan con baja demanda a tres meses del paro armado y sin repunte turístico",
+        "url": "https://www.portafolio.co/negocios/comercio/santa-marta-no-recupera-el-turismo-tras-el-paro-armado-hoteles-siguen-perdiendo-demanda-tres-meses-despues-509049",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Santa Marta no recupera el turismo tras el paro armado: hoteles siguen perdiendo demanda tres meses después",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
+      {
+        "titulo": "Por precipitaciones navideñas, Petroecuador para su principal refinería y decreta fuerza mayor",
+        "url": "https://www.portafolio.co/negocios/empresas/petroecuador-suspende-su-mayor-refineria-por-las-lluvias-de-navidad-y-declara-fuerza-mayor-en-sus-instalaciones-509043",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Petroecuador suspende su mayor refinería por las lluvias de Navidad y declara fuerza mayor en sus instalaciones",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
+      {
+        "titulo": "Sector de cosméticos y aseo prevé ventas de US$7.093 millones en el país al terminar 2026",
+        "url": "https://www.portafolio.co/negocios/empresas/industria-cosmetica-y-de-aseo-proyecta-ventas-por-us-7-093-millones-en-colombia-al-cierre-de-509040",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Industria cosmética y de aseo proyecta ventas por US$7.093 millones en Colombia al cierre de 2026",
+        "capturado": "2026-12-26T14:16:59-05:00"
+      },
       {
         "titulo": "Aldemar Rodríguez, CEO de Reizen, anuncia la apertura en El Salvador y Venezuela para 2027",
         "url": "https://www.portafolio.co/negocios/empresas/en-2027-esperamos-abrir-el-salvador-y-venezuela-aldemar-rodriguez-ceo-de-la-app-de-alquiler-de-carros-reizen-508981",
@@ -1175,36 +1205,6 @@
         "publicacion": "2026-12-21",
         "titulo_fuente": "Acción de Ecopetrol cayó más de 33 % desde su máximo de septiembre: qué está pasando con su precio en Wall Street",
         "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Smurfit Westrock pretende comprar dos firmas de embalaje del conglomerado austral CMPC",
-        "url": "https://www.portafolio.co/negocios/industrias/smurfit-westrock-busca-adquirir-dos-empresas-de-empaques-del-grupo-chileno-cmpc-508757",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Smurfit Westrock busca adquirir dos empresas de empaques del grupo chileno CMPC",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Issa Vásquez pasó de estar al borde de la quiebra a comercializar un millón de unidades con Natif",
-        "url": "https://www.portafolio.co/negocios/empresas/de-casi-quebrar-a-vender-mas-de-un-millon-de-unidades-el-salto-empresarial-de-issa-vasquez-con-su-marca-natif-508753",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "De casi quebrar a vender más de un millón de unidades: el salto empresarial de Issa Vásquez con su marca Natif",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Mapfre prevé alza de dos dígitos en Colombia para 2027 a pesar del golpe financiero del sismo de agosto",
-        "url": "https://www.portafolio.co/negocios/empresas/mapfre-espera-crecer-a-dos-digitos-en-colombia-en-2027-pese-al-impacto-financiero-que-dejo-el-terremoto-de-agosto-508747",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Mapfre espera crecer a dos dígitos en Colombia en 2027 pese al impacto financiero que dejó el terremoto de agosto",
-        "capturado": "2026-12-21T13:06:13-05:00"
       }
     ]
   }
