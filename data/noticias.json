@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-26T02:44:47-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-26T09:41:32-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "El costo de vida en 2027 subiría entre 0,65 y 0,70 puntos por los tributos de la Ley de Rescate",
+        "url": "https://www.portafolio.co/economia/impuestos/los-nuevos-impuestos-de-la-ley-de-rescate-podrian-elevar-la-inflacion-de-2027-entre-0-65-y-0-70-puntos-porcentuales-509027",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "Los nuevos impuestos de la Ley de Rescate podrían elevar la inflación de 2027 entre 0,65 y 0,70 puntos porcentuales",
+        "capturado": "2026-12-26T09:41:32-05:00"
+      },
       {
         "titulo": "Abelardo de la Espriella dispondrá de seis meses para reestructurar el Estado y estas son sus modificaciones",
         "url": "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-tendra-seis-meses-para-reorganizar-el-estado-estos-son-los-cambios-que-podra-realizar-509025",
@@ -593,16 +603,6 @@
         "publicacion": "2026-12-22",
         "titulo_fuente": "Riesgo país de Colombia bajó 16 puntos básicos en la semana en que el Congreso aprobó la Ley de Rescate",
         "capturado": "2026-12-22T20:10:25-05:00"
-      },
-      {
-        "titulo": "Impuesto predial en 2027: monto a cancelar tras las modificaciones avaladas en la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria/impuesto-predial-2027-cuanto-se-pagara-tras-los-cambios-aprobados-en-la-ley-de-rescate-508837",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Reforma tributaria",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Impuesto predial 2027: ¿cuánto se pagará tras los cambios aprobados en la Ley de Rescate?",
-        "capturado": "2026-12-22T15:57:45-05:00"
       }
     ],
     "Negocios": [
