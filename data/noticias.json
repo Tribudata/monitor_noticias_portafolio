@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-27T11:28:15-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-27T15:55:02-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Eliminar el Ministerio de Igualdad recortaría $89.000 millones anuales en nómina y arriendos",
+        "url": "https://www.portafolio.co/economia/gobierno/desmonte-del-ministerio-de-igualdad-dejaria-ahorros-cercanos-a-89-000-millones-al-ano-en-personal-y-arrendamientos-509081",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Desmonte del Ministerio de Igualdad dejaría ahorros cercanos a $89.000 millones al año en personal y arrendamientos",
+        "capturado": "2026-12-27T15:55:02-05:00"
+      },
+      {
+        "titulo": "La oferta global de cocaína se multiplicó por cuatro en diez años y Colombia sigue al mando",
+        "url": "https://www.portafolio.co/economia/regiones/la-produccion-mundial-de-cocaina-se-cuadruplico-en-una-decada-colombia-sigue-en-el-centro-del-mercado-509079",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "La producción mundial de cocaína se cuadruplicó en una década: Colombia sigue en el centro del mercado",
+        "capturado": "2026-12-27T15:55:02-05:00"
+      },
+      {
+        "titulo": "Ejecutivo pacta alianza con el sector privado para emplear a exempleados del Estado",
+        "url": "https://www.portafolio.co/economia/gobierno/gobierno-anuncia-alianza-con-empresas-privadas-para-facilitar-la-vinculacion-laboral-de-quienes-salgan-del-estado-509076",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Gobierno anuncia alianza con empresas privadas para facilitar la vinculación laboral de quienes salgan del Estado",
+        "capturado": "2026-12-27T15:55:02-05:00"
+      },
+      {
+        "titulo": "Ministerio Público vigila obras en Providencia a seis años del paso del huracán Iota",
+        "url": "https://www.portafolio.co/economia/gobierno/procuraduria-pone-la-lupa-sobre-la-reconstruccion-de-providencia-seis-anos-despues-del-paso-del-huracan-iota-509074",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Procuraduría pone la lupa sobre la reconstrucción de Providencia seis años después del paso del huracán Iota",
+        "capturado": "2026-12-27T15:55:02-05:00"
+      },
+      {
+        "titulo": "Alerta por humo en el aeropuerto El Dorado de Bogotá afecta operaciones aéreas",
+        "url": "https://www.portafolio.co/economia/regiones/emergencia-por-humo-en-el-aeropuerto-el-dorado-de-bogota-esto-se-sabe-del-incidente-y-del-estado-de-los-vuelos-509073",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Emergencia por humo en el aeropuerto El Dorado de Bogotá: esto se sabe del incidente y del estado de los vuelos",
+        "capturado": "2026-12-27T15:55:02-05:00"
+      },
+      {
+        "titulo": "Dian enciende protocolos informáticos tras hallar alerta en su portal de Origen",
+        "url": "https://www.portafolio.co/economia/gobierno/dian-activa-protocolos-de-ciberseguridad-tras-detectar-una-alerta-en-su-portal-de-certificados-de-origen-509071",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Dian activa protocolos de ciberseguridad tras detectar una alerta en su portal de Certificados de Origen",
+        "capturado": "2026-12-27T15:55:02-05:00"
+      },
+      {
+        "titulo": "Gobierno duda sobre la alistamiento del gremio lechero frente al TLC con EE. UU. por fin de cupos",
+        "url": "https://www.portafolio.co/economia/agro/eliminacion-de-contingentes-de-leche-gobierno-cuestiona-preparacion-del-sector-ganadero-ante-el-tlc-con-ee-uu-509067",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Eliminación de contingentes de leche: Gobierno cuestiona preparación del sector ganadero ante el TLC con EE. UU.",
+        "capturado": "2026-12-27T15:55:02-05:00"
+      },
       {
         "titulo": "Amenaza de apagón en Colombia tras caer los aportes hídricos al 38 % de la media histórica",
         "url": "https://www.portafolio.co/economia/regiones/colombia-en-riesgo-de-racionamiento-electrico-aportes-hidricos-caen-al-38-del-promedio-historico-509061",
@@ -533,79 +603,19 @@
         "publicacion": "2026-12-23",
         "titulo_fuente": "Dian habilita turnos para solicitar devolución del IVA de vehículos eléctricos e híbridos: estos son los plazos",
         "capturado": "2026-12-23T20:40:26-05:00"
-      },
-      {
-        "titulo": "Disponen clausura temporal de Clínica Juan N. Corpas en Bogotá y reubicación de 56 enfermos",
-        "url": "https://www.portafolio.co/economia/regiones/ordenan-el-cierre-temporal-de-la-clinica-juan-n-corpas-en-bogota-y-el-trasladan-a-56-pacientes-508922",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Ordenan el cierre temporal de la Clínica Juan N. Corpas en Bogotá y el trasladan a 56 pacientes",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "IPS enfrentan difícil situación por mayores parafiscales, deudas pendientes y exigencia asistencial",
-        "url": "https://www.portafolio.co/economia/gobierno/ips-quedan-entre-la-espada-y-la-pared-mas-parafiscales-cuentas-sin-pagar-y-presion-sobre-los-servicios-de-salud-508920",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "IPS quedan entre la espada y la pared: más parafiscales, cuentas sin pagar y presión sobre los servicios de salud",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Congreso redujo impacto fiscal de la reforma: recorte de 2028 pasó de $82,7 a $43,4 billones",
-        "url": "https://www.portafolio.co/economia/congreso-recorto-el-alcance-fiscal-de-la-reforma-el-ajuste-de-2028-bajo-de-82-7-a-43-4-billones-en-la-ley-508918",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Congreso recortó el alcance fiscal de la reforma: el ajuste de 2028 bajó de $82,7 a $43,4 billones en la ley",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Analistas detallan por qué menores podrían dar menos valor a los obsequios si son excesivos",
-        "url": "https://www.portafolio.co/economia/demasiados-regalos-en-navidad-expertos-explican-por-que-los-ninos-podrian-valorarlos-cada-vez-menos-508916",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "¿Demasiados regalos en Navidad? Expertos explican por qué los niños podrían valorarlos cada vez menos",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Siete citas económicas definirán a Colombia en 2027: precios, intereses y empleo vigilados",
-        "url": "https://www.portafolio.co/economia/gobierno/los-7-eventos-economicos-que-marcaran-a-colombia-en-2027-inflacion-tasas-y-empleo-bajo-presion-508912",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Los 7 eventos económicos que marcarán a Colombia en 2027: inflación, tasas y empleo bajo presión",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Estudio advierte que Colombia precisaría modificar su método de expansión ante menor empleo",
-        "url": "https://www.portafolio.co/economia/gobierno/colombia-tendria-que-cambiar-su-formula-de-crecimiento-economico-ante-la-desaceleracion-laboral-advierte-estudio-508911",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Colombia tendría que cambiar su fórmula de crecimiento económico ante la desaceleración laboral, advierte estudio",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Alza en la cena de Navidad: papa, frutas y huevos figuran entre los productos más costosos",
-        "url": "https://www.portafolio.co/economia/agro/la-mesa-navidena-llega-con-aumentos-papa-frutas-y-huevos-entre-los-alimentos-que-mas-se-encarecieron-508908",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "La mesa navideña llega con aumentos: papa, frutas y huevos entre los alimentos que más se encarecieron",
-        "capturado": "2026-12-23T16:04:49-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "La Andi avala la propuesta de De La Espriella para recortar 40% el gasto burocrático y brinda asesoría",
+        "url": "https://www.portafolio.co/negocios/empresas/andi-respalda-el-plan-de-de-la-espriella-para-reducir-en-40-el-costo-de-la-burocracia-y-ofrece-apoyo-tecnico-509085",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Andi respalda el plan de De La Espriella para reducir en 40% el costo de la burocracia y ofrece apoyo técnico",
+        "capturado": "2026-12-27T15:55:02-05:00"
+      },
       {
         "titulo": "Bogotá restringirá las construcciones que superen 12 pisos bajo una nueva normativa",
         "url": "https://www.portafolio.co/negocios/bogota-pondra-limites-a-los-edificios-de-mas-de-12-pisos-asi-funcionara-la-nueva-medida-509068",
@@ -1194,16 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-12-21",
         "titulo_fuente": "Colombia amplía su TLC con El Salvador: 16 productos entrarán a ese país sin arancel y otros tendrán descuentos",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Assist Card subió en Colombia en 2026: Norteamérica encabezó los auxilios y el Mundial abarcó el 87 por ciento",
-        "url": "https://www.portafolio.co/negocios/empresas/assist-card-crecio-en-colombia-en-2026-ee-uu-lidero-las-atenciones-y-el-mundial-concentro-el-87-de-ellas-508773",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Assist Card creció en Colombia en 2026: EE. UU. lideró las atenciones y el Mundial concentró el 87 % de ellas",
         "capturado": "2026-12-21T19:56:16-05:00"
       }
     ]
