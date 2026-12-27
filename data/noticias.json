@@ -1,9 +1,39 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-27T04:13:02-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-27T11:28:15-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Amenaza de apagón en Colombia tras caer los aportes hídricos al 38 % de la media histórica",
+        "url": "https://www.portafolio.co/economia/regiones/colombia-en-riesgo-de-racionamiento-electrico-aportes-hidricos-caen-al-38-del-promedio-historico-509061",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "¿Colombia en riesgo de racionamiento eléctrico? Aportes hídricos caen al 38 % del promedio histórico",
+        "capturado": "2026-12-27T11:28:15-05:00"
+      },
+      {
+        "titulo": "Ley de Rescate obtendría a lo sumo la mitad de los fondos esperados, alerta José Antonio Ocampo",
+        "url": "https://www.portafolio.co/economia/finanzas/ley-de-rescate-jose-antonio-ocampo-advierte-que-recaudaria-como-maximo-la-mitad-de-lo-previsto-inicialmente-509060",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Ley de Rescate: José Antonio Ocampo advierte que recaudaría como máximo la mitad de lo previsto inicialmente",
+        "capturado": "2026-12-27T11:28:15-05:00"
+      },
+      {
+        "titulo": "Estudio explica los múltiples desafíos que afrontará la economía colombiana durante el año 2027",
+        "url": "https://www.portafolio.co/economia/crecimiento/analisis-por-que-el-2027-sera-un-ano-lleno-de-retos-para-la-economia-colombiana-509058",
+        "resumen": "",
+        "autor": "Ricardo avila",
+        "subseccion": "Crecimiento",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Análisis: por qué el 2027 será un año lleno de retos para la economía colombiana",
+        "capturado": "2026-12-27T11:28:15-05:00"
+      },
       {
         "titulo": "Vicepresidencia reporta recortes por cerca de $7.700 millones al auditar gastos de personal y contratos",
         "url": "https://www.portafolio.co/economia/gobierno/vicepresidencia-anuncia-ahorros-cercanos-a-7-700-millones-tras-revisar-su-contratacion-y-sus-gastos-de-personal-509057",
@@ -573,39 +603,29 @@
         "publicacion": "2026-12-23",
         "titulo_fuente": "La mesa navideña llega con aumentos: papa, frutas y huevos entre los alimentos que más se encarecieron",
         "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "OCAD Paz dio luz verde a 103 de 124 iniciativas por 702.598 millones de pesos en regalías",
-        "url": "https://www.portafolio.co/economia/ocad-paz-aprobo-103-de-los-124-proyectos-evaluados-por-un-monto-total-de-702-598-millones-en-regalias-508906",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "OCAD Paz aprobó 103 de los 124 proyectos evaluados, por un monto total de $702.598 millones en regalías",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Prosperidad Social y Findeter intensifican vigilancia en 102 obras para salvaguardar los recursos",
-        "url": "https://www.portafolio.co/economia/findeter-y-prosperidad-social-refuerzan-controles-sobre-102-proyectos-para-proteger-la-inversion-publica-508903",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Findeter y Prosperidad Social refuerzan controles sobre 102 proyectos para proteger la inversión pública",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Hueco fiscal del Fepc tocaría 13,1 billones en 2026 y continuaría afectando las finanzas nacionales",
-        "url": "https://www.portafolio.co/economia/deficit-del-fepc-llegaria-a-13-1-billones-en-2026-y-seguiria-presionando-las-cuentas-fiscales-del-pais-508900",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Déficit del Fepc llegaría a $13,1 billones en 2026 y seguiría presionando las cuentas fiscales del país",
-        "capturado": "2026-12-23T16:04:49-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Bogotá restringirá las construcciones que superen 12 pisos bajo una nueva normativa",
+        "url": "https://www.portafolio.co/negocios/bogota-pondra-limites-a-los-edificios-de-mas-de-12-pisos-asi-funcionara-la-nueva-medida-509068",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Bogotá pondrá límites a los edificios de más de 12 pisos: así funcionará la nueva medida",
+        "capturado": "2026-12-27T11:28:15-05:00"
+      },
+      {
+        "titulo": "BHV, emblemático comercio parisino, cerrará luego de 170 años al no hallar comprador",
+        "url": "https://www.portafolio.co/negocios/empresas/bhv-historico-almacen-de-paris-cerrara-tras-170-anos-por-falta-de-comprador-509066",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "BHV, histórico almacén de París, cerrará tras 170 años por falta de comprador",
+        "capturado": "2026-12-27T11:28:15-05:00"
+      },
       {
         "titulo": "Hoteles de Santa Marta continúan con baja demanda a tres meses del paro armado y sin repunte turístico",
         "url": "https://www.portafolio.co/negocios/comercio/santa-marta-no-recupera-el-turismo-tras-el-paro-armado-hoteles-siguen-perdiendo-demanda-tres-meses-despues-509049",
@@ -1184,26 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-21",
         "titulo_fuente": "Assist Card creció en Colombia en 2026: EE. UU. lideró las atenciones y el Mundial concentró el 87 % de ellas",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "La Riviera recuperará transacciones monetarias tras salir del listado Ofac, apodado Lista Clinton",
-        "url": "https://www.portafolio.co/negocios/empresas/la-riviera-podra-recuperar-operaciones-financieras-e-importaciones-tras-decision-de-la-ofac-508768",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "La Riviera podrá recuperar operaciones financieras tras su salida de la lista Ofac, más conocida como Lista Clinton",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Título de Ecopetrol bajó más de 33 % desde su pico de septiembre: qué ocurre con su valor en Wall Street",
-        "url": "https://www.portafolio.co/negocios/empresas/accion-de-ecopetrol-cayo-mas-de-33-desde-su-maximo-de-septiembre-que-esta-pasando-con-su-precio-en-wall-street-508761",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Acción de Ecopetrol cayó más de 33 % desde su máximo de septiembre: qué está pasando con su precio en Wall Street",
         "capturado": "2026-12-21T19:56:16-05:00"
       }
     ]
