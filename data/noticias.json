@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-27T15:55:02-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-27T19:36:08-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Estos corresponden a los servidores del Estado con salarios superiores al del presidente Abelardo de la Espriella",
+        "url": "https://www.portafolio.co/economia/gobierno/estos-son-los-funcionarios-publicos-que-ganan-mas-que-el-presidente-abelardo-de-la-espriella-509087",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Estos son los funcionarios públicos que ganan más que el presidente Abelardo de la Espriella",
+        "capturado": "2026-12-27T19:36:08-05:00"
+      },
       {
         "titulo": "Eliminar el Ministerio de Igualdad recortaría $89.000 millones anuales en nómina y arriendos",
         "url": "https://www.portafolio.co/economia/gobierno/desmonte-del-ministerio-de-igualdad-dejaria-ahorros-cercanos-a-89-000-millones-al-ano-en-personal-y-arrendamientos-509081",
@@ -593,19 +603,19 @@
         "publicacion": "2026-12-23",
         "titulo_fuente": "Ecopetrol frena recorte de más de 2.000 trabajadores tras presión de la USO: el plan comenzaba con 497 vigilantes",
         "capturado": "2026-12-23T20:40:26-05:00"
-      },
-      {
-        "titulo": "Dian abre espacios para pedir devolución del IVA en autos híbridos y eléctricos con plazos establecidos",
-        "url": "https://www.portafolio.co/economia/impuestos/dian-habilita-turnos-para-solicitar-devolucion-del-iva-de-vehiculos-electricos-e-hibridos-estos-son-los-plazos-508928",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Dian habilita turnos para solicitar devolución del IVA de vehículos eléctricos e híbridos: estos son los plazos",
-        "capturado": "2026-12-23T20:40:26-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "El valor de la educación superior subió 8,53% en 2026: estos rubros impulsaron el alza",
+        "url": "https://www.portafolio.co/negocios/empresas/los-costos-de-la-educacion-superior-aumentaron-8-53-en-2026-estos-fueron-los-rubros-que-mas-presionaron-509088",
+        "resumen": "",
+        "autor": "Diana k. rodriguez t.",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-27",
+        "titulo_fuente": "Los costos de la educación superior aumentaron 8,53% en 2026: estos fueron los rubros que más presionaron",
+        "capturado": "2026-12-27T19:36:08-05:00"
+      },
       {
         "titulo": "La Andi avala la propuesta de De La Espriella para recortar 40% el gasto burocrático y brinda asesoría",
         "url": "https://www.portafolio.co/negocios/empresas/andi-respalda-el-plan-de-de-la-espriella-para-reducir-en-40-el-costo-de-la-burocracia-y-ofrece-apoyo-tecnico-509085",
@@ -1194,16 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-12-21",
         "titulo_fuente": "Agricultores y manufactureros estadounidenses celebran el acuerdo arancelario de Estados Unidos con Colombia",
-        "capturado": "2026-12-21T19:56:16-05:00"
-      },
-      {
-        "titulo": "Colombia agranda su tratado con El Salvador: dieciséis bienes ingresarán libres de tributo y habrá rebajas",
-        "url": "https://www.portafolio.co/negocios/comercio/colombia-amplia-su-tlc-con-el-salvador-16-productos-entraran-a-ese-pais-sin-arancel-y-otros-tendran-descuentos-508777",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-21",
-        "titulo_fuente": "Colombia amplía su TLC con El Salvador: 16 productos entrarán a ese país sin arancel y otros tendrán descuentos",
         "capturado": "2026-12-21T19:56:16-05:00"
       }
     ]
