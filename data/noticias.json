@@ -1,9 +1,139 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-29T12:43:36-05:00",
-  "nuevos_en_esta_corrida": 20,
+  "actualizado": "2026-12-29T18:07:24-05:00",
+  "nuevos_en_esta_corrida": 18,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "De La Espriella sugiere estrategia de compra agraria al pasar de administración obstaculizada a fluida",
+        "url": "https://www.portafolio.co/economia/gobierno/pasamos-del-gobierno-de-la-traba-al-gobierno-del-destrabe-de-la-espriella-pide-plan-de-importacion-agricola-509246",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "'Pasamos del Gobierno de la traba al Gobierno del destrabe': De La Espriella pide plan de importación agrícola",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "El Ejecutivo bajó 17 billones al presupuesto de 2026 y asignó dineros para atender la emergencia de energía",
+        "url": "https://www.portafolio.co/economia/gobierno-recorto-17-billones-del-presupuesto-en-2026-pero-tuvo-que-destinar-recursos-a-la-crisis-energetica-509245",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Gobierno recortó $17 billones del presupuesto en 2026, pero tuvo que destinar recursos a la crisis energética",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "Pese al alza del 6,3 % en la UVT, el tope para exentos de renta baja 21 % por la Ley de Rescate",
+        "url": "https://www.portafolio.co/economia/impuestos/aunque-la-uvt-aumenta-6-3-el-limite-de-ingresos-para-no-declarar-renta-cae-mas-de-21-por-la-ley-de-rescate-509240",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Aunque la UVT aumenta 6,3 %, el límite de ingresos para no declarar renta cae más de 21 % por la Ley de Rescate",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "Jornada laboral semanal de cuatro días en Colombia: disposición de los empleados para negociar",
+        "url": "https://www.portafolio.co/economia/semana-laboral-de-cuatro-dias-en-colombia-que-estarian-dispuestos-a-negociar-los-trabajadores-509242",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Semana laboral de cuatro días en Colombia: qué estarían dispuestos a negociar los trabajadores",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "IPC en Colombia llegaría a 7,5% para 2027: factores que impulsarían las cotizaciones",
+        "url": "https://www.portafolio.co/economia/finanzas/inflacion-en-colombia-podria-alcanzar-el-7-5-en-2027-que-presionaria-los-precios-509238",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Inflación en Colombia podría alcanzar el 7,5% en 2027: ¿qué presionaría los precios?",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "UVT 2027 en Colombia: definición, utilidad y montos y tasas modificados por la variación",
+        "url": "https://www.portafolio.co/economia/uvt-2027-en-colombia-que-es-para-que-sirve-y-cuales-son-los-indicadores-y-tarifas-que-cambiaran-con-el-ajuste-509237",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "UVT 2027 en Colombia: qué es, para qué sirve y cuáles son los indicadores y tarifas que cambiarán con el ajuste",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "Crean plan para que la avicultura halle nuevos mercados y reduzca trámites",
+        "url": "https://www.portafolio.co/economia/regiones/trazan-hoja-de-ruta-para-que-el-sector-avicola-busque-mas-mercados-y-se-simplifiquen-tramites-509236",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Trazan hoja de ruta para que el sector avícola busque más mercados y se simplifiquen trámites",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "Nuevos topes en UVT de $55.673 modifican ingresos, patrimonio y giros en el país",
+        "url": "https://www.portafolio.co/economia/con-la-nueva-uvt-de-55-673-se-actualizan-los-valores-que-definen-quien-debe-declarar-renta-en-colombia-509232",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Ingresos, patrimonio y movimientos bancarios: los valores que cambian con la nueva UVT de $55.673 en Colombia",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "David Vélez encabeza el listado de los diez líderes en inteligencia artificial del país en 2026",
+        "url": "https://www.portafolio.co/economia/david-velez-lidera-el-ranking-de-los-diez-principales-referentes-de-inteligencia-artificial-en-colombia-en-509229",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "David Vélez lidera el ranking de los diez principales referentes de inteligencia artificial en Colombia en 2026",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "Invías recortó su presupuesto en $1,51 billones y dio el 8,8% del ajuste fiscal nacional en 2026",
+        "url": "https://www.portafolio.co/economia/gobierno/invias-redujo-su-presupuesto-en-1-51-billones-y-aporto-el-8-8-del-ajuste-presupuestal-de-la-nacion-durante-509227",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Invías redujo su presupuesto en $1,51 billones y aportó el 8,8% del ajuste presupuestal de la Nación durante 2026",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "La divisa estadounidense subió $13 este martes en el territorio nacional",
+        "url": "https://www.portafolio.co/economia/finanzas/dolar-registro-un-incremento-de-13-en-la-jornada-de-este-martes-en-colombia-509225",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Dólar registró un incremento de $13 en la jornada de este martes en Colombia",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "Ganaderos pactan cinco acciones con el gobierno De La Espriella frente al libre comercio",
+        "url": "https://www.portafolio.co/economia/ganaderos-colombianos-acuerdan-cinco-medidas-con-el-gobierno-para-enfrentar-la-apertura-comercial-509223",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Ganaderos colombianos acuerdan cinco medidas con el Gobierno De La Espriella para enfrentar la apertura comercial",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "Nuevos peligros en el empleo de Colombia por automatización y tecnología que inquietan a las firmas",
+        "url": "https://www.portafolio.co/economia/tecnologia-y-automatizacion-en-colombia-los-nuevos-riesgos-laborales-que-preocupan-a-las-empresas-509222",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Tecnología y automatización en Colombia: los nuevos riesgos laborales que preocupan a las empresas",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
       {
         "titulo": "Plazo y método de cálculo para el pago de los intereses a las cesantías en el año 2027",
         "url": "https://www.portafolio.co/economia/intereses-de-cesantias-2027-esta-seria-la-fecha-de-pago-y-asi-puede-calcular-cuanto-recibira-509220",
@@ -473,139 +603,59 @@
         "publicacion": "2026-12-27",
         "titulo_fuente": "Estos son los funcionarios públicos que ganan más que el presidente Abelardo de la Espriella",
         "capturado": "2026-12-27T19:36:08-05:00"
-      },
-      {
-        "titulo": "Eliminar el Ministerio de Igualdad recortaría $89.000 millones anuales en nómina y arriendos",
-        "url": "https://www.portafolio.co/economia/gobierno/desmonte-del-ministerio-de-igualdad-dejaria-ahorros-cercanos-a-89-000-millones-al-ano-en-personal-y-arrendamientos-509081",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "Desmonte del Ministerio de Igualdad dejaría ahorros cercanos a $89.000 millones al año en personal y arrendamientos",
-        "capturado": "2026-12-27T15:55:02-05:00"
-      },
-      {
-        "titulo": "La oferta global de cocaína se multiplicó por cuatro en diez años y Colombia sigue al mando",
-        "url": "https://www.portafolio.co/economia/regiones/la-produccion-mundial-de-cocaina-se-cuadruplico-en-una-decada-colombia-sigue-en-el-centro-del-mercado-509079",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "La producción mundial de cocaína se cuadruplicó en una década: Colombia sigue en el centro del mercado",
-        "capturado": "2026-12-27T15:55:02-05:00"
-      },
-      {
-        "titulo": "Ejecutivo pacta alianza con el sector privado para emplear a exempleados del Estado",
-        "url": "https://www.portafolio.co/economia/gobierno/gobierno-anuncia-alianza-con-empresas-privadas-para-facilitar-la-vinculacion-laboral-de-quienes-salgan-del-estado-509076",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "Gobierno anuncia alianza con empresas privadas para facilitar la vinculación laboral de quienes salgan del Estado",
-        "capturado": "2026-12-27T15:55:02-05:00"
-      },
-      {
-        "titulo": "Ministerio Público vigila obras en Providencia a seis años del paso del huracán Iota",
-        "url": "https://www.portafolio.co/economia/gobierno/procuraduria-pone-la-lupa-sobre-la-reconstruccion-de-providencia-seis-anos-despues-del-paso-del-huracan-iota-509074",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "Procuraduría pone la lupa sobre la reconstrucción de Providencia seis años después del paso del huracán Iota",
-        "capturado": "2026-12-27T15:55:02-05:00"
-      },
-      {
-        "titulo": "Alerta por humo en el aeropuerto El Dorado de Bogotá afecta operaciones aéreas",
-        "url": "https://www.portafolio.co/economia/regiones/emergencia-por-humo-en-el-aeropuerto-el-dorado-de-bogota-esto-se-sabe-del-incidente-y-del-estado-de-los-vuelos-509073",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "Emergencia por humo en el aeropuerto El Dorado de Bogotá: esto se sabe del incidente y del estado de los vuelos",
-        "capturado": "2026-12-27T15:55:02-05:00"
-      },
-      {
-        "titulo": "Dian enciende protocolos informáticos tras hallar alerta en su portal de Origen",
-        "url": "https://www.portafolio.co/economia/gobierno/dian-activa-protocolos-de-ciberseguridad-tras-detectar-una-alerta-en-su-portal-de-certificados-de-origen-509071",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "Dian activa protocolos de ciberseguridad tras detectar una alerta en su portal de Certificados de Origen",
-        "capturado": "2026-12-27T15:55:02-05:00"
-      },
-      {
-        "titulo": "Gobierno duda sobre la alistamiento del gremio lechero frente al TLC con EE. UU. por fin de cupos",
-        "url": "https://www.portafolio.co/economia/agro/eliminacion-de-contingentes-de-leche-gobierno-cuestiona-preparacion-del-sector-ganadero-ante-el-tlc-con-ee-uu-509067",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Agro",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "Eliminación de contingentes de leche: Gobierno cuestiona preparación del sector ganadero ante el TLC con EE. UU.",
-        "capturado": "2026-12-27T15:55:02-05:00"
-      },
-      {
-        "titulo": "Amenaza de apagón en Colombia tras caer los aportes hídricos al 38 % de la media histórica",
-        "url": "https://www.portafolio.co/economia/regiones/colombia-en-riesgo-de-racionamiento-electrico-aportes-hidricos-caen-al-38-del-promedio-historico-509061",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "¿Colombia en riesgo de racionamiento eléctrico? Aportes hídricos caen al 38 % del promedio histórico",
-        "capturado": "2026-12-27T11:28:15-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate obtendría a lo sumo la mitad de los fondos esperados, alerta José Antonio Ocampo",
-        "url": "https://www.portafolio.co/economia/finanzas/ley-de-rescate-jose-antonio-ocampo-advierte-que-recaudaria-como-maximo-la-mitad-de-lo-previsto-inicialmente-509060",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "Ley de Rescate: José Antonio Ocampo advierte que recaudaría como máximo la mitad de lo previsto inicialmente",
-        "capturado": "2026-12-27T11:28:15-05:00"
-      },
-      {
-        "titulo": "Estudio explica los múltiples desafíos que afrontará la economía colombiana durante el año 2027",
-        "url": "https://www.portafolio.co/economia/crecimiento/analisis-por-que-el-2027-sera-un-ano-lleno-de-retos-para-la-economia-colombiana-509058",
-        "resumen": "",
-        "autor": "Ricardo avila",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "Análisis: por qué el 2027 será un año lleno de retos para la economía colombiana",
-        "capturado": "2026-12-27T11:28:15-05:00"
-      },
-      {
-        "titulo": "Vicepresidencia reporta recortes por cerca de $7.700 millones al auditar gastos de personal y contratos",
-        "url": "https://www.portafolio.co/economia/gobierno/vicepresidencia-anuncia-ahorros-cercanos-a-7-700-millones-tras-revisar-su-contratacion-y-sus-gastos-de-personal-509057",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "Vicepresidencia anuncia ahorros cercanos a $7.700 millones tras revisar su contratación y sus gastos de personal",
-        "capturado": "2026-12-26T17:56:02-05:00"
-      },
-      {
-        "titulo": "Administración De La Espriella prevé recortar el aparato estatal en un 40 % con las reformas previstas",
-        "url": "https://www.portafolio.co/economia/gobierno/gobierno-de-la-espriella-busca-reducir-el-estado-en-un-40-estos-son-los-cambios-que-prepara-509056",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "Gobierno De La Espriella busca reducir el Estado en un 40 %: estos son los cambios que prepara",
-        "capturado": "2026-12-26T17:56:02-05:00"
-      },
-      {
-        "titulo": "TransMilenio habilita la estación Teusaquillo y modifica los accesos para pasajeros en la Avenida 39",
-        "url": "https://www.portafolio.co/economia/regiones/transmilenio-pone-en-operacion-la-estacion-teusaquillo-y-cambia-los-puntos-de-abordaje-de-usuarios-de-la-avenida-509055",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "TransMilenio pone en operación la estación Teusaquillo y cambia los puntos de abordaje de usuarios de la Avenida 39",
-        "capturado": "2026-12-26T17:56:02-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "La SIC le ordena a Booking.com auditar más de 12.500 anuncios de hospedajes turísticos en Colombia",
+        "url": "https://www.portafolio.co/negocios/empresas/booking-com-debera-revisar-mas-de-12-500-anuncios-de-alojamientos-turisticos-en-colombia-por-orden-de-la-sic-509244",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Booking.com deberá revisar más de 12.500 anuncios de alojamientos turísticos en Colombia por orden de la SIC",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "Diez compañías agrupan el 40 % de las ventas externas colombianas y revelaron alzas significativas",
+        "url": "https://www.portafolio.co/negocios/comercio/10-empresas-concentran-el-40-de-las-exportaciones-de-colombia-estas-registraron-los-mayores-saltos-509228",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "10 empresas concentran el 40 % de las exportaciones de Colombia: estas registraron los mayores saltos",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "JetSMART y Addi habilitan el pago de pasajes en 3 cuotas sin interés modificando el gasto viajero",
+        "url": "https://www.portafolio.co/negocios/empresas/jetsmart-y-addi-permiten-pagar-vuelos-en-3-cuotas-sin-interes-asi-cambia-el-presupuesto-de-viaje-509234",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "JetSMART y Addi permiten pagar vuelos en 3 cuotas sin interés: así cambia el presupuesto de viaje",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "Nequi avisa sobre tres esquemas de estafa virtual en diciembre y pide precaución con los fondos",
+        "url": "https://www.portafolio.co/negocios/empresas/ojo-con-su-plata-nequi-advierte-sobre-tres-modalidades-de-fraude-digital-en-diciembre-509233",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "¡Ojo con su plata! Nequi advierte sobre tres modalidades de fraude digital en diciembre",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
+      {
+        "titulo": "Decretan la disolución de constructora tunja por hallar bienes no respaldados sobre $22.551 millones",
+        "url": "https://www.portafolio.co/negocios/industrias/ordenan-liquidar-constructora-en-tunja-tras-detectar-activos-sin-soportes-por-mas-de-22-551-millones-509221",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Ordenan liquidar constructora en Tunja tras detectar activos sin soportes por más de $22.551 millones",
+        "capturado": "2026-12-29T18:07:24-05:00"
+      },
       {
         "titulo": "Salud en Colombia ha recibido más de $318.000 millones por transferencias de Baloto y MiLoto",
         "url": "https://www.portafolio.co/negocios/comercio/baloto-y-miloto-suman-mas-de-318-000-millones-en-transferencias-al-sistema-de-salud-de-colombia-509216",
@@ -1155,56 +1205,6 @@
         "publicacion": "2026-12-23",
         "titulo_fuente": "Cinemark reabre sus salas en Cali y Pereira tras cuatro meses de cierre por el terremoto",
         "capturado": "2026-12-23T10:30:46-05:00"
-      },
-      {
-        "titulo": "Alianza de Hilton y Latam permite cambiar puntos por millas para adquirir tiquetes de vuelo",
-        "url": "https://www.portafolio.co/negocios/empresas/hilton-y-latam-se-unen-viajeros-podran-convertir-puntos-de-hoteles-en-millas-para-comprar-tiquetes-508876",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Hilton y Latam se unen: viajeros podrán convertir puntos de hoteles en millas para comprar tiquetes",
-        "capturado": "2026-12-23T10:30:46-05:00"
-      },
-      {
-        "titulo": "La Dian informa modificaciones para quienes planeen pedir un reembolso tributario",
-        "url": "https://www.portafolio.co/negocios/va-a-solicitar-una-devolucion-de-impuestos-dian-anuncia-cambios-que-debe-conocer-508871",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "¿Va a solicitar una devolución de impuestos? Dian anuncia cambios que debe conocer",
-        "capturado": "2026-12-23T10:30:46-05:00"
-      },
-      {
-        "titulo": "Fundación Andi reportó que corporaciones destinaron unos $223.000 millones para la reconstrucción del sismo",
-        "url": "https://www.portafolio.co/negocios/empresas/empresas-movilizaron-cerca-de-223-000-millones-para-reconstruir-tras-el-terremoto-las-cifras-de-la-fundacion-andi-508847",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Empresas movilizaron cerca de $223.000 millones para reconstruir tras el terremoto: las cifras de la Fundación Andi",
-        "capturado": "2026-12-22T20:10:25-05:00"
-      },
-      {
-        "titulo": "Natif y su fundadora Issa Vásquez superan un millón de artículos vendidos tras superar la quiebra",
-        "url": "https://www.portafolio.co/negocios/empresas/issa-vasquez-de-casi-quebrar-a-vender-mas-de-un-millon-de-unidades-con-natif-508848",
-        "resumen": "",
-        "autor": "Johana lorduy",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Issa Vásquez: de casi quebrar a vender más de un millón de unidades con Natif",
-        "capturado": "2026-12-22T20:10:25-05:00"
-      },
-      {
-        "titulo": "Detalles, artículos favorecidos y fecha de vigencia del tratado de libre comercio colombo-salvadoreño",
-        "url": "https://www.portafolio.co/negocios/comercio/tlc-entre-colombia-y-el-salvador-abc-de-los-cambios-productos-beneficiados-y-cuando-entraran-en-vigor-508845",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "TLC entre Colombia y El Salvador: ABC de los cambios, productos beneficiados y cuándo entrarán en vigor",
-        "capturado": "2026-12-22T20:10:25-05:00"
       }
     ]
   }
