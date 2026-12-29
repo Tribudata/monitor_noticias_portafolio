@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-29T04:52:14-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-29T12:43:36-05:00",
+  "nuevos_en_esta_corrida": 20,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Plazo y método de cálculo para el pago de los intereses a las cesantías en el año 2027",
+        "url": "https://www.portafolio.co/economia/intereses-de-cesantias-2027-esta-seria-la-fecha-de-pago-y-asi-puede-calcular-cuanto-recibira-509220",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Intereses de cesantías 2027: esta sería la fecha de pago y así puede calcular cuánto recibirá",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Plan de Choque en Salud entrega respuesta a cerca de 486000 ciudadanos sobre fármacos",
+        "url": "https://www.portafolio.co/economia/gobierno/casi-486-000-personas-recibieron-respuesta-por-medicamentos-pendientes-asi-avanza-el-plan-de-choque-en-salud-509219",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Casi 486.000 personas recibieron respuesta por medicamentos pendientes: así avanza el Plan de Choque en Salud",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Tres sectores de Soacha mejorarán su suministro hídrico favoreciendo a más de 6700 personas",
+        "url": "https://www.portafolio.co/economia/regiones/soacha-solucionara-problemas-de-agua-en-tres-barrios-mas-de-6-700-habitantes-se-beneficiaran-509215",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Soacha solucionará problemas de agua en tres barrios: más de 6.700 habitantes se beneficiarán",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "El cuatro de enero Colpensiones reiniciará sus canales de atención tras ajuste tecnológico",
+        "url": "https://www.portafolio.co/economia/colpensiones-retomara-la-atencion-presencial-telefonica-y-virtual-el-4-de-enero-tras-mantenimiento-tecnologico-509210",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Colpensiones retomará la atención presencial, telefónica y virtual el 4 de enero tras mantenimiento tecnológico",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "José Manuel Restrepo viaja a Estados Unidos para asistir al Escudo de las Américas por el país",
+        "url": "https://www.portafolio.co/economia/gobierno/jose-manuel-restrepo-viaja-a-e-e-u-u-para-representar-a-colombia-en-el-escudo-de-las-americas-509204",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "José Manuel Restrepo viaja a E.E. U.U para representar a Colombia en el Escudo de las Américas",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "SIC indaga a firma con menos de medio año que logró contratos por 2520 millones en sanatorio sanandresano",
+        "url": "https://www.portafolio.co/economia/regiones/empresa-con-menos-de-seis-meses-obtuvo-contratos-por-2-520-millones-en-hospital-de-san-andres-la-sic-ya-investiga-509203",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Empresa con menos de seis meses obtuvo contratos por $2.520 millones en hospital de San Andrés: la SIC ya investiga",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "El 73 % de los recursos de las CAR no sale del erario: ¿se evitarían esos $4,69 billones al suprimirlas?",
+        "url": "https://www.portafolio.co/economia/gobierno/el-73-de-la-plata-de-las-car-no-viene-del-presupuesto-nacional-se-ahorrarian-esos-4-69-billones-al-eliminarse-509198",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "El 73 % del dinero de las CAR no viene del presupuesto nacional: ¿se ahorrarían esos $4,69 billones al eliminarlas?",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Bienes a cargo de la SAE alcanzan un potencial de $289.407 millones, a la espera de trámites y saneamientos",
+        "url": "https://www.portafolio.co/economia/activos-administrados-por-la-sae-tienen-un-potencial-de-289-407-millones-sujeto-a-tramites-y-saneamientos-509201",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Activos administrados por la SAE tienen un potencial de $289.407 millones, sujeto a trámites y saneamientos",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Salario mínimo 2027: así será la remuneración por laborar domingos y festivos en el país",
+        "url": "https://www.portafolio.co/economia/salario-minimo-2027-asi-quedara-el-pago-por-trabajar-domingos-y-festivos-en-colombia-509197",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Salario mínimo 2027: así quedará el pago por trabajar domingos y festivos en Colombia",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "De qué manera la baja en el voltaje eléctrico en el país dañaría sus aparatos y el recibo",
+        "url": "https://www.portafolio.co/economia/bajara-el-voltaje-de-la-energia-en-colombia-asi-podria-afectar-sus-electrodomesticos-y-su-factura-509192",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Cómo la reducción del voltaje de la energía en Colombia podría afectar sus electrodomésticos y su factura",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Dueños de inmuebles en Bogotá dispondrán hasta julio de 2027 para cancelar la nueva sobretasa de luz",
+        "url": "https://www.portafolio.co/economia/propietarios-en-bogota-tendran-hasta-julio-de-2027-para-pagar-la-nueva-sobretasa-de-alumbrado-publico-509191",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Propietarios en Bogotá tendrán hasta julio de 2027 para pagar la nueva sobretasa de alumbrado público",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Tasa de cambio inició este martes con una leve tendencia hacia la baja",
+        "url": "https://www.portafolio.co/economia/finanzas/dolar-abrio-la-jornada-de-este-martes-con-una-ligera-tendencia-a-la-baja-509188",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Dólar abrió la jornada de este martes con una ligera tendencia a la baja",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Transporte, salud y servicios domiciliarios: los rubros que alzarían sus tarifas en 2027",
+        "url": "https://www.portafolio.co/economia/salud-transporte-y-servicios-del-hogar-los-gastos-que-podrian-subir-de-precio-en-509187",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Salud, transporte y servicios del hogar: los gastos que podrían subir de precio en 2027",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Tributos bogotanos: plazos esenciales y rebajas del cronograma fiscal distrital para 2027",
+        "url": "https://www.portafolio.co/economia/regiones/ya-quedo-listo-el-calendario-tributario-de-bogota-para-2027-conozca-las-fechas-para-pagar-los-diferentes-impuestos-509186",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Impuestos en Bogotá: descuentos y fechas clave del calendario tributario de la ciudad para el 2027",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "893.482 inmuebles tendrán nueva sobretasa de alumbrado en Bogotá en 2027: plazo máximo",
+        "url": "https://www.portafolio.co/economia/impuestos/893-482-predios-pagaran-nueva-sobretasa-de-alumbrado-publico-en-bogota-esta-es-la-fecha-limite-para-pagarla-509184",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Impuestos",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "893.482 predios pagarán nueva sobretasa de alumbrado público en Bogotá en 2027: esta es la fecha límite para pagar",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Más de 54 millones de pasajeros viajaron en Colombia en 2026: aumento del sector aéreo",
+        "url": "https://www.portafolio.co/economia/mas-de-54-millones-de-viajeros-volaron-en-colombia-durante-2026-asi-crecio-el-transporte-aereo-este-ano-509185",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Más de 54 millones de viajeros volaron en Colombia durante 2026: así creció el transporte aéreo este año",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
       {
         "titulo": "Supersubsidio toma el control de Comfenalco Santander por errores contables y fallas de control",
         "url": "https://www.portafolio.co/economia/gobierno/supersubsidio-interviene-a-comfenalco-santander-por-inconsistencias-contables-y-fallas-de-control-509173",
@@ -443,169 +603,49 @@
         "publicacion": "2026-12-26",
         "titulo_fuente": "TransMilenio pone en operación la estación Teusaquillo y cambia los puntos de abordaje de usuarios de la Avenida 39",
         "capturado": "2026-12-26T17:56:02-05:00"
-      },
-      {
-        "titulo": "Ejecutivo niega afirmación de Petro sobre incremento del 250 % en decesos infantiles por desnutrición en La Guajira",
-        "url": "https://www.portafolio.co/economia/gobierno/gobierno-desmiente-a-petro-por-aumento-del-250-en-muertes-de-ninos-por-desnutricion-en-la-guajira-509054",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "Gobierno desmiente a Petro por aumento del 250 % en muertes de niños por desnutrición en La Guajira",
-        "capturado": "2026-12-26T17:56:02-05:00"
-      },
-      {
-        "titulo": "MrBeast abre cerca de 90 ofertas de empleo con remuneraciones que podrían rebasar los US$200.000",
-        "url": "https://www.portafolio.co/economia/empleo/mrbeast-busca-empleados-para-sus-empresas-cerca-de-90-vacantes-y-salarios-que-pueden-superar-los-us-200-509052",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Empleo",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "MrBeast busca empleados para sus empresas: cerca de 90 vacantes y salarios que pueden superar los US$200.000",
-        "capturado": "2026-12-26T17:56:02-05:00"
-      },
-      {
-        "titulo": "Tigo adquiere tres préstamos por casi $470.000 millones para reestructurar sus pasivos",
-        "url": "https://www.portafolio.co/economia/tigo-firma-tres-creditos-por-cerca-de-470-000-millones-para-reorganizar-su-deuda-509051",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "Tigo firma tres créditos por cerca de $470.000 millones para reorganizar su deuda",
-        "capturado": "2026-12-26T14:16:59-05:00"
-      },
-      {
-        "titulo": "Feria de Cali 2026: prevén efecto financiero de $450.000 millones y arribo de 110.000 viajeros",
-        "url": "https://www.portafolio.co/economia/regiones/feria-de-cali-2026-esperan-impacto-economico-de-450-000-millones-y-la-llegada-de-110-000-turistas-509050",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "Feria de Cali 2026: esperan impacto económico de $450.000 millones y la llegada de 110.000 turistas",
-        "capturado": "2026-12-26T14:16:59-05:00"
-      },
-      {
-        "titulo": "Gobierno De la Espriella expone informe sobre hipopótamos de Pablo Escobar: rebasarían los 1.200",
-        "url": "https://www.portafolio.co/economia/regiones/gobierno-de-la-espriella-presenta-balance-de-hipopotamos-de-pablo-escobar-podrian-superar-los-1-200-ejemplares-509048",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "Gobierno De la Espriella presenta balance de hipopótamos de Pablo Escobar: podrían superar los 1.200 ejemplares",
-        "capturado": "2026-12-26T14:16:59-05:00"
-      },
-      {
-        "titulo": "De La Espriella y Trump dialogaron por vía telefónica acerca de la agenda comercial binacional",
-        "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-y-trump-sostuvieron-una-conversacion-telefonica-sobre-la-agenda-comercial-entre-colombia-y-ee-uu-509047",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "De La Espriella y Trump sostuvieron una conversación telefónica sobre la agenda comercial entre Colombia y EE. UU.",
-        "capturado": "2026-12-26T14:16:59-05:00"
-      },
-      {
-        "titulo": "Retorna el beneficio de IVA para transportadores: así modernizarán automotores y bajarán gastos",
-        "url": "https://www.portafolio.co/economia/impuestos/vuelve-la-exencion-del-iva-para-transportadores-asi-podran-renovar-sus-vehiculos-y-reducir-costos-de-operacion-509032",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "Vuelve la exención del IVA para transportadores: así podrán renovar sus vehículos y reducir costos de operación",
-        "capturado": "2026-12-26T14:16:59-05:00"
-      },
-      {
-        "titulo": "Diciembre y enero, ocasión para proteger la visión: estos chequeos son los que no hay que aplazar",
-        "url": "https://www.portafolio.co/economia/regiones/diciembre-y-enero-una-oportunidad-para-cuidar-los-ojos-estos-son-los-controles-que-no-deberia-postergar-509030",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "Diciembre y enero, una oportunidad para cuidar los ojos: estos son los controles que no debería postergar",
-        "capturado": "2026-12-26T14:16:59-05:00"
-      },
-      {
-        "titulo": "Alertas para prevenir fraudes ante ofertas económicas de terrenos en Bogotá",
-        "url": "https://www.portafolio.co/economia/infraestructura/le-ofrecen-un-lote-barato-en-bogota-estas-son-las-senales-de-alerta-para-evitar-una-estafa-509029",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "¿Le ofrecen un lote barato en Bogotá? Estas son las señales de alerta para evitar una estafa",
-        "capturado": "2026-12-26T14:16:59-05:00"
-      },
-      {
-        "titulo": "Lugares en el extranjero más buscados por colombianos para sus viajes de 2027",
-        "url": "https://www.portafolio.co/economia/los-destinos-internacionales-que-disparan-las-busquedas-de-los-colombianos-para-viajar-en-2027-cuales-son-509028",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "Los destinos internacionales que disparan las búsquedas de los colombianos para viajar en 2027: ¿cuáles son?",
-        "capturado": "2026-12-26T14:16:59-05:00"
-      },
-      {
-        "titulo": "El costo de vida en 2027 subiría entre 0,65 y 0,70 puntos por los tributos de la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/impuestos/los-nuevos-impuestos-de-la-ley-de-rescate-podrian-elevar-la-inflacion-de-2027-entre-0-65-y-0-70-puntos-porcentuales-509027",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-26",
-        "titulo_fuente": "Los nuevos impuestos de la Ley de Rescate podrían elevar la inflación de 2027 entre 0,65 y 0,70 puntos porcentuales",
-        "capturado": "2026-12-26T09:41:32-05:00"
-      },
-      {
-        "titulo": "Abelardo de la Espriella dispondrá de seis meses para reestructurar el Estado y estas son sus modificaciones",
-        "url": "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-tendra-seis-meses-para-reorganizar-el-estado-estos-son-los-cambios-que-podra-realizar-509025",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-25",
-        "titulo_fuente": "Abelardo de la Espriella tendrá seis meses para reorganizar el Estado: estos son los cambios que podrá realizar",
-        "capturado": "2026-12-25T16:26:30-05:00"
-      },
-      {
-        "titulo": "Policía Nacional reporta una reducción del 22 por ciento en homicidios en el país en la Nochebuena",
-        "url": "https://www.portafolio.co/economia/regiones/homicidios-en-colombia-disminuyeron-22-durante-nochebuena-segun-el-balance-de-seguridad-de-la-policia-nacional-509024",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-25",
-        "titulo_fuente": "Homicidios en Colombia disminuyeron 22% durante Nochebuena, según el balance de seguridad de la Policía Nacional",
-        "capturado": "2026-12-25T16:26:30-05:00"
-      },
-      {
-        "titulo": "Aprobada la reforma tributaria de De La Espriella con modificaciones en tributos, sanidad y gasto estatal",
-        "url": "https://www.portafolio.co/economia/reforma-tributaria-sancionada-por-de-la-espriella-estos-son-los-cambios-en-impuestos-salud-y-gasto-publico-509012",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-25",
-        "titulo_fuente": "Reforma tributaria sancionada por De La Espriella: estos son los cambios en impuestos, salud y gasto público",
-        "capturado": "2026-12-25T11:15:00-05:00"
-      },
-      {
-        "titulo": "La Dian reportó un recaudo de $275,5 billones en 2026 junto a sus resultados contra evasión y contrabando",
-        "url": "https://www.portafolio.co/economia/gobierno/275-5-billones-el-recaudo-que-reporto-la-dian-en-2026-y-sus-resultados-contra-la-evasion-y-el-contrabando-509011",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-24",
-        "titulo_fuente": "$275,5 billones: el recaudo que reportó la Dian en 2026 y sus resultados contra la evasión y el contrabando",
-        "capturado": "2026-12-24T20:31:51-05:00"
-      },
-      {
-        "titulo": "SIC indaga presunta adjudicación de contratos por $257.843 millones del Inder Medellín en administración Quintero",
-        "url": "https://www.portafolio.co/economia/regiones/sic-investiga-posible-reparticion-de-contratos-por-257-843-millones-del-inder-medellin-en-la-alcaldia-de-quintero-509010",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-24",
-        "titulo_fuente": "SIC investiga posible repartición de contratos por $257.843 millones del Inder Medellín en la alcaldía de Quintero",
-        "capturado": "2026-12-24T16:01:46-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Salud en Colombia ha recibido más de $318.000 millones por transferencias de Baloto y MiLoto",
+        "url": "https://www.portafolio.co/negocios/comercio/baloto-y-miloto-suman-mas-de-318-000-millones-en-transferencias-al-sistema-de-salud-de-colombia-509216",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Baloto y MiLoto suman más de $318.000 millones en transferencias al sistema de salud de Colombia",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Nuevo TransMiCable en Bogotá promete reducir el tiempo de viaje de 50 a 10 minutos",
+        "url": "https://www.portafolio.co/negocios/industrias/de-50-a-10-minutos-el-nuevo-transmicable-que-promete-cambiar-la-movilidad-en-bogota-509206",
+        "resumen": "",
+        "autor": "Jennifer katherine piragauta lopez",
+        "subseccion": "Industrias",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "De 50 a 10 minutos: el nuevo TransMiCable que promete cambiar la movilidad en Bogotá",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Canacol apela medida de Supersociedades que blindó contratos gasíferos con CoreX y Petromil",
+        "url": "https://www.portafolio.co/negocios/empresas/canacol-busca-tumbar-la-decision-de-la-supersociedades-que-protegio-contratos-de-gas-con-corex-y-petromil-509195",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Canacol busca tumbar la decisión de la Supersociedades que protegió contratos de gas con CoreX y Petromil",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
+      {
+        "titulo": "Fundador de Frisby afirma que Nutresa tuvo ventaja al negociar, ante dudas de si su marca iba por Presto",
+        "url": "https://www.portafolio.co/negocios/empresas/venta-de-presto-frisby-espana-dice-que-quedo-por-fuera-y-que-nutresa-tuvo-ventaja-en-la-compra-509194",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "¿Frisby España quería comprar a Presto?: su fundador asegura que Nutresa tuvo ventaja en la negociación",
+        "capturado": "2026-12-29T12:43:36-05:00"
+      },
       {
         "titulo": "Supersociedades detiene cancelación de dos contratos de Canacol para asegurar provisión a Cerro Matoso y Petromil",
         "url": "https://www.portafolio.co/negocios/empresas/supersociedades-frena-terminacion-de-dos-contratos-de-canacol-protege-suministro-a-cerro-matoso-y-petromil-509165",
@@ -1165,46 +1205,6 @@
         "publicacion": "2026-12-22",
         "titulo_fuente": "TLC entre Colombia y El Salvador: ABC de los cambios, productos beneficiados y cuándo entrarán en vigor",
         "capturado": "2026-12-22T20:10:25-05:00"
-      },
-      {
-        "titulo": "Con la reforma tributaria vigente, prevén un repunte de la inversión empresarial tras años de debilidad",
-        "url": "https://www.portafolio.co/negocios/empresas/con-la-tributaria-a-cuestas-hay-expectativa-de-que-la-inversion-empresarial-pueda-repuntar-tras-anos-de-debilidad-508832",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Con la tributaria a cuestas, hay expectativa de que la inversión empresarial pueda repuntar tras años de debilidad",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Presto y Oma: dos marcas que evitaron la quiebra en 2026 y pasaron a manos de nuevos propietarios",
-        "url": "https://www.portafolio.co/negocios/empresas/presto-y-oma-dos-empresas-que-se-salvaron-de-la-quiebra-en-2026-y-cambiaron-de-dueno-508819",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Presto y Oma: dos empresas que se salvaron de la quiebra en 2026 y cambiaron de dueño",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Muebles de ultralujo: Schaller Design Group eleva 20% sus ventas y apunta a proyectos más costosos",
-        "url": "https://www.portafolio.co/negocios/industrias/schaller-design-group-crece-20-en-facturacion-y-apuesta-por-proyectos-de-mayor-valor-para-sus-muebles-de-ultralujo-508818",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Muebles de ultralujo: Schaller Design Group crece 20% en facturación y apuesta por proyectos de mayor valor",
-        "capturado": "2026-12-22T15:57:45-05:00"
-      },
-      {
-        "titulo": "Importaciones de Colombia suben 25,7% en octubre y el déficit comercial supera US$18.700 millones en 2026",
-        "url": "https://www.portafolio.co/negocios/comercio/colombia-aumenta-25-7-sus-importaciones-en-octubre-y-el-deficit-comercial-supera-los-us-18-700-millones-en-508815",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Colombia aumenta 25,7% sus importaciones en octubre y el déficit comercial supera los US$18.700 millones en 2026",
-        "capturado": "2026-12-22T15:57:45-05:00"
       }
     ]
   }
