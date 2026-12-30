@@ -1,9 +1,169 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-30T06:34:20-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-30T14:04:24-05:00",
+  "nuevos_en_esta_corrida": 22,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Hacia 2027, un comando de IA bastaría para coordinar gran parte del ataque cibernético",
+        "url": "https://www.portafolio.co/economia/gobierno/ciberataques-con-ia-en-2027-bastaria-una-instruccion-para-ejecutar-buena-parte-de-la-ofensiva-509313",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Ciberataques con IA: en 2027 bastaría una instrucción para ejecutar buena parte de la ofensiva",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Productores avícolas tendrían seguridad legal con el nuevo tratado comercial colombo-estadounidense",
+        "url": "https://www.portafolio.co/economia/agro/avicultores-recibirian-garantia-juridica-ante-nuevo-acuerdo-comercial-entre-colombia-y-estados-unidos-509312",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Agro",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Avicultores recibirían garantía jurídica ante nuevo acuerdo comercial entre Colombia y Estados Unidos",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "CDT sin cobro por más de un lustro irán a fondo judicial, mas titulares mantendrán su derecho",
+        "url": "https://www.portafolio.co/economia/cdt-sin-reclamar-por-mas-de-cinco-anos-iran-a-un-fondo-de-justicia-pero-sus-duenos-conservaran-el-derecho-509310",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "CDT sin reclamar por más de cinco años irán a un fondo de justicia, pero sus dueños conservarán el derecho",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Gobierno avala emisión de TES por 150,88 billones para fondear el Presupuesto General de 2027",
+        "url": "https://www.portafolio.co/economia/el-gobierno-autoriza-emitir-tes-por-150-88-billones-para-financiar-el-presupuesto-general-de-la-nacion-de-509305",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "El Gobierno autoriza emitir TES por $150,88 billones para financiar el Presupuesto General de la Nación de 2027",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Corte acota uso de recursos de Adres para pasivos de EPS y anula poder de Minsalud por sismo",
+        "url": "https://www.portafolio.co/economia/gobierno/corte-limita-uso-de-dinero-de-las-adres-para-compra-de-cartera-de-las-eps-y-tumba-facultad-de-minsalud-por-el-sismo-509297",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Corte limita uso de dinero de las Adres para compra de cartera de las EPS y tumba facultad de Minsalud por el sismo",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Aerocivil actualiza radares de control en El Dorado: así progresan los trabajos en Bogotá",
+        "url": "https://www.portafolio.co/economia/gobierno/aerocivil-moderniza-los-radares-que-vigilan-el-dorado-asi-avanzan-las-obras-en-bogota-509299",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Aerocivil moderniza los radares que vigilan El Dorado: así avanzan las obras en Bogotá",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Gobierno y Andi diseñan sendero para traspasar talento estatal al sector privado",
+        "url": "https://www.portafolio.co/economia/gobierno-y-andi-preparan-una-ruta-para-llevar-al-sector-privado-el-talento-de-quienes-salgan-del-estado-509298",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Gobierno y Andi preparan una ruta para llevar al sector privado el talento de quienes salgan del Estado",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "La tasa DTF cesa tras cuarenta años y será sustituida por el IBR en enero de 2027",
+        "url": "https://www.portafolio.co/economia/finanzas/la-tasa-de-interes-dtf-se-despide-tras-cuatro-decadas-y-sera-reemplazada-por-el-ibr-desde-enero-de-509291",
+        "resumen": "",
+        "autor": "Holman rodriguez martinez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "La tasa de interés DTF se despide tras cuatro décadas y será reemplazada por el IBR desde enero de 2027",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "La SIC investiga la adquisición de Braze por Salesforce y estos son los detalles",
+        "url": "https://www.portafolio.co/economia/gobierno/la-sic-puso-la-lupa-sobre-la-compra-de-braze-por-parte-de-salesforce-esto-se-sabe-509288",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "La SIC puso la lupa sobre la compra de Braze por parte de Salesforce: esto se sabe",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Dian explica impacto de ciberataque y anuncia acciones sin confirmar filtración",
+        "url": "https://www.portafolio.co/economia/gobierno/dian-detalla-el-alcance-del-hackeo-y-revela-nuevas-medidas-aun-no-confirma-si-hubo-filtracion-de-informacion-509286",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Dian detalla el alcance del 'hackeo' y revela nuevas medidas: aún no confirma si hubo filtración de información",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Cotización del euro en Colombia desciende al cierre del año este 30 de diciembre",
+        "url": "https://www.portafolio.co/economia/finanzas/precio-del-euro-en-colombia-baja-levemente-al-termino-del-ano-asi-cotiza-la-moneda-este-30-de-diciembre-509285",
+        "resumen": "",
+        "autor": "Brayan franzua silva hernandez",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Precio del euro en Colombia baja levemente al término del año: así cotiza la moneda este 30 de diciembre",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "De la Espriella informa licencia ambiental para el aeropuerto de Cartagena con avance del 5% en un mes",
+        "url": "https://www.portafolio.co/economia/infraestructura/de-la-espriella-anuncia-licencia-ambiental-del-aeropuerto-de-cartagena-obra-de-modernizacion-avanzo-5-en-un-mes-509281",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "De la Espriella anuncia licencia ambiental del aeropuerto de Cartagena: obra de modernización avanzó 5% en un mes",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Más de mil empleados laborarán en la construcción del metro bogotano el uno y tres de enero",
+        "url": "https://www.portafolio.co/economia/infraestructura/ano-nuevo-con-casco-mas-de-1-000-personas-trabajaran-en-las-obras-del-metro-de-bogota-el-1-y-el-3-de-enero-509280",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Año Nuevo con casco: más de 1.000 personas trabajarán en las obras del metro de Bogotá el 1 y el 3 de enero",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "EPM adhiere cuatro vehículos Mercedes-Benz para conservar redes eléctricas en Medellín",
+        "url": "https://www.portafolio.co/economia/regiones/epm-incorpora-cuatro-camiones-mercedes-benz-para-el-mantenimiento-de-redes-electricas-en-medellin-509278",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Regiones",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "EPM incorpora cuatro camiones Mercedes-Benz para el mantenimiento de redes eléctricas en Medellín",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Entre 8% y 15% de ventas potenciales en consumo masivo se pierden por fallas minoristas",
+        "url": "https://www.portafolio.co/economia/entre-8-y-15-de-las-ventas-potenciales-del-consumo-masivo-se-pierden-por-fallas-en-el-comercio-minorista-509276",
+        "resumen": "",
+        "autor": "Leidy julieth ruiz clavijo",
+        "subseccion": "",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Entre 8% y 15% de las ventas potenciales del consumo masivo se pierden por fallas en el comercio minorista",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Metro de Bogotá finaliza 2026 con el tren 27 en el país tras llegar por Cartagena rumbo a la capital",
+        "url": "https://www.portafolio.co/economia/infraestructura/metro-de-bogota-cierra-2026-con-el-tren-27-en-colombia-la-unidad-llego-por-cartagena-y-sigue-camino-a-bogota-509269",
+        "resumen": "",
+        "autor": "Maria camila monsalve martinez",
+        "subseccion": "Infraestructura",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Metro de Bogotá cierra 2026 con el tren 27 en Colombia: la unidad llegó por Cartagena y sigue camino a Bogotá",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
       {
         "titulo": "S&P otorga al Fondo Nacional de Garantías la nota AAA tras rebasar su meta anual de 2026",
         "url": "https://www.portafolio.co/economia/gobierno/fondo-nacional-de-garantias-recibe-la-maxima-calificacion-crediticia-aaa-de-s-p-tras-superar-su-meta-anual-de-509249",
@@ -443,169 +603,69 @@
         "publicacion": "2026-12-28",
         "titulo_fuente": "Orinoquía como el 'Mato Grosso' colombiano: así se compone el plan de De La Espriella para transformar el campo",
         "capturado": "2026-12-28T21:09:54-05:00"
-      },
-      {
-        "titulo": "La divisa subió cerca de veinte pesos al iniciar la última semana del año",
-        "url": "https://www.portafolio.co/economia/finanzas/el-dolar-registro-un-incremento-en-torno-a-los-20-el-primer-dia-de-la-ultima-semana-del-ano-509149",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "El dólar registró un incremento en torno a los $20 el primer día de la última semana del año",
-        "capturado": "2026-12-28T21:09:54-05:00"
-      },
-      {
-        "titulo": "Acciones de la Bolsa de Colombia subieron hasta 8,85 % al cerrar la semana navideña",
-        "url": "https://www.portafolio.co/economia/bolsa-de-colombia-cerro-semana-de-navidad-al-alza-acciones-ganaron-hasta-8-509147",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Bolsa de Colombia cerró semana de Navidad al alza: acciones ganaron hasta 8,85 %",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "IA eleva productividad pero jóvenes operarios registran sueldos inferiores hasta en 7 %",
-        "url": "https://www.portafolio.co/economia/la-ia-aumenta-la-productividad-pero-los-trabajadores-jovenes-reciben-salarios-hasta-7-mas-bajos-en-promedio-509145",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "La IA aumenta la productividad, pero los trabajadores jóvenes reciben salarios hasta 7% más bajos en promedio",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Gobierno impulsa 16 clases de plantas mediante la Red Nacional de Agroindustrialización",
-        "url": "https://www.portafolio.co/economia/red-nacional-de-agroindustrializacion-estos-son-los-16-tipos-de-plantas-que-el-gobierno-busca-promover-en-colombia-509141",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Red Nacional de Agroindustrialización: estos son los 16 tipos de plantas que el Gobierno busca promover en Colombia",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Alojamientos de clima cálido superan a Cartagena en reservas proyectadas para enero",
-        "url": "https://www.portafolio.co/economia/hoteles-de-tierra-caliente-le-ganan-a-cartagena-en-la-proyeccion-de-ocupacion-para-enero-en-plena-temporada-alta-509132",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Hoteles de tierra caliente le ganan a Cartagena en la proyección de ocupación para enero, en plena temporada alta",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Arturo Calle diversifica su mercado con el lanzamiento de nueva indumentaria premium",
-        "url": "https://www.portafolio.co/economia/arturo-calle-amplia-su-negocio-con-maravela-su-nueva-linea-de-ropa-premium-para-vacaciones-509140",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Arturo Calle amplía su negocio y anuncia nueva línea de ropa premium: ¿de qué se trata?",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Divisa europea prolonga su descenso decembrino y así opera en la jornada actual",
-        "url": "https://www.portafolio.co/economia/finanzas/euro-sigue-cayendo-y-mantiene-la-tendencia-de-diciembre-asi-cotiza-la-moneda-europea-hoy-509133",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Euro sigue cayendo y mantiene la tendencia de diciembre: así cotiza la moneda europea hoy",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Analistas alertan que el desafío del ajuste fiscal es frenar el alza del empleo oficial en Colombia",
-        "url": "https://www.portafolio.co/economia/economistas-advierten-que-el-reto-del-recorte-estatal-sera-evitar-que-repunte-la-contratacion-publica-en-colombia-509135",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Economistas advierten que el reto del recorte estatal será evitar que repunte la contratación pública en Colombia",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Envios de dinero al exterior marcaron máximo histórico en noviembre al sumar US$1.235 millones",
-        "url": "https://www.portafolio.co/economia/finanzas/remesas-que-llegan-al-pais-rompieron-record-en-noviembre-con-us-1-235-millones-509128",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Remesas que llegan al país rompieron récord en noviembre, con US$1.235 millones",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Empresarios: Supersociedades avisa modificaciones en gestiones del Rues y estos son los detalles",
-        "url": "https://www.portafolio.co/economia/crecimiento/tiene-una-empresa-supersociedades-anuncia-cambios-en-los-tramites-del-rues-esto-debe-saber-509125",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Crecimiento",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "¿Tiene una empresa? Supersociedades anuncia cambios en los trámites del Rues: esto debe saber",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "El INS blinda más de $15.600 millones para mitigar amenazas sanitarias en 2027",
-        "url": "https://www.portafolio.co/economia/gobierno/el-ins-asegura-mas-de-15-600-millones-para-enfrentar-riesgos-de-salud-publica-en-509124",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "El INS asegura más de $15.600 millones para enfrentar riesgos de salud pública en 2027",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Avance del proyecto en la carrera Séptima en Bogotá: fecha estimada del puente de la calle 100",
-        "url": "https://www.portafolio.co/economia/infraestructura/asi-va-la-obra-de-la-carrera-septima-en-bogota-cuando-estaria-listo-el-puente-de-la-calle-509118",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Infraestructura",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Así va la obra de la carrera Séptima en Bogotá: cuándo estaría listo el puente de la calle 100",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Sector floricultor finaliza 2026 con beneficio en aranceles, mas afronta desafíos para 2027",
-        "url": "https://www.portafolio.co/economia/floricultura-colombiana-cierra-2026-con-alivio-arancelario-pero-enfrenta-retos-para-509119",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Floricultura colombiana cierra 2026 con alivio arancelario, pero enfrenta retos para 2027",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "SIC vigila al Ejército por presuntas anomalías en contratos de drones que superan los $110.750 millones",
-        "url": "https://www.portafolio.co/economia/gobierno/sic-inspecciona-al-ejercito-por-posibles-irregularidades-en-contratos-de-drones-por-mas-de-110-750-millones-509116",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "SIC inspecciona al Ejército por posibles irregularidades en contratos de drones por más de $110.750 millones",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Emisor prevé expansión del 2% para la economía nacional en 2026 y advierte alza en presiones de precios",
-        "url": "https://www.portafolio.co/economia/banco-de-la-republica-la-economia-colombiana-creceria-2-en-2026-pero-aumentan-las-presiones-inflacionarias-509117",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Banco de la República: la economía colombiana crecería 2% en 2026, pero aumentan las presiones inflacionarias",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Ejecutivo contesta a Petro sobre resultados de Ecopetrol en 2026 y expone las cifras de cada postura",
-        "url": "https://www.portafolio.co/economia/gobierno-responde-a-petro-con-balance-de-ecopetrol-acciones-se-valorizaron-hasta-un-20-en-509113",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Gobierno responde a Petro sobre balance de Ecopetrol en 2026: estas son las cifras que defienden ambas posturas",
-        "capturado": "2026-12-28T13:35:25-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Johnson & Johnson desembolsará US$5.500 millones por juicios que relacionan su talco con cáncer",
+        "url": "https://www.portafolio.co/negocios/empresas/johnson-johnson-pagara-us-5-500-millones-por-demandas-que-vinculan-su-talco-con-cancer-509307",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Johnson & Johnson pagará US$5.500 millones por demandas que vinculan su talco con cáncer",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Cerro Matoso exige a Canacol honrar el acuerdo de gas tras decisión de Supersociedades",
+        "url": "https://www.portafolio.co/negocios/empresas/cerro-matoso-le-cobra-a-canacol-el-cumplimiento-del-contrato-de-gas-tras-fallo-de-supersociedades-509303",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Cerro Matoso le cobra a Canacol el cumplimiento del contrato de gas tras fallo de Supersociedades",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Supersociedades niega salida a Canacol: no podrá finalizar contrato de gas esencial para Cerro Matoso",
+        "url": "https://www.portafolio.co/negocios/empresas/supersociedades-le-cierra-la-puerta-a-salida-de-canacol-no-podra-terminar-contrato-de-gas-clave-para-cerro-matoso-509300",
+        "resumen": "",
+        "autor": "Paula galeano balaguera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Supersociedades le cierra la puerta a salida de Canacol: no podrá terminar contrato de gas clave para Cerro Matoso",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Silvia Tcherassi llega a Netflix: los trajes colombianos que salen en Emily in Paris",
+        "url": "https://www.portafolio.co/negocios/empresas/silvia-tcherassi-conquista-netflix-los-disenos-colombianos-que-aparecen-en-emily-in-paris-509284",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Silvia Tcherassi conquista Netflix: los diseños colombianos que aparecen en Emily in Paris",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Tradición renovada: el fabricante de Cariñoso y Sansón destina $1.000 millones a una línea inédita",
+        "url": "https://www.portafolio.co/negocios/empresas/empresa-colombiana-detras-de-vinos-carinoso-y-sanson-invirtio-1-000-millones-en-nueva-linea-de-produccion-509274",
+        "resumen": "",
+        "autor": "Nazly carolina morales herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Tradición que se reinventa: la empresa detrás de Cariñoso y Sansón invierte $1.000 millones en una nueva línea",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
+      {
+        "titulo": "Gobierno proyecta una resolución que modificaría norma de fotomultas para hallar autos sin Soat",
+        "url": "https://www.portafolio.co/negocios/vehiculo/gobierno-tiene-en-borrador-una-resolucion-que-cambiaria-las-reglas-de-las-fotomultas-detectarian-carros-sin-soat-509261",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Vehiculo",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Gobierno tiene en borrador una resolución que cambiaría las reglas de las fotomultas: detectarían carros sin Soat",
+        "capturado": "2026-12-30T14:04:24-05:00"
+      },
       {
         "titulo": "Copa Airlines confirma el retorno de sus vuelos hacia y hacia Cuba al concluir diciembre de 2026",
         "url": "https://www.portafolio.co/negocios/empresas/copa-airlines-anuncia-el-regreso-de-sus-operaciones-hacia-y-desde-cuba-en-la-recta-final-de-diciembre-de-509250",
@@ -1145,66 +1205,6 @@
         "publicacion": "2026-12-23",
         "titulo_fuente": "Gobierno entregará viviendas y regalos a familias afectadas por el terremoto en Caldas y Risaralda",
         "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Entidades financieras modifican atención por festividades navideñas y de fin de año en el país",
-        "url": "https://www.portafolio.co/negocios/industrias/bancos-en-colombia-cambian-sus-horarios-por-navidad-y-ano-nuevo-conozca-cuales-abriran-y-hasta-que-hora-508899",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Industrias",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Bancos en Colombia cambian sus horarios por Navidad y Año Nuevo: conozca cuáles abrirán y hasta qué hora",
-        "capturado": "2026-12-23T16:04:49-05:00"
-      },
-      {
-        "titulo": "Sindicato de trabajadores señala que Ecopetrol alista despido de casi 900 vigilantes",
-        "url": "https://www.portafolio.co/negocios/empresas/sindicato-de-trabajadores-denuncia-que-ecopetrol-prepara-recorte-de-cerca-de-900-trabajadores-de-seguridad-508895",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Sindicato de trabajadores denuncia que Ecopetrol prepara recorte de cerca de 900 trabajadores de seguridad",
-        "capturado": "2026-12-23T10:30:46-05:00"
-      },
-      {
-        "titulo": "AngloGold Ashanti afirma que iniciativa Quebradona en Colombia omitirá métodos de mina chilena",
-        "url": "https://www.portafolio.co/negocios/empresas/anglogold-ashanti-aclara-que-proyecto-quebradona-en-colombia-no-tendra-procesos-utilizados-en-mina-de-chile-508891",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "AngloGold Ashanti aclara que proyecto Quebradona en Colombia no tendrá procesos utilizados en mina de Chile",
-        "capturado": "2026-12-23T10:30:46-05:00"
-      },
-      {
-        "titulo": "Hilton renovará su hospedaje bogotano e inaugurará otro predio en 2027: así son sus proyectos",
-        "url": "https://www.portafolio.co/negocios/empresas/hilton-remodelara-su-hotel-en-bogota-y-abrira-un-nuevo-establecimiento-en-2027-estos-son-sus-planes-508889",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Hilton remodelará su hotel en Bogotá y abrirá un nuevo establecimiento en 2027: estos son sus planes",
-        "capturado": "2026-12-23T10:30:46-05:00"
-      },
-      {
-        "titulo": "Mandatario Carlos Fernando Galán suspende medida de pico y placa en Bogotá para el 31 de diciembre",
-        "url": "https://www.portafolio.co/negocios/vehiculo/se-levanta-el-pico-y-placa-en-bogota-para-fin-de-ano-alcalde-galan-confirma-que-dia-no-habra-restriccion-508881",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Alcalde Carlos Fernando Galán levanta restricción del pico y placa en Bogotá el 31 de diciembre",
-        "capturado": "2026-12-23T10:30:46-05:00"
-      },
-      {
-        "titulo": "Acerías Paz del Río emitirá 5.000 millones de acciones con el fin de captar hasta $50.000 millones",
-        "url": "https://www.portafolio.co/negocios/empresas/acerias-paz-del-rio-podra-emitir-5-000-millones-de-acciones-para-buscar-hasta-50-000-millones-508879",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Acerías Paz del Río podrá emitir 5.000 millones de acciones para buscar hasta $50.000 millones",
-        "capturado": "2026-12-23T10:30:46-05:00"
       }
     ]
   }
