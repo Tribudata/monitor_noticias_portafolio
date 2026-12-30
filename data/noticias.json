@@ -1,9 +1,29 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-29T18:07:24-05:00",
-  "nuevos_en_esta_corrida": 18,
+  "actualizado": "2026-12-29T22:38:14-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "S&P otorga al Fondo Nacional de Garantías la nota AAA tras rebasar su meta anual de 2026",
+        "url": "https://www.portafolio.co/economia/gobierno/fondo-nacional-de-garantias-recibe-la-maxima-calificacion-crediticia-aaa-de-s-p-tras-superar-su-meta-anual-de-509249",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Fondo Nacional de Garantías recibe la máxima calificación crediticia AAA de S&P tras superar su meta anual de 2026",
+        "capturado": "2026-12-29T22:38:14-05:00"
+      },
+      {
+        "titulo": "El Dapre asignará hasta $33.471 millones del Presupuesto Nacional para blindar la seguridad presidencial",
+        "url": "https://www.portafolio.co/economia/gobierno/dapre-destinara-hasta-33-471-millones-del-presupuesto-general-de-la-nacion-a-reforzar-la-seguridad-presidencial-509247",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Gobierno",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Dapre destinará hasta $33.471 millones del Presupuesto General de la Nación a reforzar la seguridad presidencial",
+        "capturado": "2026-12-29T22:38:14-05:00"
+      },
       {
         "titulo": "De La Espriella sugiere estrategia de compra agraria al pasar de administración obstaculizada a fluida",
         "url": "https://www.portafolio.co/economia/gobierno/pasamos-del-gobierno-de-la-traba-al-gobierno-del-destrabe-de-la-espriella-pide-plan-de-importacion-agricola-509246",
@@ -583,29 +603,19 @@
         "publicacion": "2026-12-28",
         "titulo_fuente": "Gobierno responde a Petro sobre balance de Ecopetrol en 2026: estas son las cifras que defienden ambas posturas",
         "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Textos económicos recomendados para comprender las transformaciones mundiales durante 2026",
-        "url": "https://www.portafolio.co/economia/los-mejores-libros-de-economia-para-entender-los-cambios-a-nivel-global-en-509112",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "Los mejores libros de economía para entender los cambios a nivel global en 2026",
-        "capturado": "2026-12-28T13:35:25-05:00"
-      },
-      {
-        "titulo": "Estos corresponden a los servidores del Estado con salarios superiores al del presidente Abelardo de la Espriella",
-        "url": "https://www.portafolio.co/economia/gobierno/estos-son-los-funcionarios-publicos-que-ganan-mas-que-el-presidente-abelardo-de-la-espriella-509087",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-27",
-        "titulo_fuente": "Estos son los funcionarios públicos que ganan más que el presidente Abelardo de la Espriella",
-        "capturado": "2026-12-27T19:36:08-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Copa Airlines confirma el retorno de sus vuelos hacia y hacia Cuba al concluir diciembre de 2026",
+        "url": "https://www.portafolio.co/negocios/empresas/copa-airlines-anuncia-el-regreso-de-sus-operaciones-hacia-y-desde-cuba-en-la-recta-final-de-diciembre-de-509250",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Empresas",
+        "publicacion": "2026-12-29",
+        "titulo_fuente": "Copa Airlines anuncia el regreso de sus operaciones hacia y desde Cuba en la recta final de diciembre de 2026",
+        "capturado": "2026-12-29T22:38:14-05:00"
+      },
       {
         "titulo": "La SIC le ordena a Booking.com auditar más de 12.500 anuncios de hospedajes turísticos en Colombia",
         "url": "https://www.portafolio.co/negocios/empresas/booking-com-debera-revisar-mas-de-12-500-anuncios-de-alojamientos-turisticos-en-colombia-por-orden-de-la-sic-509244",
@@ -1194,16 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-23",
         "titulo_fuente": "Acerías Paz del Río podrá emitir 5.000 millones de acciones para buscar hasta $50.000 millones",
-        "capturado": "2026-12-23T10:30:46-05:00"
-      },
-      {
-        "titulo": "Cinemark habilita de nuevo sus cines en Cali y Pereira luego de cuatro meses cerrados por sismo",
-        "url": "https://www.portafolio.co/negocios/comercio/cinemark-reabre-sus-salas-en-cali-y-pereira-tras-cuatro-meses-de-cierre-por-el-terremoto-508874",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-23",
-        "titulo_fuente": "Cinemark reabre sus salas en Cali y Pereira tras cuatro meses de cierre por el terremoto",
         "capturado": "2026-12-23T10:30:46-05:00"
       }
     ]
