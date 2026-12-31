@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-30T19:34:10-05:00",
-  "nuevos_en_esta_corrida": 14,
+  "actualizado": "2026-12-31T02:42:38-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Superfinanciera fija tarifas máximas del Soat para 2027 con alzas entre el 3,45% y el 6,30% en Colombia",
+        "url": "https://www.portafolio.co/economia/finanzas/soat-subira-entre-el-3-45-y-el-6-30-en-2027-superfinanciera-anuncia-las-nuevas-tarifas-maximas-en-colombia-509334",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Finanzas",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Soat subirá entre el 3,45% y el 6,30% en 2027: Superfinanciera anuncia las nuevas tarifas máximas en Colombia",
+        "capturado": "2026-12-31T02:42:38-05:00"
+      },
       {
         "titulo": "Túnel del Toyo: concluye la excavación de los 18 túneles del tramo entre Medellín y el Urabá",
         "url": "https://www.portafolio.co/economia/infraestructura/tunel-del-toyo-termina-la-excavacion-de-los-18-tuneles-de-la-via-que-permitira-viajar-de-medellin-al-uraba-509333",
@@ -592,16 +602,6 @@
         "subseccion": "Gobierno",
         "publicacion": "2026-12-28",
         "titulo_fuente": "Colombia pide a las democracias del mundo sumarse al respaldo a Estados Unidos frente a acciones militares en Cuba",
-        "capturado": "2026-12-28T21:09:54-05:00"
-      },
-      {
-        "titulo": "Es obligatorio laborar el 1 de enero? Así quedó el festivo con el incremento salarial para 2027",
-        "url": "https://www.portafolio.co/economia/finanzas/debe-trabajar-este-1-de-enero-asi-quedo-el-dia-festivo-con-el-aumento-del-salario-minimo-para-509168",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-28",
-        "titulo_fuente": "¿Debe trabajar este 1 de enero? Así quedó el día festivo con el aumento del salario mínimo para 2027",
         "capturado": "2026-12-28T21:09:54-05:00"
       }
     ],
