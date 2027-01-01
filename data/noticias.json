@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2027-01-01T05:05:19-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2027-01-01T13:24:56-05:00",
+  "nuevos_en_esta_corrida": 11,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "El dólar bajó cerca de mil pesos en Colombia en dos años y estos factores definirían su futuro en 2027",
+        "url": "https://www.portafolio.co/economia/finanzas/el-dolar-perdio-casi-1-000-en-colombia-en-dos-anos-estos-son-los-escenarios-que-podrian-marcar-su-rumbo-en-509405",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Finanzas",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "El dólar perdió casi $1.000 en Colombia en dos años: estos son los escenarios que podrían marcar su rumbo en 2027",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
+      {
+        "titulo": "Alza de gasolina menor en estas dos dos urbes: incremento inferior a trescientos pesos por galón en enero",
+        "url": "https://www.portafolio.co/economia/regiones/aumento-de-gasolina-fue-mucho-menor-en-estas-dos-ciudades-subio-menos-de-300-por-galon-en-enero-509406",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Regiones",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "Aumento de gasolina fue mucho menor en estas dos ciudades: subió menos de $300 por galón en enero",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
+      {
+        "titulo": "Ciencia de papel: Minciencia cuestiona llamado a beneficios tributarios sin aval fiscal en mandato Petro",
+        "url": "https://www.portafolio.co/economia/gobierno/ciencia-de-papel-minciencia-critico-convocatoria-de-beneficios-tributarios-sin-respaldo-fiscal-en-gobierno-petro-509403",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "'Ciencia de papel': Minciencia criticó convocatoria de beneficios tributarios sin respaldo fiscal en Gobierno Petro",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
+      {
+        "titulo": "Bogotá empieza 2027 con líos de calidad del aire por pirotecnia y cuatro localidades están afectadas",
+        "url": "https://www.portafolio.co/economia/regiones/bogota-inicia-2027-con-problemas-de-calidad-del-aire-por-uso-de-polvora-cuatro-localidades-presentan-afectaciones-509401",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Regiones",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "Bogotá inicia 2027 con problemas de calidad del aire por uso de pólvora: cuatro localidades presentan afectaciones",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
+      {
+        "titulo": "Empresarios exigen robustecer la inversión para rescatar el empleo formal tras aumento del paro en país",
+        "url": "https://www.portafolio.co/economia/empleo/empresarios-piden-fortalecer-la-inversion-para-recuperar-el-empleo-formal-tras-repunte-del-desempleo-en-colombia-509400",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empleo",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "Empresarios piden fortalecer la inversión para recuperar el empleo formal, tras repunte del desempleo en Colombia",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
+      {
+        "titulo": "Alerta viajeros: dos choques dificultan el tránsito en el corredor Bogotá Girardot este uno de enero 2027",
+        "url": "https://www.portafolio.co/economia/regiones/atencion-viajeros-dos-accidentes-complican-la-movilidad-en-la-via-bogota-girardot-este-1-de-enero-de-509397",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Regiones",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "Atención viajeros: dos accidentes complican la movilidad en la vía Bogotá- Girardot este 1 de enero de 2027",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
+      {
+        "titulo": "El incremento de la gasolina y el Acpm sumaría 0,30 puntos a la inflación de enero y la Ley de Rescate aportaría hasta 0,70 en 2027",
+        "url": "https://www.portafolio.co/economia/impuestos/alza-de-gasolina-y-acpm-sumaria-0-30-puntos-a-la-inflacion-de-enero-ley-de-rescate-aportaria-hasta-0-70-en-509395",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Impuestos",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "Alza de gasolina y Acpm sumaría 0,30 puntos a la inflación de enero: Ley de Rescate aportaría hasta 0,70 en 2027",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
       {
         "titulo": "Coljuegos finaliza 2026 decomisando 121 aparatos de juegos de azar ilegales en ocho locales de Medellín",
         "url": "https://www.portafolio.co/economia/regiones/coljuegos-cierra-2026-con-la-incautacion-de-121-elementos-de-apuestas-ilegales-en-ocho-establecimientos-de-medellin-509391",
@@ -533,79 +603,49 @@
         "publicacion": "2026-12-29",
         "titulo_fuente": "Dapre destinará hasta $33.471 millones del Presupuesto General de la Nación a reforzar la seguridad presidencial",
         "capturado": "2026-12-29T22:38:14-05:00"
-      },
-      {
-        "titulo": "De La Espriella sugiere estrategia de compra agraria al pasar de administración obstaculizada a fluida",
-        "url": "https://www.portafolio.co/economia/gobierno/pasamos-del-gobierno-de-la-traba-al-gobierno-del-destrabe-de-la-espriella-pide-plan-de-importacion-agricola-509246",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-29",
-        "titulo_fuente": "'Pasamos del Gobierno de la traba al Gobierno del destrabe': De La Espriella pide plan de importación agrícola",
-        "capturado": "2026-12-29T18:07:24-05:00"
-      },
-      {
-        "titulo": "El Ejecutivo bajó 17 billones al presupuesto de 2026 y asignó dineros para atender la emergencia de energía",
-        "url": "https://www.portafolio.co/economia/gobierno-recorto-17-billones-del-presupuesto-en-2026-pero-tuvo-que-destinar-recursos-a-la-crisis-energetica-509245",
-        "resumen": "",
-        "autor": "Leidy julieth ruiz clavijo",
-        "subseccion": "",
-        "publicacion": "2026-12-29",
-        "titulo_fuente": "Gobierno recortó $17 billones del presupuesto en 2026, pero tuvo que destinar recursos a la crisis energética",
-        "capturado": "2026-12-29T18:07:24-05:00"
-      },
-      {
-        "titulo": "Pese al alza del 6,3 % en la UVT, el tope para exentos de renta baja 21 % por la Ley de Rescate",
-        "url": "https://www.portafolio.co/economia/impuestos/aunque-la-uvt-aumenta-6-3-el-limite-de-ingresos-para-no-declarar-renta-cae-mas-de-21-por-la-ley-de-rescate-509240",
-        "resumen": "",
-        "autor": "Julian andres gonzalez vargas",
-        "subseccion": "Impuestos",
-        "publicacion": "2026-12-29",
-        "titulo_fuente": "Aunque la UVT aumenta 6,3 %, el límite de ingresos para no declarar renta cae más de 21 % por la Ley de Rescate",
-        "capturado": "2026-12-29T18:07:24-05:00"
-      },
-      {
-        "titulo": "Jornada laboral semanal de cuatro días en Colombia: disposición de los empleados para negociar",
-        "url": "https://www.portafolio.co/economia/semana-laboral-de-cuatro-dias-en-colombia-que-estarian-dispuestos-a-negociar-los-trabajadores-509242",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-29",
-        "titulo_fuente": "Semana laboral de cuatro días en Colombia: qué estarían dispuestos a negociar los trabajadores",
-        "capturado": "2026-12-29T18:07:24-05:00"
-      },
-      {
-        "titulo": "IPC en Colombia llegaría a 7,5% para 2027: factores que impulsarían las cotizaciones",
-        "url": "https://www.portafolio.co/economia/finanzas/inflacion-en-colombia-podria-alcanzar-el-7-5-en-2027-que-presionaria-los-precios-509238",
-        "resumen": "",
-        "autor": "Jennifer katherine piragauta lopez",
-        "subseccion": "Finanzas",
-        "publicacion": "2026-12-29",
-        "titulo_fuente": "Inflación en Colombia podría alcanzar el 7,5% en 2027: ¿qué presionaría los precios?",
-        "capturado": "2026-12-29T18:07:24-05:00"
-      },
-      {
-        "titulo": "UVT 2027 en Colombia: definición, utilidad y montos y tasas modificados por la variación",
-        "url": "https://www.portafolio.co/economia/uvt-2027-en-colombia-que-es-para-que-sirve-y-cuales-son-los-indicadores-y-tarifas-que-cambiaran-con-el-ajuste-509237",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "",
-        "publicacion": "2026-12-29",
-        "titulo_fuente": "UVT 2027 en Colombia: qué es, para qué sirve y cuáles son los indicadores y tarifas que cambiarán con el ajuste",
-        "capturado": "2026-12-29T18:07:24-05:00"
-      },
-      {
-        "titulo": "Crean plan para que la avicultura halle nuevos mercados y reduzca trámites",
-        "url": "https://www.portafolio.co/economia/regiones/trazan-hoja-de-ruta-para-que-el-sector-avicola-busque-mas-mercados-y-se-simplifiquen-tramites-509236",
-        "resumen": "",
-        "autor": "Holman rodriguez martinez",
-        "subseccion": "Regiones",
-        "publicacion": "2026-12-29",
-        "titulo_fuente": "Trazan hoja de ruta para que el sector avícola busque más mercados y se simplifiquen trámites",
-        "capturado": "2026-12-29T18:07:24-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Emprendedor nacional impulsa la digitalización de la joyería en un mercado global de US$254.130 millones",
+        "url": "https://www.portafolio.co/negocios/empresas/el-colombiano-que-apuesta-por-digitalizar-la-joyeria-en-un-mercado-mundial-valorado-en-cerca-de-us-254-130-millones-509402",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Empresas",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "El colombiano que apuesta por digitalizar la joyería en un mercado mundial valorado en cerca de US$254.130 millones",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
+      {
+        "titulo": "2026 marca récord histórico en ventas de vehículos en el país con detalle de modelos y marcas líderes",
+        "url": "https://www.portafolio.co/negocios/vehiculo/2026-rompe-el-record-y-es-el-ano-con-mas-carros-vendidos-en-la-historia-del-pais-modelos-y-marcas-que-lideraron-509399",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Vehiculo",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "2026 rompe el récord y es el año con más carros vendidos en la historia del país: modelos y marcas que lideraron",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
+      {
+        "titulo": "Dian detalla modificaciones tributarias que rigen desde el 1 de enero para compras en Temu, Shein y Amazon",
+        "url": "https://www.portafolio.co/negocios/comercio/desde-este-1-de-enero-cambian-las-reglas-para-compras-en-temu-shein-y-amazon-dian-explica-cambios-tributarios-509398",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Comercio",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "Desde este 1° de enero cambian las reglas para compras en Temu, Shein y Amazon: Dian explica cambios tributarios",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
+      {
+        "titulo": "Invima emite alerta sobre nueve artículos para el cabello comercializados en redes sociales",
+        "url": "https://www.portafolio.co/negocios/comercio/invima-lanzo-alerta-por-nueve-productos-capilares-que-se-venden-en-redes-sociales-revise-cuales-son-509396",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Comercio",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "Invima lanzó alerta por nueve productos capilares que se venden en redes sociales: revise cuáles son",
+        "capturado": "2027-01-01T13:24:56-05:00"
+      },
       {
         "titulo": "Mincomercio finaliza 2026 con 170.000 millones de pesos en líneas de crédito para empresarios y turismo",
         "url": "https://www.portafolio.co/negocios/comercio/mincomercio-cierra-2026-con-170-000-millones-en-cupos-de-credito-para-apoyar-a-empresarios-y-al-sector-turistico-509393",
@@ -1164,46 +1204,6 @@
         "subseccion": "Empresas",
         "publicacion": "2026-12-24",
         "titulo_fuente": "GEB pierde arbitraje internacional en Guatemala por US$422 millones y deberá pagar costos legales",
-        "capturado": "2026-12-24T10:50:06-05:00"
-      },
-      {
-        "titulo": "Sectores del acero piden ayuda por impacto de costos energéticos y acero asiático",
-        "url": "https://www.portafolio.co/negocios/empresas/siderurgicas-colombianas-piden-apoyo-ante-la-creciente-entrada-de-acero-asiatico-al-pais-508967",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-24",
-        "titulo_fuente": "Entrada de acero asiático y altos costos de energía golpean al sector siderúrgico, reclama apoyo",
-        "capturado": "2026-12-24T10:50:06-05:00"
-      },
-      {
-        "titulo": "Jumbo alcanza 50 almacenes en el país al convertir tres Metro y detalla ciudades",
-        "url": "https://www.portafolio.co/negocios/empresas/jumbo-llega-a-50-supermercados-en-colombia-tras-transformar-tres-tiendas-metro-estas-son-las-ciudades-508952",
-        "resumen": "",
-        "autor": "Constanza gomez guasca",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-24",
-        "titulo_fuente": "Jumbo llega a 50 supermercados en Colombia tras transformar tres tiendas Metro: estas son las ciudades",
-        "capturado": "2026-12-24T10:50:06-05:00"
-      },
-      {
-        "titulo": "Continúa el pleito: SIC exige al importador de Ferrari en Colombia entregar los autos atrasados",
-        "url": "https://www.portafolio.co/negocios/vehiculo/sigue-el-lio-sic-ordena-a-distribuidor-de-ferrari-en-colombia-responder-por-los-vehiculos-pendientes-de-entrega-508956",
-        "resumen": "",
-        "autor": "Brayan franzua silva hernandez",
-        "subseccion": "Vehiculo",
-        "publicacion": "2026-12-24",
-        "titulo_fuente": "Sigue el lío: SIC ordena a distribuidor de Ferrari en Colombia responder por los vehículos pendientes de entrega",
-        "capturado": "2026-12-24T10:50:06-05:00"
-      },
-      {
-        "titulo": "Dian aplicó medidas cautelares a bienes por más de $159.444 millones en el Plan Navidad 2026",
-        "url": "https://www.portafolio.co/negocios/comercio/dian-puso-bajo-medidas-cautelares-mercancias-por-mas-de-159-444-millones-durante-el-plan-navidad-2026-en-el-pais-508954",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Comercio",
-        "publicacion": "2026-12-24",
-        "titulo_fuente": "Dian puso bajo medidas cautelares mercancías por más de $159.444 millones durante el Plan Navidad 2026 en el país",
         "capturado": "2026-12-24T10:50:06-05:00"
       }
     ]
