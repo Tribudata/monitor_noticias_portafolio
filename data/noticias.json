@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2026-12-31T16:48:46-05:00",
-  "nuevos_en_esta_corrida": 10,
+  "actualizado": "2026-12-31T21:27:46-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economía": [
       {
@@ -607,6 +607,26 @@
     ],
     "Negocios": [
       {
+        "titulo": "Mincomercio finaliza 2026 con 170.000 millones de pesos en líneas de crédito para empresarios y turismo",
+        "url": "https://www.portafolio.co/negocios/comercio/mincomercio-cierra-2026-con-170-000-millones-en-cupos-de-credito-para-apoyar-a-empresarios-y-al-sector-turistico-509393",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-31",
+        "titulo_fuente": "Mincomercio cierra 2026 con $170.000 millones en cupos de crédito para apoyar a empresarios y al sector turístico",
+        "capturado": "2026-12-31T21:27:46-05:00"
+      },
+      {
+        "titulo": "Dian detalla alcance de modificaciones fiscales para adquisiciones digitales del exterior desde enero 2027",
+        "url": "https://www.portafolio.co/negocios/comercio/compras-internacionales-por-internet-tendran-cambios-tributarios-desde-enero-de-2027-dian-explica-su-alcance-509392",
+        "resumen": "",
+        "autor": "Juan martin murillo herrera",
+        "subseccion": "Comercio",
+        "publicacion": "2026-12-31",
+        "titulo_fuente": "Compras internacionales por internet tendrán cambios tributarios desde enero de 2027: Dian explica su alcance",
+        "capturado": "2026-12-31T21:27:46-05:00"
+      },
+      {
         "titulo": "Nueva movida empresarial de Gilinski en 2026: SIC analiza pacto de Nutresa y Novaventa en el mercado de snacks",
         "url": "https://www.portafolio.co/negocios/empresas/la-ultima-movida-empresarial-de-gilinski-en-2026-sic-estudia-nueva-operacion-de-nutresa-y-novaventa-509388",
         "resumen": "",
@@ -1184,26 +1204,6 @@
         "subseccion": "Comercio",
         "publicacion": "2026-12-24",
         "titulo_fuente": "Dian puso bajo medidas cautelares mercancías por más de $159.444 millones durante el Plan Navidad 2026 en el país",
-        "capturado": "2026-12-24T10:50:06-05:00"
-      },
-      {
-        "titulo": "Sencia contesta a sanciones del IDRD por El Campín y avisa que interpondrá recursos legales",
-        "url": "https://www.portafolio.co/negocios/empresas/sencia-responde-a-las-sanciones-del-idrd-por-el-campin-y-anuncia-que-acudira-a-recursos-legales-508953",
-        "resumen": "",
-        "autor": "Nazly carolina morales herrera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-24",
-        "titulo_fuente": "Sencia responde a las sanciones del IDRD por El Campín y anuncia que acudirá a recursos legales",
-        "capturado": "2026-12-24T10:50:06-05:00"
-      },
-      {
-        "titulo": "Clínica Juan N. Corpas procura revocar sanción sanitaria y revela las modificaciones previstas",
-        "url": "https://www.portafolio.co/negocios/empresas/clinica-juan-n-corpas-busca-levantar-medida-sanitaria-estos-son-los-cambios-que-anuncio-la-institucion-508951",
-        "resumen": "",
-        "autor": "Diana k. rodriguez t.",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-24",
-        "titulo_fuente": "Clínica Juan N. Corpas busca levantar medida sanitaria: estos son los cambios que anunció la institución",
         "capturado": "2026-12-24T10:50:06-05:00"
       }
     ]
