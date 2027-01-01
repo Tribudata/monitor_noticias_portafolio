@@ -1,9 +1,19 @@
 {
   "fuente": "https://www.portafolio.co/",
-  "actualizado": "2027-01-01T13:24:56-05:00",
-  "nuevos_en_esta_corrida": 11,
+  "actualizado": "2027-01-01T18:57:24-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Economía": [
+      {
+        "titulo": "Policía dio a conocer reporte de seguridad decembrino: estos cinco delitos bajaron en Colombia",
+        "url": "https://www.portafolio.co/economia/gobierno/policia-entrego-balance-de-seguridad-de-diciembre-estos-cinco-delitos-registraron-una-reduccion-en-colombia-509409",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Gobierno",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "Policía entregó balance de seguridad de diciembre: estos cinco delitos registraron una reducción en Colombia",
+        "capturado": "2027-01-01T18:57:24-05:00"
+      },
       {
         "titulo": "El dólar bajó cerca de mil pesos en Colombia en dos años y estos factores definirían su futuro en 2027",
         "url": "https://www.portafolio.co/economia/finanzas/el-dolar-perdio-casi-1-000-en-colombia-en-dos-anos-estos-son-los-escenarios-que-podrian-marcar-su-rumbo-en-509405",
@@ -593,19 +603,29 @@
         "publicacion": "2026-12-29",
         "titulo_fuente": "Fondo Nacional de Garantías recibe la máxima calificación crediticia AAA de S&P tras superar su meta anual de 2026",
         "capturado": "2026-12-29T22:38:14-05:00"
-      },
-      {
-        "titulo": "El Dapre asignará hasta $33.471 millones del Presupuesto Nacional para blindar la seguridad presidencial",
-        "url": "https://www.portafolio.co/economia/gobierno/dapre-destinara-hasta-33-471-millones-del-presupuesto-general-de-la-nacion-a-reforzar-la-seguridad-presidencial-509247",
-        "resumen": "",
-        "autor": "Juan martin murillo herrera",
-        "subseccion": "Gobierno",
-        "publicacion": "2026-12-29",
-        "titulo_fuente": "Dapre destinará hasta $33.471 millones del Presupuesto General de la Nación a reforzar la seguridad presidencial",
-        "capturado": "2026-12-29T22:38:14-05:00"
       }
     ],
     "Negocios": [
+      {
+        "titulo": "Bajaj, Suzuki y AKT encabezaron las ventas de unas 3.850 motos nuevas matriculadas diariamente en Colombia en 2026",
+        "url": "https://www.portafolio.co/negocios/vehiculo/colombia-matriculo-cerca-de-3-850-motos-nuevas-cada-dia-en-2026-bajaj-suzuki-y-akt-lideraron-las-ventas-509410",
+        "resumen": "",
+        "autor": "Javier acosta",
+        "subseccion": "Vehiculo",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "Colombia matriculó cerca de 3.850 motos nuevas cada día en 2026: Bajaj, Suzuki y AKT lideraron las ventas",
+        "capturado": "2027-01-01T18:57:24-05:00"
+      },
+      {
+        "titulo": "Los taxis bajaron 6,1 % durante el año récord de comercialización de vehículos en Colombia: razones del resultado",
+        "url": "https://www.portafolio.co/negocios/vehiculo/en-el-ano-record-en-ventas-de-carros-en-colombia-los-taxis-cayeron-6-1-que-hay-detras-del-ano-de-este-sector-509408",
+        "resumen": "",
+        "autor": "Julian andres gonzalez vargas",
+        "subseccion": "Vehiculo",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "En el año récord en ventas de carros en Colombia, los taxis cayeron 6,1 %: ¿qué hay detrás del año de este sector?",
+        "capturado": "2027-01-01T18:57:24-05:00"
+      },
       {
         "titulo": "Emprendedor nacional impulsa la digitalización de la joyería en un mercado global de US$254.130 millones",
         "url": "https://www.portafolio.co/negocios/empresas/el-colombiano-que-apuesta-por-digitalizar-la-joyeria-en-un-mercado-mundial-valorado-en-cerca-de-us-254-130-millones-509402",
@@ -1184,26 +1204,6 @@
         "subseccion": "Industrias",
         "publicacion": "2026-12-24",
         "titulo_fuente": "Madecentro alista expansión de tiendas y nueva planta en Cartagena para 2027",
-        "capturado": "2026-12-24T10:50:06-05:00"
-      },
-      {
-        "titulo": "El Cóndor reestructura pasivos por $352.480 millones con plazo a diciembre de 2029",
-        "url": "https://www.portafolio.co/negocios/empresas/el-condor-cierra-el-reperfilamiento-de-su-deuda-por-352-480-millones-y-fija-el-vencimiento-en-diciembre-del-508964",
-        "resumen": "",
-        "autor": "Maria camila monsalve martinez",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-24",
-        "titulo_fuente": "El Cóndor cierra el reperfilamiento de su deuda por $352.480 millones y fija el vencimiento en diciembre del 2029",
-        "capturado": "2026-12-24T10:50:06-05:00"
-      },
-      {
-        "titulo": "GEB pierde pleito arbitral en Guatemala por US$422 millones y pagará gastos legales",
-        "url": "https://www.portafolio.co/negocios/empresas/geb-pierde-arbitraje-internacional-en-guatemala-por-us-422-millones-y-debera-pagar-costos-legales-508970",
-        "resumen": "",
-        "autor": "Paula galeano balaguera",
-        "subseccion": "Empresas",
-        "publicacion": "2026-12-24",
-        "titulo_fuente": "GEB pierde arbitraje internacional en Guatemala por US$422 millones y deberá pagar costos legales",
         "capturado": "2026-12-24T10:50:06-05:00"
       }
     ]
